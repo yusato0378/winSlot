@@ -80,12 +80,22 @@
             "id": "palace",
             "label": "ブラッディパレス低層",
             "rank": "not3"
+          },
+          {
+            "id": "palaceUpper",
+            "label": "ブラッディパレス上層",
+            "rank": "not1"
+          },
+          {
+            "id": "palaceMiddle",
+            "label": "ブラッディパレス中層",
+            "rank": "not2"
           }
         ]
       },
       {
         "id": "trophy",
-        "label": "エンタトロフィー（ボーナス終了時）",
+        "label": "エンタトロフィー（ST終了画面）",
         "exclusive": false,
         "items": [
           {
@@ -117,17 +127,27 @@
       },
       {
         "id": "medal",
-        "label": "ST終了時の獲得枚数",
+        "label": "獲得枚数表示（ST中・ボーナス中）",
         "exclusive": false,
         "items": [
           {
+            "id": "m222",
+            "label": "222枚OVER",
+            "rank": "ge2"
+          },
+          {
+            "id": "m456",
+            "label": "456枚OVER",
+            "rank": "ge4"
+          },
+          {
             "id": "m555",
-            "label": "555枚",
+            "label": "555枚OVER",
             "rank": "ge5"
           },
           {
             "id": "m666",
-            "label": "666枚",
+            "label": "666枚OVER",
             "rank": "eq6"
           }
         ]
