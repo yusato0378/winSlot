@@ -8,37 +8,31 @@
   "koyakuName": null,
   "settings": {
     "1": {
-      "big": 272,
+      "big": 197,
       "reg": null,
       "koyaku": null,
       "payout": 97.7
     },
     "2": {
-      "big": 269,
+      "big": 194,
       "reg": null,
       "koyaku": null,
-      "payout": 98.8
-    },
-    "3": {
-      "big": 257,
-      "reg": null,
-      "koyaku": null,
-      "payout": 101.2
+      "payout": 99.2
     },
     "4": {
-      "big": 242,
+      "big": 182,
       "reg": null,
       "koyaku": null,
-      "payout": 105.6
+      "payout": 104.4
     },
     "5": {
-      "big": 236,
+      "big": 173,
       "reg": null,
       "koyaku": null,
-      "payout": 110.2
+      "payout": 110.1
     },
     "6": {
-      "big": 227,
+      "big": 169,
       "reg": null,
       "koyaku": null,
       "payout": 114.9
@@ -59,27 +53,32 @@
     "groups": [
       {
         "id": "bonusEnd",
-        "label": "ボーナス終了画面",
-        "exclusive": true,
+        "label": "ボーナス終了画面（炎炎ボーナス・REG）",
+        "exclusive": false,
         "items": [
           {
-            "id": "silhouette",
-            "label": "シルエット赤",
+            "id": "front",
+            "label": "【第8メンバー】正面",
             "rank": "highWeak"
           },
           {
+            "id": "left",
+            "label": "【第8メンバー】左向き",
+            "rank": "highStrong"
+          },
+          {
             "id": "all",
-            "label": "全員集合",
+            "label": "【第8メンバー】全員集合",
             "rank": "ge4"
           },
           {
             "id": "red9",
-            "label": "赤枠9人",
+            "label": "【第8メンバー】赤枠9人",
             "rank": "ge5"
           },
           {
             "id": "gold",
-            "label": "金枠",
+            "label": "【仲間全員集合】金枠",
             "rank": "eq6"
           }
         ]

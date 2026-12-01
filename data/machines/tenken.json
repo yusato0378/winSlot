@@ -95,6 +95,16 @@
         "exclusive": false,
         "items": [
           {
+            "id": "bronze",
+            "label": "銅",
+            "rank": "ge2"
+          },
+          {
+            "id": "silver",
+            "label": "銀",
+            "rank": "ge3"
+          },
+          {
             "id": "gold",
             "label": "金",
             "rank": "ge4"
@@ -142,6 +152,11 @@
             "id": "purple",
             "label": "紫",
             "rank": "ge4"
+          },
+          {
+            "id": "red",
+            "label": "赤",
+            "rank": "ge2"
           }
         ]
       },
@@ -154,6 +169,23 @@
             "id": "ep12",
             "label": "第12話",
             "rank": "ge4"
+          }
+        ]
+      },
+      {
+        "id": "medal",
+        "label": "獲得枚数表示",
+        "exclusive": false,
+        "items": [
+          {
+            "id": "o456",
+            "label": "456枚OVER",
+            "rank": "ge4"
+          },
+          {
+            "id": "o666",
+            "label": "666枚OVER",
+            "rank": "eq6"
           }
         ]
       }
