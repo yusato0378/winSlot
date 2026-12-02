@@ -30,6 +30,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9806077794369384"
          crossorigin="anonymous"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://www.pachislot-setting.com/"},{"@type":"ListItem","position":2,"name":"スマスロ 鉄拳6","item":"https://www.pachislot-setting.com/machines/tekken6/"},{"@type":"ListItem","position":3,"name":"スマスロ 鉄拳6 設定推測要素","item":"https://www.pachislot-setting.com/setGuessElement/tekken6/"}]}</script>
+<!-- recheck: 2026-12-03 -->
 </head>
 <body>
     <div class="app-container ge-container">
@@ -47,10 +48,14 @@
                 <h2 class="card-title"><span class="card-icon">&#128204;</span> 目次</h2>
                 <ul class="ge-toc">
                     <li><a href="#trophy">ケロットトロフィー</a></li>
+                    <li><a href="#hatsuatari">CZ・ボーナス・AT初当たり確率</a></li>
                     <li><a href="#at-direct">AT直撃確率</a></li>
+                    <li><a href="#bonus-direct">ボーナス直撃抽選</a></li>
                     <li><a href="#hikmodoshi">引き戻しモード移行率</a></li>
+                    <li><a href="#red-chance">鉄拳チャンス（赤）選択率</a></li>
                     <li><a href="#episode">エピソードボーナス発生率</a></li>
-                    <li><a href="#bb-end">AT中BB終了時背景</a></li>
+                    <li><a href="#cz-mode">CZモード振り分け</a></li>
+                    <li><a href="#bb-end">AT中BB終了画面</a></li>
                     <li><a href="#spec">基本スペック</a></li>
                 </ul>
             </nav>
@@ -58,7 +63,7 @@
             <!-- ケロットトロフィー -->
             <section class="card ge-section" id="trophy">
                 <h2 class="card-title"><span class="card-icon">&#127942;</span> ケロットトロフィー</h2>
-                <p class="ge-desc">ケロットトロフィーの色で設定を示唆します。虹トロフィーなら設定6確定です。</p>
+                <p class="ge-desc">リール左側に出る<strong>ケロットトロフィー</strong>の色で設定を示唆します。出現する可能性があるのは、<strong>通常時（初当たり）BIG終了時</strong>・<strong>コンティニューゾーン終了（失敗）時</strong>・<strong>エンディング終了時</strong>・<strong>デビルクライマックスバトル敗北時（通常移行時）</strong>です。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
@@ -66,45 +71,97 @@
                             <tr><th>トロフィー</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>銅</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上</span></td></tr>
-                            <tr><td>銀</td><td><span class="ge-badge-inline ge-badge-confirm3">設定3以上</span></td></tr>
-                            <tr><td>金</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上</span></td></tr>
-                            <tr><td>ケロット柄</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上</span></td></tr>
-                            <tr><td>虹</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6確定</span></td></tr>
+                            <tr><td>銅</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>銀</td><td><span class="ge-badge-inline ge-badge-confirm3">設定3以上濃厚</span></td></tr>
+                            <tr><td>金</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>ケロット柄</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
+                            <tr><td>虹</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ 示唆内容は、なな徹（2026年3月18日更新）と1geki（2026年8月3日更新）で一致しています。ただし、なな徹は「従来機種からの予想」「示唆内容は調査中」と注記しており、確定情報としては扱っていません。出現率は未公表です。</p>
+            </section>
+
+            <!-- CZ・ボーナス・AT初当たり確率 -->
+            <section class="card ge-section" id="hatsuatari">
+                <h2 class="card-title"><span class="card-icon">&#127919;</span> CZ・ボーナス・AT初当たり確率</h2>
+                <p class="ge-desc">ツールへの入力は<strong>ボーナス初当たり</strong>と<strong>AT初当たり</strong>の回数です。設定差が大きいのはAT初当たりで、設定4から大きく軽くなります。</p>
+
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>CZ</th><th>ボーナス初当たり</th><th>AT初当たり</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/488.6</td><td>1/264.7</td><td>1/497.0</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/485.3</td><td>1/261.5</td><td>1/484.1</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/470.5</td><td>1/255.3</td><td>1/456.8</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/461.8</td><td>1/227.6</td><td>1/397.6</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/458.0</td><td>1/220.3</td><td>1/366.4</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/452.8</td><td>1/218.5</td><td>1/358.5</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）と1geki（2026年8月3日更新）で一致しています。小役確率は全設定共通で、設定差はありません（なな徹、2026年3月18日更新）。</p>
             </section>
 
             <!-- AT直撃確率 -->
             <section class="card ge-section" id="at-direct">
                 <h2 class="card-title"><span class="card-icon">&#9889;</span> AT直撃確率</h2>
-                <p class="ge-desc">AT直撃確率に大きな設定差があります。設定1と設定6で約3倍の差がある重要な判別要素です。</p>
+                <p class="ge-desc">通常時は成立役を問わず<strong>鉄拳RUSH（AT）直撃</strong>を抽選しており、設定1と設定6で3倍以上の差があります。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>AT直撃確率</th><th class="ge-col-diff">設定1との差</th></tr>
+                            <tr><th>設定</th><th>AT直撃確率</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>1/12580.4</td><td class="ge-diff-base">―</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/3565.2</td><td class="ge-diff-up3">約3倍</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/12580.4</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/10774.5</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/7471.1</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/5347.4</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/3840.1</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/3565.2</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）と1geki（2026年8月3日更新）で一致しています。</p>
 
                 <div class="ge-highlight-box">
                     <div class="ge-highlight-title">判別のポイント</div>
                     <ul class="ge-highlight-list">
-                        <li><strong>AT直撃：</strong>設定1と6で約3倍の差 → AT直撃が発生すれば高設定のチャンス</li>
+                        <li><strong>AT直撃：</strong>設定1と6で3倍以上の差 → 1日に複数回の直撃があれば高設定のチャンス</li>
                     </ul>
                 </div>
+            </section>
+
+            <!-- ボーナス直撃抽選 -->
+            <section class="card ge-section" id="bonus-direct">
+                <h2 class="card-title"><span class="card-icon">&#127826;</span> ボーナス直撃抽選</h2>
+                <p class="ge-desc">レア役での<strong>ボーナス直撃</strong>は、設定1〜3と設定4〜6の2段階で差があります。直撃当選時は前兆を経てボーナスを告知します。</p>
+
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>弱チェリー・スイカ・チャンス目</th><th>強チェリー</th><th>合算</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>約0.4%</td><td>約12.5%</td><td>約1/1915.3</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>約0.4%</td><td>約12.5%</td><td>約1/1915.3</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>約0.4%</td><td>約12.5%</td><td>約1/1915.3</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>約1.6%</td><td>約18.0%</td><td>約1/899.8</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>約1.6%</td><td>約18.0%</td><td>約1/899.8</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>約1.6%</td><td>約18.0%</td><td>約1/899.8</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）と1geki（2026年8月3日更新）で一致しています（1gekiは設定1〜3・設定4〜6をまとめて掲載）。</p>
             </section>
 
             <!-- 引き戻しモード移行率 -->
             <section class="card ge-section" id="hikmodoshi">
                 <h2 class="card-title"><span class="card-icon">&#128260;</span> 引き戻しモード移行率</h2>
-                <p class="ge-desc">引き戻しモードへの移行率に設定差があります。</p>
+                <p class="ge-desc">コンティニューゾーン終了後、通常時に戻ってからの<strong>引き戻しモード</strong>への移行率に設定差があります。移行すれば99pt+αまでに鉄拳RUSHが発動します。デビルRUSH終了時も同じ抽選が行われます。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
@@ -113,48 +170,114 @@
                         </thead>
                         <tbody>
                             <tr><td class="ge-setting s1">設定1</td><td>10.2%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>10.9%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>12.5%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>14.1%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>16.4%</td></tr>
                             <tr><td class="ge-setting s6">設定6</td><td>17.2%</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）と1geki（2026年8月3日更新）で一致しています。コンティニューゾーン中の引き戻しは含みません。100pt到達まではUIが赤く光ります。</p>
+            </section>
+
+            <!-- 鉄拳チャンス（赤）選択率 -->
+            <section class="card ge-section" id="red-chance">
+                <h2 class="card-title"><span class="card-icon">&#128165;</span> 鉄拳チャンス（赤）選択率</h2>
+                <p class="ge-desc">鉄拳チャンス初当たり時に、バトル抽選が優遇される<strong>鉄拳チャンス（赤）</strong>が選ばれる割合に設定差があります。</p>
+
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>赤の選択率</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>約4%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>約5%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>約7%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>約8%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>約10%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>約13%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）と1geki（2026年8月3日更新）で一致しています。</p>
             </section>
 
             <!-- エピソードボーナス発生率 -->
             <section class="card ge-section" id="episode">
                 <h2 class="card-title"><span class="card-icon">&#128214;</span> エピソードボーナス発生率</h2>
-                <p class="ge-desc">エピソードボーナスの発生率に設定差があります。高設定ほど発生しやすくなります。</p>
+                <p class="ge-desc">通常時の<strong>赤7BB</strong>開始時の一部で発生する<strong>エピソードボーナス</strong>に設定差があります。判明しているのは設定1と設定6の値だけです。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>発生率</th><th class="ge-col-diff">設定1との差</th></tr>
+                            <tr><th>設定</th><th>発生率</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>約2%</td><td class="ge-diff-base">―</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>約13%</td><td class="ge-diff-up3">×6.5</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>約2%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>未公表</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>未公表</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>未公表</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>未公表</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>約13%</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新、設定2〜5は「調査中」）と1geki（2026年8月3日更新、設定2〜5は「???」）で一致しています。</p>
             </section>
 
-            <!-- AT中BB終了時背景 -->
+            <!-- CZモード振り分け -->
+            <section class="card ge-section" id="cz-mode">
+                <h2 class="card-title"><span class="card-icon">&#128202;</span> CZモード振り分け</h2>
+                <p class="ge-desc">CZ失敗（終了）時に選ばれる<strong>CZモード</strong>に設定差があり、高設定ほどモードA以外が選ばれやすくなります。滞在するCZモードに応じてCZ当選期待度が変わります。</p>
+
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>約75.0%</td><td>約20.0%</td><td>約3.5%</td><td>約0.9%</td><td>約0.6%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>約73.6%</td><td>約20.3%</td><td>約4.2%</td><td>約1.3%</td><td>約0.6%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>約69.5%</td><td>約21.5%</td><td>約5.5%</td><td>約2.4%</td><td>約1.2%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>約65.6%</td><td>約22.1%</td><td>約6.6%</td><td>約3.8%</td><td>約1.9%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>約63.9%</td><td>約22.4%</td><td>約7.4%</td><td>約4.2%</td><td>約2.2%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>約62.7%</td><td>約22.5%</td><td>約7.8%</td><td>約4.5%</td><td>約2.5%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新、「CZ失敗時」と表記）と1geki（2026年8月3日更新、「CZ終了時」と表記）で数値は一致しています。通常時のモード・規定ポイント振り分けにも設定差がありますが、両サイトとも記号（期待度）での掲載で、設定別の数値は未公表です。</p>
+            </section>
+
+            <!-- AT中BB終了画面 -->
             <section class="card ge-section" id="bb-end">
-                <h2 class="card-title"><span class="card-icon">&#127912;</span> AT中BB終了時背景</h2>
-                <p class="ge-desc">AT中のBB終了時に赤背景が出現した場合、設定4以上濃厚です。</p>
+                <h2 class="card-title"><span class="card-icon">&#127912;</span> AT中BB終了画面</h2>
+                <p class="ge-desc">AT中のBB終了画面は、<strong>鉄拳チャンス中（鉄拳チャンス経由）</strong>なら設定示唆、それ以外なら鉄拳チャンス突入の示唆です。設定4以上濃厚になるのは、<strong>鉄拳チャンス中</strong>に赤背景（一八・平八・一美）が出たときだけです。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
-                            <tr><th>パターン</th><th>示唆内容</th></tr>
+                            <tr><th>終了画面</th><th>鉄拳チャンス中以外</th><th>鉄拳チャンス中</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>赤背景</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>ラース（青背景）</td><td><span class="ge-badge-inline ge-badge-default">基本パターン</span></td><td><span class="ge-badge-inline ge-badge-default">基本パターン</span></td></tr>
+                            <tr><td>シャオユウ（青背景）</td><td><span class="ge-badge-inline ge-badge-default">基本パターン</span></td><td><span class="ge-badge-inline ge-badge-default">基本パターン</span></td></tr>
+                            <tr><td>キング（青背景）</td><td><span class="ge-badge-inline ge-badge-default">基本パターン</span></td><td><span class="ge-badge-inline ge-badge-default">基本パターン</span></td></tr>
+                            <tr><td>仁（緑背景）</td><td><span class="ge-badge-inline ge-badge-default">鉄拳チャンス期待度50%</span></td><td>出現しない</td></tr>
+                            <tr><td>一八（赤背景）</td><td><span class="ge-badge-inline ge-badge-default">鉄拳チャンス濃厚</span></td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>平八（赤背景）</td><td><span class="ge-badge-inline ge-badge-default">鉄拳チャンス濃厚＋赤鉄拳チャンス期待度アップ</span></td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>一美（赤背景）</td><td><span class="ge-badge-inline ge-badge-default">赤鉄拳チャンス濃厚</span></td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（2026年3月18日更新）と1geki（2026年8月3日更新）で一致しています。鉄拳チャンス中の青背景は、選択キャラの画面がデフォルトです。鉄拳チャンスに突入するときの終了画面は設定示唆ではありません。通常時（初当たり）BIG終了画面とAT終了画面はモード・規定ポイントの示唆で、設定示唆ではありません。以前の版は「AT中BB終了時の赤背景＝設定4以上濃厚」と条件なしで書いていましたが、鉄拳チャンス中以外の赤背景は鉄拳チャンスの示唆です。</p>
 
                 <div class="ge-external-link">
-                    <a href="https://1geki.jp/slot/l_tekken6/0/" target="_blank" rel="noopener">&#128247; 詳細はこちら（1GEKI.jp）</a>
+                    <a href="https://nana-press.com/kaiseki/machine/1069/34074/" target="_blank" rel="noopener">&#128203; 設定差・設定示唆の詳細（なな徹）</a>
+                </div>
+                <div class="ge-external-link">
+                    <a href="https://1geki.jp/slot/l_tekken6/0/" target="_blank" rel="noopener">&#128247; 設定差・終了画面の詳細（1GEKI.jp）</a>
                 </div>
             </section>
 
@@ -167,11 +290,16 @@
                             <tr><th>設定</th><th>出玉率</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>97.7%</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>113.1%</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>97.9%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>98.9%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>100.5%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>105.2%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>110.3%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>114.9%</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（2026年3月26日更新）と1geki（2026年8月3日更新）で一致しています。以前の版の出玉率（設定1 97.7%・設定6 113.1%）は誤りだったため直しました。</p>
             </section>
 
             

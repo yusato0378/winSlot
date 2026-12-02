@@ -91,12 +91,12 @@
       },
       {
         "id": "bbBg",
-        "label": "AT中のBB終了時背景",
+        "label": "鉄拳チャンス中のAT中BB終了画面",
         "exclusive": false,
         "items": [
           {
             "id": "red",
-            "label": "赤背景",
+            "label": "赤背景（一八・平八・一美）",
             "rank": "ge4"
           }
         ]

@@ -30,6 +30,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9806077794369384"
          crossorigin="anonymous"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://www.pachislot-setting.com/"},{"@type":"ListItem","position":2,"name":"プリズムナナ","item":"https://www.pachislot-setting.com/machines/prism_nana/"},{"@type":"ListItem","position":3,"name":"プリズムナナ 設定推測要素","item":"https://www.pachislot-setting.com/setGuessElement/prismNana/"}]}</script>
+    <!-- recheck: 2026-12-03 -->
 </head>
 <body>
     <div class="app-container ge-container">
@@ -49,8 +50,9 @@
                     <li><a href="#end-screen">ボーナス終了画面</a></li>
                     <li><a href="#kaiwa">通常時会話演出</a></li>
                     <li><a href="#pripri-voice">プリプリゾーン終了時ボイス</a></li>
-                    <li><a href="#get-mai">獲得枚数による示唆</a></li>
-                    <li><a href="#reel-lock">リールロック発生率</a></li>
+                    <li><a href="#get-mai">獲得枚数表示</a></li>
+                    <li><a href="#sp-song">スペシャルボーナスの楽曲</a></li>
+                    <li><a href="#reel-lock">ボーナス中のリールロック発生率</a></li>
                     <li><a href="#spec">基本スペック</a></li>
                 </ul>
             </nav>
@@ -58,7 +60,7 @@
             <!-- ボーナス終了画面 -->
             <section class="card ge-section" id="end-screen">
                 <h2 class="card-title"><span class="card-icon">&#127912;</span> ボーナス終了画面</h2>
-                <p class="ge-desc">ボーナス終了時のキャラクターで設定を示唆します。</p>
+                <p class="ge-desc">（上位）ST中のボーナス（スーパープリズムボーナス・プリズムボーナス・プリズムチャンス）の終了画面で設定を示唆します。基本はイタルで、アル/ミク/しるべ以降は特定設定以上が濃厚になります。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
@@ -66,43 +68,89 @@
                             <tr><th>終了画面</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>イタル</td><td><span class="ge-badge-inline ge-badge-default">基本パターン</span></td></tr>
+                            <tr><td>イタル</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
                             <tr><td>アスカ / コトネ</td><td><span class="ge-badge-inline ge-badge-even">偶数示唆</span></td></tr>
+                            <tr><td>イタル / アスカ / コトネ</td><td><span class="ge-badge-inline ge-badge-default">高設定示唆</span></td></tr>
+                            <tr><td>アル / ミク / しるべ</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
                             <tr><td>マコ</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
                             <tr><td>全員制服</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
                             <tr><td>全員水着</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-desc">設定別の出現率は次のとおりです。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>イタル</th><th>アスカ/コトネ</th><th>イタル/アスカ/コトネ</th><th>アル/ミク/しるべ</th><th>マコ</th><th>全員制服</th><th>全員水着</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>50.00%</td><td>37.50%</td><td>12.50%</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>37.50%</td><td>49.12%</td><td>12.50%</td><td>0.88%</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>46.00%</td><td>37.50%</td><td>15.63%</td><td>0.88%</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>37.50%</td><td>45.61%</td><td>15.63%</td><td>0.88%</td><td>0.39%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>42.09%</td><td>37.50%</td><td>18.75%</td><td>0.88%</td><td>0.39%</td><td>0.39%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>37.50%</td><td>41.70%</td><td>18.75%</td><td>0.88%</td><td>0.39%</td><td>0.39%</td><td>0.39%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 示唆内容と出現率は、なな徹（2026年1月5日更新）と1geki（2026年1月21日更新）で一致しています（なな徹は基本パターンを「デフォルト」、1gekiは「基本パターン」と表記）。以前の版は「イタル/アスカ/コトネ（高設定示唆）」と「アル/ミク/しるべ（設定2以上濃厚）」が抜けていました。</p>
 
                 <div class="ge-external-link">
-                    <a href="https://nana-press.com/kaiseki/machine/1068/33391/" target="_blank" rel="noopener">&#128247; 終了画面の画像付き詳細はこちら（ナナプレス）</a>
+                    <a href="https://nana-press.com/kaiseki/machine/1068/33421/" target="_blank" rel="noopener">&#128247; ボーナス終了画面の画像付き詳細（なな徹）</a>
+                </div>
+                <div class="ge-external-link">
+                    <a href="https://1geki.jp/slot/l_prismnana/0/" target="_blank" rel="noopener">&#128203; 設定差・終了画面（1geki）</a>
                 </div>
             </section>
 
             <!-- 通常時会話演出 -->
             <section class="card ge-section" id="kaiwa">
                 <h2 class="card-title"><span class="card-icon">&#128172;</span> 通常時会話演出</h2>
-                <p class="ge-desc">通常時の会話演出のセリフで設定を示唆します。</p>
+                <p class="ge-desc">通常時にイタル（至）がピンク文字で「今日はロケットの打ち上げ日和だね！」と話したとき、アスカ（飛鳥）の緑文字の返答で設定を示唆します。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
-                            <tr><th>セリフ</th><th>示唆内容</th></tr>
+                            <tr><th>アスカの返答</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>「雲ひとつない」</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上</span></td></tr>
-                            <tr><td>「運命の出会い」</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上</span></td></tr>
-                            <tr><td>「虹」</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6</span></td></tr>
+                            <tr><td>「そうね、きれいな青空ね」</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
+                            <tr><td>「天気がいい日は外でぐっすり昼寝をしたいわね」</td><td><span class="ge-badge-inline ge-badge-even">偶数示唆</span></td></tr>
+                            <tr><td>「踊りたくなってしまうような天気ね！」</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆（弱）</span></td></tr>
+                            <tr><td>「晴れた空を見てロケットって…至ちゃんのロケット愛は流石ね」</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（強）</span></td></tr>
+                            <tr><td>「そうね、雲一つない晴れた天気ね！」</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>「こういった爽やかな日に運命の出会いは起こるのよ！」</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
+                            <tr><td>「そうね、雨上がりの虹が見えるさわやかな天気ね～！」</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
+                </div>
+                <p class="ge-desc">設定別の出現率は次のとおりです。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>きれいな青空</th><th>昼寝</th><th>踊りたく</th><th>ロケット愛</th><th>雲一つない</th><th>運命の出会い</th><th>虹</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>43.75%</td><td>31.25%</td><td>18.75%</td><td>6.25%</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>31.25%</td><td>43.75%</td><td>18.75%</td><td>6.25%</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>37.50%</td><td>28.13%</td><td>21.88%</td><td>12.50%</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>28.13%</td><td>37.11%</td><td>21.88%</td><td>12.50%</td><td>0.39%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>30.47%</td><td>25.00%</td><td>25.00%</td><td>18.75%</td><td>0.39%</td><td>0.39%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>25.00%</td><td>30.08%</td><td>25.00%</td><td>18.75%</td><td>0.39%</td><td>0.39%</td><td>0.39%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 出現率は、なな徹（2026年1月5日更新）と1geki（2026年1月21日更新）で一致しています。「きれいな青空」の意味は、なな徹が「デフォルト」、1gekiが「奇数設定示唆」と、サイト間で表記が食い違っています（出現率は奇数設定でやや高め）。以前の版は「雲ひとつない」「運命の出会い」「虹」の3つだけで、偶数示唆・高設定示唆（弱）（強）のセリフが抜けていました。</p>
+                <div class="ge-external-link">
+                    <a href="https://nana-press.com/kaiseki/machine/1068/34298/" target="_blank" rel="noopener">&#128203; 通常時の会話演出による設定示唆（なな徹）</a>
                 </div>
             </section>
 
             <!-- プリプリゾーン終了時ボイス -->
             <section class="card ge-section" id="pripri-voice">
                 <h2 class="card-title"><span class="card-icon">&#127908;</span> プリプリゾーン終了時ボイス</h2>
-                <p class="ge-desc">プリプリゾーン終了時のボイスで設定を示唆します。</p>
+                <p class="ge-desc">プリプリゾーンのボス戦で敗北したときの終了画面で液晶をタッチすると発生するボイスで設定を示唆します。ステージが進んでいるほど456%・666%が出やすくなります。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
@@ -110,36 +158,151 @@
                             <tr><th>ボイス</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>「456%」</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上</span></td></tr>
-                            <tr><td>「666%」</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                            <tr><td>「今日は気分がいいです」</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
+                            <tr><td>「今日偶然出会ったけどこれからもよろしくね！」</td><td><span class="ge-badge-inline ge-badge-even">偶数示唆</span></td></tr>
+                            <tr><td>「さぁーてやる気が出てきたぞぉ～！やる気度456％！」</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>「さぁーてやる気が出てきたぞぉ～！やる気度666％！」</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-desc">ステージ別・設定別の出現率は次のとおりです。</p>
+                <p class="ge-desc"><strong>宇宙ステージ</strong></p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>気分</th><th>偶然</th><th>456%</th><th>666%</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>62.50%</td><td>37.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>37.50%</td><td>62.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>62.50%</td><td>37.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>37.50%</td><td>61.72%</td><td>0.78%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>61.72%</td><td>37.50%</td><td>0.78%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>37.50%</td><td>60.94%</td><td>0.78%</td><td>0.78%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-desc"><strong>氷ステージ</strong></p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>気分</th><th>偶然</th><th>456%</th><th>666%</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>62.50%</td><td>37.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>37.50%</td><td>62.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>62.50%</td><td>37.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>37.50%</td><td>60.94%</td><td>1.56%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>60.94%</td><td>37.50%</td><td>1.56%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>37.50%</td><td>59.38%</td><td>1.56%</td><td>1.56%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-desc"><strong>炎ステージ</strong></p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>気分</th><th>偶然</th><th>456%</th><th>666%</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>62.50%</td><td>37.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>37.50%</td><td>62.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>62.50%</td><td>37.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>37.50%</td><td>59.38%</td><td>3.13%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>59.38%</td><td>37.50%</td><td>3.13%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>37.50%</td><td>56.25%</td><td>3.13%</td><td>3.13%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-desc"><strong>お菓子ステージ</strong></p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>気分</th><th>偶然</th><th>456%</th><th>666%</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>62.50%</td><td>37.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>37.50%</td><td>62.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>62.50%</td><td>37.50%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>37.50%</td><td>50.00%</td><td>12.50%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>50.00%</td><td>37.50%</td><td>12.50%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>37.50%</td><td>37.50%</td><td>12.50%</td><td>12.50%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 示唆内容と出現率は、なな徹（2026年5月10日更新）と1geki（2026年1月21日更新）で一致しています。「今日は気分がいいです」の意味は、なな徹が「デフォルト」、1gekiが「奇数設定示唆」と、サイト間で表記が食い違っています。以前の版は「気分」「偶然」のボイスが抜けていました。</p>
+                <p class="ge-desc">このほか「これからもよろしくね」（デフォルト）、「そろそろ調子を上げていきますか」（通常B以上期待度アップ）、「悪者は宇宙の果てまでぶっとばしちゃうぞ」（通常B以上濃厚）、「気合いれていくよ」（チャンス以上濃厚）、「大好きだって言ってるんです」「私をずっと守ってくれますか」「私ね…君のこと…好き…だよ」（当該周期で当選濃厚）のボイスもありますが、これらはモード・周期の示唆で、設定示唆ではありません。</p>
+                <div class="ge-external-link">
+                    <a href="https://nana-press.com/kaiseki/machine/1068/34174/" target="_blank" rel="noopener">&#128203; プリプリゾーン終了時のボイスによる示唆（なな徹）</a>
+                </div>
             </section>
 
-            <!-- 獲得枚数による示唆 -->
+            <!-- 獲得枚数表示 -->
             <section class="card ge-section" id="get-mai">
-                <h2 class="card-title"><span class="card-icon">&#9889;</span> 獲得枚数による示唆</h2>
-                <p class="ge-desc">AT終了時の獲得枚数表示で設定を示唆します。</p>
+                <h2 class="card-title"><span class="card-icon">&#9889;</span> 獲得枚数表示</h2>
+                <p class="ge-desc">（上位）ST中のボーナスで表示される獲得枚数が特定の値なら、特定設定以上が濃厚になります。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
-                            <tr><th>獲得枚数</th><th>示唆内容</th></tr>
+                            <tr><th>獲得枚数表示</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>OVER 222</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上</span></td></tr>
-                            <tr><td>OVER 456</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上</span></td></tr>
-                            <tr><td>OVER 666</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6</span></td></tr>
+                            <tr><td>222枚</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>456枚</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>666枚</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
+                </div>
+                <p class="ge-note">※ 示唆内容は、なな徹（2025年12月5日更新）と1geki（2026年1月21日更新）で一致しています。出現率は未公表です。表示のタイミングは、なな徹は「（上位）ST中のボーナス」としており、1gekiは「ゾロ目や456枚overの獲得枚数表示」とだけ書いています。以前の版は「AT終了時」「OVER 222」と書いていましたが、両サイトとも「AT終了時」とはしていないため直しました。</p>
+                <div class="ge-external-link">
+                    <a href="https://nana-press.com/kaiseki/machine/1068/33420/" target="_blank" rel="noopener">&#128247; 獲得枚数表示の設定示唆（なな徹）</a>
+                </div>
+            </section>
+
+            <!-- スペシャルボーナスの楽曲 -->
+            <section class="card ge-section" id="sp-song">
+                <h2 class="card-title"><span class="card-icon">&#127925;</span> スペシャルボーナスの楽曲</h2>
+                <p class="ge-desc">スペシャルボーナス（SPECIAL BONUS）開始時に流れる楽曲で設定を示唆します。</p>
+
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>楽曲</th><th>示唆内容</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>YOUR PRISM</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
+                            <tr><td>愛の[i]nfection</td><td><span class="ge-badge-inline ge-badge-even">偶数示唆</span></td></tr>
+                            <tr><td>星空リンカネーション</td><td><span class="ge-badge-inline ge-badge-default">高設定示唆</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>YOUR PRISM</th><th>愛の[i]nfection</th><th>星空リンカネーション</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>68.75%</td><td>25.00%</td><td>6.25%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>56.25%</td><td>37.50%</td><td>6.25%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>62.50%</td><td>25.00%</td><td>12.50%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>50.00%</td><td>37.50%</td><td>12.50%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>56.25%</td><td>25.00%</td><td>18.75%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>43.75%</td><td>37.50%</td><td>18.75%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年1月5日更新）と1geki（2026年1月21日更新）で一致しています。</p>
+                <p class="ge-desc">このほか、スマコレの「スマTALK」（回答の文字色）とガチャ（カードのランク、SSほど高設定期待度が高い）でも設定を示唆しますが、示唆の詳細と出現率は未公表です（なな徹、2026年1月5日更新）。</p>
+                <div class="ge-external-link">
+                    <a href="https://nana-press.com/kaiseki/machine/1068/34175/" target="_blank" rel="noopener">&#128203; スペシャルボーナスの楽曲による設定示唆（なな徹）</a>
                 </div>
             </section>
 
             <!-- リールロック発生率 -->
             <section class="card ge-section" id="reel-lock">
-                <h2 class="card-title"><span class="card-icon">&#128274;</span> リールロック発生率</h2>
-                <p class="ge-desc">リールロックの発生率に設定差があります。高設定ほど発生しやすくなります。</p>
+                <h2 class="card-title"><span class="card-icon">&#128274;</span> ボーナス中のリールロック発生率</h2>
+                <p class="ge-desc">（上位）ST中のボーナス（スーパープリズムボーナス・プリズムボーナス・プリズムチャンス）中に発生する、全マスのボーナス確率を一気に上げるリールロックの発生率に設定差があります。高設定ほど発生しやすくなります。</p>
 
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
@@ -147,28 +310,41 @@
                             <tr><th>設定</th><th>発生率</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1/2</td><td>1/1335.9</td></tr>
-                            <tr><td class="ge-setting s3">設定3/4</td><td>1/1195.4</td></tr>
-                            <tr><td class="ge-setting s5">設定5/6</td><td>1/1099.2</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/1335.9</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/1335.9</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/1195.4</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/1195.4</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/1099.2</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/1099.2</td></tr>
                         </tbody>
                     </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年2月25日更新）と1geki（2026年1月21日更新）で一致しています。通常時のリールロック3段階到達時に発生するロングフリーズ（1/163089）は、設定1の値しか公表されていません（なな徹、2026年1月22日更新）。</p>
+                <div class="ge-external-link">
+                    <a href="https://nana-press.com/kaiseki/machine/1068/33413/" target="_blank" rel="noopener">&#128203; ボーナス中のリールロック発生率（なな徹）</a>
                 </div>
             </section>
 
             <!-- 基本スペック -->
             <section class="card ge-section" id="spec">
                 <h2 class="card-title"><span class="card-icon">&#128203;</span> 基本スペック</h2>
+                <p class="ge-desc">ツールへの入力は<strong>初当たり</strong>（ST初当たり）の回数です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>初当り</th><th>出玉率</th></tr>
+                            <tr><th>設定</th><th>初当たり</th><th>機械割</th></tr>
                         </thead>
                         <tbody>
                             <tr><td class="ge-setting s1">設定1</td><td>1/351.8</td><td>97.7%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/346.9</td><td>98.5%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/337.2</td><td>100.1%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/306.6</td><td>105.5%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/290.1</td><td>110.1%</td></tr>
                             <tr><td class="ge-setting s6">設定6</td><td>1/278.6</td><td>114.9%</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（2025年12月23日更新）と1geki（2026年4月9日更新）で一致しています。小役確率（リプレイ・ベル・チェリー・スイカ・マジカル目）は、1geki（2025年12月7日更新）が全設定共通としており、なな徹も設定別の値を載せていません。</p>
             </section>
 
             
