@@ -63,6 +63,26 @@
         "exclusive": true,
         "items": [
           {
+            "id": "friendsA",
+            "label": "大切な友達A（美琴＆黒子＆初春＆佐天）",
+            "rank": "default"
+          },
+          {
+            "id": "friendsB",
+            "label": "大切な友達B（美琴＆黒子＆初春＆佐天）",
+            "rank": "even"
+          },
+          {
+            "id": "rival",
+            "label": "御坂美琴＆食蜂操祈（枠なし）",
+            "rank": "highWeak"
+          },
+          {
+            "id": "friendsC",
+            "label": "大切な友達C（白枠・Eternal Party濃厚）",
+            "rank": "ignore"
+          },
+          {
             "id": "wedding",
             "label": "ウエディング姿の御坂美琴",
             "rank": "eq6"
@@ -132,6 +152,21 @@
         "exclusive": false,
         "items": [
           {
+            "id": "m087",
+            "label": "087枚（おはな）",
+            "rank": "ge2"
+          },
+          {
+            "id": "m310",
+            "label": "310枚（さてん）",
+            "rank": "ge3"
+          },
+          {
+            "id": "m965",
+            "label": "965枚（くろこ）",
+            "rank": "ge4"
+          },
+          {
             "id": "m456",
             "label": "456枚",
             "rank": "ge4"
@@ -154,6 +189,21 @@
           {
             "id": "m3510",
             "label": "3510枚",
+            "rank": "eq6"
+          },
+          {
+            "id": "m1456",
+            "label": "1456枚",
+            "rank": "ge4"
+          },
+          {
+            "id": "m1555",
+            "label": "1555枚",
+            "rank": "ge5"
+          },
+          {
+            "id": "m1666",
+            "label": "1666枚",
             "rank": "eq6"
           }
         ]
