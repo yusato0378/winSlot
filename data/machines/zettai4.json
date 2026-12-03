@@ -65,17 +65,17 @@
           {
             "id": "aya1",
             "label": "綾①",
-            "rank": "highWeak"
+            "rank": "ignore"
           },
           {
             "id": "aya2",
             "label": "綾②",
-            "rank": "highMid"
+            "rank": "ignore"
           },
           {
             "id": "ayaNatsume",
             "label": "綾と棗",
-            "rank": "highStrong"
+            "rank": "ignore"
           },
           {
             "id": "santa",
@@ -120,8 +120,8 @@
             "rank": "ge4"
           },
           {
-            "id": "kirin",
-            "label": "キリン柄",
+            "id": "ladybug",
+            "label": "テントウムシ柄",
             "rank": "ge5"
           },
           {
