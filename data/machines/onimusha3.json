@@ -58,46 +58,140 @@
     "trialSource": "big",
     "groups": [
       {
-        "id": "bonusEnd",
-        "label": "ボーナス終了画面",
+        "id": "atEnd",
+        "label": "AT終了画面",
         "exclusive": true,
         "items": [
           {
-            "id": "lion",
-            "label": "エンタライオン",
-            "rank": "eq6"
+            "id": "normal",
+            "label": "デフォルト",
+            "rank": "default"
           },
           {
-            "id": "allies",
-            "label": "味方全員",
-            "rank": "ge5"
+            "id": "soukiRobertoTenkai",
+            "label": "蒼鬼＆ロベルト＆天海",
+            "rank": "odd"
           },
           {
-            "id": "nobunaga",
-            "label": "織田信長＆幻魔王織田信長",
+            "id": "akaneOhatsu",
+            "label": "茜＆お初",
+            "rank": "even"
+          },
+          {
+            "id": "arinMinokichi",
+            "label": "阿倫＆みの吉",
+            "rank": "highMid"
+          },
+          {
+            "id": "soukiAkane",
+            "label": "蒼鬼＆茜",
+            "rank": "ge2"
+          },
+          {
+            "id": "wayOfTheSword",
+            "label": "鬼武者 Way of the Sword",
+            "rank": "ge3"
+          },
+          {
+            "id": "genma",
+            "label": "幻魔集合",
             "rank": "ge4"
           },
           {
-            "id": "samanosuke",
-            "label": "左馬介＆ジャック＆平八",
-            "rank": "highMid"
+            "id": "kakusei",
+            "label": "覚醒鬼武者",
+            "rank": "ge5"
+          },
+          {
+            "id": "deformed",
+            "label": "デフォルメキャラ集合",
+            "rank": "eq6"
           }
         ]
       },
       {
-        "id": "regChara",
-        "label": "REG中キャラ紹介（4番目のキャラ）",
+        "id": "trophy",
+        "label": "エンタトロフィー（AT終了画面）",
         "exclusive": false,
         "items": [
           {
-            "id": "lion",
-            "label": "エンタライオン",
-            "rank": "eq6"
+            "id": "bronze",
+            "label": "銅",
+            "rank": "ge2"
           },
           {
-            "id": "nobunaga",
-            "label": "織田信長",
-            "rank": "highMid"
+            "id": "silver",
+            "label": "銀",
+            "rank": "ge3"
+          },
+          {
+            "id": "gold",
+            "label": "金",
+            "rank": "ge4"
+          },
+          {
+            "id": "momiji",
+            "label": "紅葉",
+            "rank": "ge5"
+          },
+          {
+            "id": "rainbow",
+            "label": "虹",
+            "rank": "eq6"
+          }
+        ]
+      },
+      {
+        "id": "medal",
+        "label": "AT中の獲得枚数表示",
+        "exclusive": false,
+        "items": [
+          {
+            "id": "m256",
+            "label": "256枚OVER",
+            "rank": "set",
+            "settings": [
+              2,
+              5,
+              6
+            ]
+          },
+          {
+            "id": "m456",
+            "label": "456枚OVER",
+            "rank": "ge4"
+          },
+          {
+            "id": "m555",
+            "label": "555枚OVER",
+            "rank": "ge5"
+          },
+          {
+            "id": "m666",
+            "label": "666枚OVER",
+            "rank": "eq6"
+          }
+        ]
+      },
+      {
+        "id": "specialAdd",
+        "label": "AT中の特殊上乗せ",
+        "exclusive": false,
+        "items": [
+          {
+            "id": "plus4",
+            "label": "+4G",
+            "rank": "ge4"
+          },
+          {
+            "id": "plus5",
+            "label": "+5G",
+            "rank": "ge5"
+          },
+          {
+            "id": "plus6",
+            "label": "+6G",
+            "rank": "eq6"
           }
         ]
       }

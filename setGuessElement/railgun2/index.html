@@ -30,6 +30,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9806077794369384"
          crossorigin="anonymous"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://www.pachislot-setting.com/"},{"@type":"ListItem","position":2,"name":"スマスロ とある科学の超電磁砲2","item":"https://www.pachislot-setting.com/machines/railgun2/"},{"@type":"ListItem","position":3,"name":"スマスロ とある科学の超電磁砲2 設定推測要素","item":"https://www.pachislot-setting.com/setGuessElement/railgun2/"}]}</script>
+    <!-- recheck: 2026-12-04 -->
 </head>
 <body>
     <div class="app-container ge-container">
@@ -48,8 +49,13 @@
                 <ul class="ge-toc">
                     <li><a href="#end-screen">AT終了画面</a></li>
                     <li><a href="#fujimaru-coin">藤丸コイン</a></li>
-                    <li><a href="#get-mai">獲得枚数</a></li>
-                    <li><a href="#at-prob">AT確率</a></li>
+                    <li><a href="#get-mai">獲得枚数表示・キャラカード</a></li>
+                    <li><a href="#at-prob">AT・CZ確率</a></li>
+                    <li><a href="#state">内部状態・コイン準備移行</a></li>
+                    <li><a href="#cz-coin">超電磁砲コイン出現時のCZ当選率</a></li>
+                    <li><a href="#episode">エピソードBONUS直撃確率</a></li>
+                    <li><a href="#at-stage">AT開始時のステージ選択率</a></li>
+                    <li><a href="#cz-tenjou">AT終了後のCZ間天井振り分け</a></li>
                     <li><a href="#spec">基本スペック</a></li>
                 </ul>
             </nav>
@@ -57,103 +63,335 @@
             <!-- AT終了画面 -->
             <section class="card ge-section" id="end-screen">
                 <h2 class="card-title"><span class="card-icon">&#127912;</span> AT終了画面</h2>
-                <p class="ge-desc">AT終了時の画面で設定を示唆します。特定キャラの出現で高設定が濃厚となります。</p>
-
+                <p class="ge-desc">AT「超電磁砲DRIVE」終了時の画面の種類で設定を示唆します。大切な友達A（美琴＆黒子＆初春＆佐天）がデフォルト画面です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
                             <tr><th>終了画面</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>ウエディング姿の御坂美琴</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
-                            <tr><td>御坂美琴&食蜂操祈（金枠）</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
-                            <tr><td>寝起き御坂美琴（紫枠）</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
-                            <tr><td>婚后一派（赤枠）</td><td><span class="ge-badge-inline ge-badge-confirm3">設定3以上濃厚</span></td></tr>
-                            <tr><td>白井黒子&初春&佐天（赤枠）</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
-                            <tr><td>御坂美琴&ミサカ妹</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（強）</span></td></tr>
+                            <tr><td>【大切な友達A】御坂美琴＆白井黒子＆初春飾利＆佐天涙子</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
+                            <tr><td>【大切な友達B】御坂美琴＆白井黒子＆初春飾利＆佐天涙子</td><td><span class="ge-badge-inline ge-badge-even">偶数設定示唆</span></td></tr>
+                            <tr><td>【ライバル】御坂美琴＆食蜂操祈（枠なし）</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆（弱）</span></td></tr>
+                            <tr><td>【姉妹】御坂美琴＆御坂妹</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（強）</span></td></tr>
+                            <tr><td>【大切な友達D】白井黒子＆初春飾利＆佐天涙子（赤枠）</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>【婚后一派】婚后光子＆湾内絹保＆泡浮万彬（赤枠）</td><td><span class="ge-badge-inline ge-badge-confirm3">設定3以上濃厚</span></td></tr>
+                            <tr><td>【寝起き】御坂美琴（紫枠）</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>【ライバル】御坂美琴＆食蜂操祈（金枠）</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
+                            <tr><td>【ウエディング姿】御坂美琴（虹枠）</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
-
+                <p class="ge-desc">このほか、【大切な友達C】御坂美琴＆白井黒子＆初春飾利＆佐天涙子＆御坂妹（白枠）は引き戻し特化ゾーン「Eternal Party」濃厚の画面で、設定示唆ではありません。</p>
+                <p class="ge-note">※ 示唆内容はなな徹（2026年11月23日更新）と1geki（2026年1月16日更新）で一致しています。以前の版はデフォルト・偶数設定示唆・高設定示唆（弱）の画面が抜けていたため足しました。各画面の出現率は、なな徹では「調査中」、1gekiでも未公表です。</p>
                 <div class="ge-external-link">
-                    <a href="https://altema.jp/pachimo/llailgun2settei" target="_blank" rel="noopener">&#128247; 終了画面の画像付き詳細はこちら（altema）</a>
+                    <a href="https://nana-press.com/kaiseki/machine/1041/32780/" target="_blank" rel="noopener">&#128203; AT終了画面（藤丸コイン）の示唆内容（なな徹）</a>
+                </div>
+                <div class="ge-external-link">
+                    <a href="https://1geki.jp/slot/l_railgun2/0/" target="_blank" rel="noopener">&#128247; 終了画面の画像付き詳細はこちら（1GEKI.jp）</a>
                 </div>
             </section>
 
             <!-- 藤丸コイン -->
             <section class="card ge-section" id="fujimaru-coin">
                 <h2 class="card-title"><span class="card-icon">&#129689;</span> 藤丸コイン</h2>
-                <p class="ge-desc">藤丸コインの種類で設定を示唆します。虹コインは設定6濃厚の最強パターンです。</p>
-
+                <p class="ge-desc">AT終了画面の左下に藤丸コインが出現することがあり、その色で設定を示唆します。出現した時点で設定2以上濃厚です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
                             <tr><th>コイン</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>虹</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
-                            <tr><td>DANGER</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
-                            <tr><td>金</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
-                            <tr><td>銀</td><td><span class="ge-badge-inline ge-badge-confirm3">設定3以上濃厚</span></td></tr>
                             <tr><td>銅</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>銀</td><td><span class="ge-badge-inline ge-badge-confirm3">設定3以上濃厚</span></td></tr>
+                            <tr><td>金</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>DANGER柄</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
+                            <tr><td>虹</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ 示唆内容はなな徹（2026年11月23日更新）と1geki（2026年1月16日更新）で一致しています。出現率は、なな徹では「調査中」、1gekiでも未公表です。</p>
             </section>
 
-            <!-- 獲得枚数 -->
+            <!-- 獲得枚数表示・キャラカード -->
             <section class="card ge-section" id="get-mai">
-                <h2 class="card-title"><span class="card-icon">&#127183;</span> 獲得枚数</h2>
-                <p class="ge-desc">特定の獲得枚数表示で設定を示唆します。</p>
-
+                <h2 class="card-title"><span class="card-icon">&#127183;</span> 獲得枚数表示・キャラカード</h2>
+                <p class="ge-desc">AT中の獲得枚数表示では、特定の枚数（OVER表示）と、250枚などの到達時に出るキャラカードで設定を示唆します。</p>
+                <p class="ge-desc"><strong>特殊な枚数表示</strong>：キャラ名の語呂合わせ（087＝おはな、220＝ふじまる、310＝さてん、965＝くろこ、3510＝みこと）や、456枚・ゾロ目の枚数が出た時点で特定設定以上濃厚です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
                             <tr><th>獲得枚数</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>666枚</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
-                            <tr><td>555枚</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
-                            <tr><td>456枚</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
-                            <tr><td>220枚</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
-                            <tr><td>3510枚</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                            <tr><td>087枚OVER（おはな）</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>310枚OVER（さてん）</td><td><span class="ge-badge-inline ge-badge-confirm3">設定3以上濃厚</span></td></tr>
+                            <tr><td>965枚OVER（くろこ）</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>456枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>1456枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>555枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
+                            <tr><td>1555枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
+                            <tr><td>220枚OVER（ふじまる）</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                            <tr><td>3510枚OVER（みこと）</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                            <tr><td>666枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                            <tr><td>1666枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
-            </section>
-
-            <!-- AT確率 -->
-            <section class="card ge-section" id="at-prob">
-                <h2 class="card-title"><span class="card-icon">&#128200;</span> AT確率</h2>
-                <p class="ge-desc">AT初当たり確率に設定差があります。高設定ほどAT当選率が高くなります。</p>
-
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>AT確率</th></tr>
+                            <tr><th>設定</th><th>087枚</th><th>310枚</th><th>965枚</th><th>220枚</th><th>3510枚</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>1/317.8</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/235.3</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>2.5%</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>2.5%</td><td>1.5%</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>2.5%</td><td>1.5%</td><td>0.5%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>2.5%</td><td>1.5%</td><td>0.5%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>2.5%</td><td>1.5%</td><td>0.5%</td><td>0.1%</td><td>20.0%</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>456枚</th><th>555枚</th><th>666枚</th><th>1456枚</th><th>1555枚</th><th>1666枚</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>0.5%</td><td>-</td><td>-</td><td>2.5%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>0.5%</td><td>0.5%</td><td>-</td><td>2.5%</td><td>2.0%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>0.5%</td><td>0.5%</td><td>0.3%</td><td>2.5%</td><td>2.0%</td><td>2.0%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 示唆内容と出現率は、なな徹（2026年1月22日更新）と1geki（2026年1月16日更新）で一致しています。出現率はその枚数に到達したときにその表示が選ばれる割合です。以前の版は087枚・310枚・965枚・1456枚・1555枚・1666枚が抜けていたため足しました。</p>
+                <p class="ge-desc"><strong>キャラカード</strong>：美琴・黒子・佐天・初春・食蜂の単体カードはデフォルトです。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>キャラカード</th><th>示唆内容</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>美琴（単体）・黒子・佐天・初春・食蜂</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
+                            <tr><td>美琴＆食蜂（操祈）</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆（弱）</span></td></tr>
+                            <tr><td>美琴＆黒子①</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（中）</span></td></tr>
+                            <tr><td>美琴＆黒子②</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（中）</span></td></tr>
+                            <tr><td>美琴＆黒子＆佐天＆初春</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（強）</span></td></tr>
+                            <tr><td>美琴＆黒子③</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>お風呂</td><td><span class="ge-badge-inline ge-badge-even">偶数設定濃厚（設定2・4・6）</span></td></tr>
+                            <tr><td>一方通行（アクセラレータ）</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>美琴＆食蜂</th><th>美琴＆黒子①</th><th>美琴＆黒子②</th><th>美琴＆黒子＆佐天＆初春</th><th>美琴＆黒子③</th><th>お風呂</th><th>一方通行</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>10.00%</td><td>1.25%</td><td>1.25%</td><td>0.10%</td><td>-</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>12.50%</td><td>1.75%</td><td>1.75%</td><td>0.50%</td><td>1.00%</td><td>1.00%</td><td>-</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>12.50%</td><td>1.75%</td><td>1.75%</td><td>0.50%</td><td>1.00%</td><td>-</td><td>-</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>15.00%</td><td>2.50%</td><td>2.50%</td><td>1.50%</td><td>1.00%</td><td>1.00%</td><td>0.10%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>15.00%</td><td>2.50%</td><td>2.50%</td><td>2.00%</td><td>1.00%</td><td>-</td><td>0.10%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>15.00%</td><td>2.50%</td><td>2.50%</td><td>2.50%</td><td>1.00%</td><td>1.00%</td><td>0.10%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 示唆内容と出現率は、なな徹（2026年1月22日更新）と1geki（2026年1月16日更新）で一致しています。なな徹は単体キャラのカードについて「一方通行以外はデフォルトと思われる」としています。</p>
+                <div class="ge-external-link">
+                    <a href="https://nana-press.com/kaiseki/machine/1041/33002/" target="_blank" rel="noopener">&#128203; 獲得枚数表示の設定示唆（なな徹）</a>
+                </div>
+            </section>
+
+            <!-- AT・CZ確率 -->
+            <section class="card ge-section" id="at-prob">
+                <h2 class="card-title"><span class="card-icon">&#128200;</span> AT・CZ確率</h2>
+                <p class="ge-desc">AT初当たりとCZ（GIRLS JUDGE・上位CZ「婚后光子と知っての挑戦ですの」）の当選率に設定差があります。上位CZは設定1と設定6で約3倍の差があります。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>AT初当たり</th><th>GIRLS JUDGE</th><th>上位CZ</th><th>CZ合算</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/317.8</td><td>1/179.99</td><td>1/7456.18</td><td>1/175.75</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/311.8</td><td>1/177.69</td><td>1/6024.31</td><td>1/172.60</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/304.4</td><td>1/173.44</td><td>1/5925.19</td><td>1/168.51</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/272.4</td><td>1/163.19</td><td>1/3852.39</td><td>1/156.56</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/248.1</td><td>1/153.54</td><td>1/2861.31</td><td>1/145.72</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/235.3</td><td>1/145.25</td><td>1/2586.86</td><td>1/137.52</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）、なな徹「AT確率/CZ確率/機械割/小役確率」（2025年12月9日更新）、1geki（2026年1月16日更新）で一致しています。CZ確率は実質の当選率です。</p>
+            </section>
+
+            <!-- 内部状態・コイン準備移行 -->
+            <section class="card ge-section" id="state">
+                <h2 class="card-title"><span class="card-icon">&#128260;</span> 内部状態・コイン準備移行</h2>
+                <p class="ge-desc">通常時はチェリー・スイカ・押し順ナビ（リプレイ④〜⑥など）で高確（準備）への移行を抽選しており、移行率に設定差があります。表は通常状態滞在時の高確への移行率（押し順ナビの列は高確準備への移行率）です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>チェリー</th><th>スイカ</th><th>押し順ナビ</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>33.20%</td><td>3.13%</td><td>12.50%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>33.59%</td><td>3.52%</td><td>12.89%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>33.98%</td><td>3.91%</td><td>13.28%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>35.94%</td><td>4.30%</td><td>14.06%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>38.28%</td><td>5.47%</td><td>15.23%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>40.23%</td><td>6.25%</td><td>16.80%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-desc">高確準備滞在時の高確への移行率は次のとおりです。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>チェリー</th><th>スイカ</th><th>押し順ナビ</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>75.00%</td><td>3.13%</td><td>12.50%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>75.78%</td><td>3.52%</td><td>12.89%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>76.56%</td><td>3.91%</td><td>13.28%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>77.34%</td><td>4.30%</td><td>14.06%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>78.91%</td><td>5.47%</td><td>15.23%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>81.25%</td><td>6.25%</td><td>16.80%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-desc">AT終了後の高確移行率と、通常・高確準備滞在時のコイン準備移行率（チェリー・スイカ）、超電磁砲コインの実質出現率です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>AT終了後の高確移行</th><th>コイン準備移行（チェリー）</th><th>コイン準備移行（スイカ）</th><th>コイン準備経由の出現率</th><th>コイン出現率（トータル）</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>12.50%</td><td>0.78%</td><td>25.00%</td><td>1/372.86</td><td>1/148.28</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>12.89%</td><td>0.78%</td><td>25.00%</td><td>1/372.86</td><td>1/148.28</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>13.67%</td><td>1.17%</td><td>25.78%</td><td>1/350.89</td><td>1/144.68</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>16.02%</td><td>1.56%</td><td>28.52%</td><td>1/311.20</td><td>1/137.45</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>17.58%</td><td>1.56%</td><td>29.30%</td><td>1/303.80</td><td>1/135.99</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>18.75%</td><td>1.95%</td><td>30.08%</td><td>1/289.05</td><td>1/132.95</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）と1geki（2026年1月16日更新）で一致しています（コイン出現率はなな徹の通常・高確準備中の実質値。直揃いは全設定1/246.18）。押し順ナビの対象役を、なな徹は「リプレイ④〜⑥・1枚役⑦〜⑩」、1gekiは「リプレイ4〜6・1枚役⑤〜⑩」としており、表記が食い違っています（移行率は同じ）。</p>
+            </section>
+
+            <!-- 超電磁砲コイン出現時のCZ当選率 -->
+            <section class="card ge-section" id="cz-coin">
+                <h2 class="card-title"><span class="card-icon">&#127922;</span> 超電磁砲コイン出現時のCZ当選率</h2>
+                <p class="ge-desc">超電磁砲コイン出現時のCZ当選率に設定差があります。コイン準備経由のコインは、コイン準備移行時と出現時の2段階で抽選されます。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>コイン出現時（合算）</th><th>うち上位CZ</th><th>コイン準備経由（実質）</th><th>うち上位CZ</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>25.00%</td><td>0.39%</td><td>37.66%</td><td>0.78%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>25.39%</td><td>0.39%</td><td>38.57%</td><td>1.17%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>25.78%</td><td>0.39%</td><td>39.48%</td><td>1.17%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>28.13%</td><td>0.78%</td><td>42.87%</td><td>1.94%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>30.86%</td><td>1.17%</td><td>47.05%</td><td>2.72%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>33.20%</td><td>1.17%</td><td>50.17%</td><td>3.10%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）と1geki（2026年1月16日更新）で一致しています。ゾーン高確（花火ステージ）中はCZ間天井の影響で上振れするため、判別から外すよう両サイトとも注意しています。</p>
+            </section>
+
+            <!-- エピソードBONUS直撃確率 -->
+            <section class="card ge-section" id="episode">
+                <h2 class="card-title"><span class="card-icon">&#128214;</span> エピソードBONUS直撃確率</h2>
+                <p class="ge-desc">通常時の超電磁砲コインからエピソードBONUSに直撃する確率に設定差があります。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>直撃確率</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/39680</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/26453</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/19921</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/13390</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/11572</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/10168</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）と1geki（2026年1月16日更新）で一致しています。</p>
+            </section>
+
+            <!-- AT開始時のステージ選択率 -->
+            <section class="card ge-section" id="at-stage">
+                <h2 class="card-title"><span class="card-icon">&#127916;</span> AT開始時のステージ選択率</h2>
+                <p class="ge-desc">AT「超電磁砲DRIVE」開始時のステージ選択率は、高設定ほど上位ステージが選ばれやすくなっています。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>駆動鎧</th><th>ドッペルゲンガー</th><th>BUNNY DANCE</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>34.77%</td><td>64.06%</td><td>1.17%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>34.38%</td><td>64.45%</td><td>1.17%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>33.20%</td><td>64.84%</td><td>1.95%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>31.64%</td><td>66.02%</td><td>2.34%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>30.86%</td><td>66.41%</td><td>2.73%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>30.08%</td><td>66.80%</td><td>3.13%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）によります。1gekiの設定差ページには掲載がありません。</p>
+            </section>
+
+            <!-- AT終了後のCZ間天井振り分け -->
+            <section class="card ge-section" id="cz-tenjou">
+                <h2 class="card-title"><span class="card-icon">&#9201;</span> AT終了後のCZ間天井振り分け</h2>
+                <p class="ge-desc">モードA・B滞在時のCZ間天井の振り分けは、199G・299G・399Gの選択率が高設定ほど優遇されています。モードC以上は全設定共通（99G：25.00%、199G：6.25%、299G：68.75%）です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>99G</th><th>199G</th><th>299G</th><th>399G</th><th>499G</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>25.00%</td><td>0.39%</td><td>6.25%</td><td>0.39%</td><td>67.97%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>25.00%</td><td>0.39%</td><td>6.64%</td><td>0.39%</td><td>67.58%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>25.00%</td><td>0.78%</td><td>7.42%</td><td>0.78%</td><td>66.02%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>25.00%</td><td>2.34%</td><td>16.02%</td><td>2.34%</td><td>54.30%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>25.00%</td><td>3.52%</td><td>24.22%</td><td>3.52%</td><td>43.75%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>25.00%</td><td>3.91%</td><td>25.00%</td><td>3.91%</td><td>42.19%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年11月23日更新）と1geki（2026年1月16日更新）で一致しています（モードC以上の振り分けは1gekiによります）。自力でCZに当選してもCZ間天井はクリアされないため、ゾーンからの当選と重なると見抜けない場合があります。</p>
             </section>
 
             <!-- 基本スペック -->
             <section class="card ge-section" id="spec">
                 <h2 class="card-title"><span class="card-icon">&#128203;</span> 基本スペック</h2>
+                <p class="ge-desc">ツールへの入力は<strong>AT初当たり</strong>の回数です。CZ確率はGIRLS JUDGEと上位CZの合算です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>AT確率</th><th>CZ確率</th><th>出玉率</th></tr>
+                            <tr><th>設定</th><th>AT初当たり</th><th>CZ確率</th><th>機械割</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>1/317.8</td><td>1/175.8</td><td>97.5%</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/235.3</td><td>1/137.5</td><td>112.0%</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/317.8</td><td>1/175.7</td><td>97.7%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/311.8</td><td>1/172.6</td><td>98.9%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/304.4</td><td>1/168.5</td><td>100.3%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/272.4</td><td>1/156.6</td><td>105.4%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/248.1</td><td>1/145.7</td><td>110.0%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/235.3</td><td>1/137.5</td><td>112.9%</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹「AT確率/CZ確率/機械割/小役確率」（2025年12月9日更新）と1geki（機種概要･スペック、2026年6月25日更新）で一致しています。以前の版は機械割を97.5%〜112.0%としていましたが、解析サイトの値に直しました。</p>
             </section>
 
             
