@@ -74,13 +74,23 @@
           },
           {
             "id": "takemichi",
-            "label": "武道＆ヒナ",
+            "label": "赤枠 武道",
             "rank": "ge4"
           },
           {
+            "id": "hina",
+            "label": "青枠 ヒナ",
+            "rank": "ge2"
+          },
+          {
             "id": "baruhara",
-            "label": "芭流覇羅／東卍5人",
-            "rank": "highMid"
+            "label": "青枠 芭流覇羅メンバー",
+            "rank": "highWeak"
+          },
+          {
+            "id": "toman",
+            "label": "赤枠 東卍メンバー",
+            "rank": "highStrong"
           }
         ]
       },
