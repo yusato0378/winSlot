@@ -634,6 +634,7 @@ node scripts/gsc-analyze.js data/gsc.csv
 | `lb_digislo` | LBデジスロ |
 | `getter_mouse_bros` | スマスロ ゲッターマウス ブラザーズ（解析待ち） |
 | `lb_akagi` | LBアカギ |
+| `dekahana` | スマート沖スロ デカハナ |
 
 LP のパスは `machines/{ID}/index.html` です。
 
