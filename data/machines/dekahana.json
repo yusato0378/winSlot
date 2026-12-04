@@ -1,0 +1,30 @@
+{
+  "id": "dekahana",
+  "name": "スマート沖スロ デカハナ",
+  "aliases": ["でかはな", "スマスロ デカハナ"],
+  "type": "A",
+  "bigLabel": "BB",
+  "regLabel": "RB",
+  "koyakuName": null,
+  "settings": {
+    "1": { "big": 332.7, "reg": 478.4, "koyaku": null, "payout": 97.9 },
+    "2": { "big": 321.3, "reg": 468.1, "koyaku": null, "payout": 99.3 },
+    "3": { "big": 313.6, "reg": 464.8, "koyaku": null, "payout": 100.4 },
+    "4": { "big": 297.9, "reg": 452.0, "koyaku": null, "payout": 102.8 },
+    "5": { "big": 273.1, "reg": 442.8, "koyaku": null, "payout": 106.3 },
+    "6": { "big": 260.1, "reg": 434.0, "koyaku": null, "payout": 109.0 }
+  },
+  "ceiling": null,
+  "ceilingTarget": null,
+  "ceilingReward": null,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
+  "avgBonusReward": null,
+  "normalCostPerGame": null,
+  "addedDate": "2027-02-08",
+  "cautions": [
+    "2027年2月8日導入予定の新台です（ちょんぼりすた・P-WORLD・ジャグラーズネット）。BB・RB確率と出玉率は、P-WORLDの機種データベース（2026年12月2日更新）・ちょんぼりすた（2026年12月1日更新）・ジャグラーズネット（2026年12月3日）で設定1〜6すべて一致しています。導入前のため、変わることがあります。",
+    "パイオニアのボーナストリガー機（スマスロ）です。ボーナスはPBB（プレミアムビッグ、純増最大219枚）・BB（最大251枚）・RB（最大89枚）の3種類で、BT（ボーナス確率約1/3、ループ率約92%）に入るのはPBBの後だけです（ちょんぼりすた）。PBBは全設定共通の1/2849.4で設定差がないため、入力はBBとRBの回数です（PBBは数えません）。設定2のBBは遊技日本のメーカー発表記事だけ1/331.3ですが、同じ記事のPBB・BB合算1/288.7は1/321.3から計算した値と合うため誤記とみて、1/321.3にしています。",
+    "天井は非搭載です（ちょんぼりすた・ジャグラーズネット）。RB終了時のリール照明に示唆があるとされますが、内容は調査中です（ちょんぼりすた 2026年12月1日）。"
+  ]
+}
