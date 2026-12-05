@@ -66,7 +66,7 @@
           },
           {
             "id": "pikon",
-            "label": "ぴこーん",
+            "label": "「ぴこーん」（ボイス）",
             "rank": "ge3"
           },
           {
@@ -89,7 +89,7 @@
           {
             "id": "versionup",
             "label": "「私バージョンアップ！」",
-            "rank": "ge2"
+            "rank": "upWeak"
           }
         ]
       }
