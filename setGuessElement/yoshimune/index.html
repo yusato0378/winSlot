@@ -30,6 +30,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9806077794369384"
          crossorigin="anonymous"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://www.pachislot-setting.com/"},{"@type":"ListItem","position":2,"name":"吉宗","item":"https://www.pachislot-setting.com/machines/yoshimune/"},{"@type":"ListItem","position":3,"name":"吉宗 設定推測要素","item":"https://www.pachislot-setting.com/setGuessElement/yoshimune/"}]}</script>
+<!-- recheck: 2026-12-07 -->
 </head>
 <body>
     <div class="app-container ge-container">
@@ -46,102 +47,203 @@
             <nav class="card ge-nav">
                 <h2 class="card-title"><span class="card-icon">&#128204;</span> 目次</h2>
                 <ul class="ge-toc">
-                    <li><a href="#hanafuda">ボーナス終了時花札</a></li>
-                    <li><a href="#tawara">共通俵出現率</a></li>
+                    <li><a href="#signs">設定示唆・演出</a></li>
+                    <li><a href="#others">そのほかの設定差</a></li>
                     <li><a href="#mode">モード移行率</a></li>
-                    <li><a href="#first-hit">初当たり確率</a></li>
-                    <li><a href="#spec">基本スペック</a></li>
+                    <li><a href="#hatsuatari">初当たり確率・機械割</a></li>
+                    <li><a href="#tenjou">天井</a></li>
                 </ul>
             </nav>
 
-            <!-- ボーナス終了時花札 -->
-            <section class="card ge-section" id="hanafuda">
-                <h2 class="card-title"><span class="card-icon">&#127924;</span> ボーナス終了時花札</h2>
-                <p class="ge-desc">ボーナス終了時に表示される花札の枠色で設定を示唆。虹枠なら設定6濃厚です。</p>
-
+            <section class="card ge-section" id="signs">
+                <h2 class="card-title"><span class="card-icon">&#127912;</span> 設定示唆・演出</h2>
+                <p class="ge-desc">設定示唆は<strong>ボーナス（BIG/REG）終了時の花札</strong>のみです。終了時にリール左に出る花札の枠色（絵柄）で設定を示唆し、キャラ付きの花札なら特定設定以上が濃厚です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
-                            <tr><th>パターン</th><th>示唆内容</th></tr>
+                            <tr><th>ボーナス終了時の花札</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>虹枠</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                            <tr><td>黒枠（青短）</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆（弱）</span></td></tr>
+                            <tr><td>黒枠（赤短）</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（強）</span></td></tr>
+                            <tr><td>銅枠（柳・ちび姫）</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>銀枠（松・爺）</td><td><span class="ge-badge-inline ge-badge-confirm3">設定3以上濃厚</span></td></tr>
+                            <tr><td>金枠（芒・吉宗）</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>ピンク枠（桜・姫＆ちび姫）</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
+                            <tr><td>虹枠（桐・鷹）</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ 示唆内容は、なな徹（2025年7月28日更新）、1geki（2026年7月7日更新）、ちょんぼりすた（2026年7月21日更新）で一致しています。花札の呼び方はサイトで異なり、1gekiはピンク枠を「紫枠（桜に幕）」、銅枠を「柳に小野道風」のように札の名前で、ちょんぼりすたは「チビ姫」「爺」などキャラ名で掲載しています。花札の出現率・振り分けは未公表（なな徹は「調査中」）です。</p>
+                <p class="ge-desc">ボーナス終了時にPUSHボタンを押すと出る<strong>吉宗・ちび姫のボイス</strong>は、通常モード・鷹狩りモード・1G連・裏鷹狩りの示唆で、<strong>設定示唆ではありません</strong>。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>ボーナス終了時のボイス</th><th>示唆内容</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>よっしゃ！（吉宗）</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
+                            <tr><td>まだまだこれからじゃ！（吉宗）</td><td><span class="ge-badge-inline ge-badge-default">通常B以上示唆</span></td></tr>
+                            <tr><td>む！？風向きが変わったぞ…！（吉宗）</td><td><span class="ge-badge-inline ge-badge-default">通常B以上濃厚</span></td></tr>
+                            <tr><td>嵐の予感がするぞ！（吉宗）</td><td><span class="ge-badge-inline ge-badge-default">天国以上示唆</span></td></tr>
+                            <tr><td>わくわくだぁー！（ちび姫）</td><td><span class="ge-badge-inline ge-badge-default">天国以上濃厚</span></td></tr>
+                            <tr><td>すごく！すごぉーく楽しみだね！（ちび姫）</td><td><span class="ge-badge-inline ge-badge-default">天国B示唆（強）</span></td></tr>
+                            <tr><td>鷹の鳴き声が聞こえたぞ！（吉宗）</td><td><span class="ge-badge-inline ge-badge-default">鷹狩りモードC以上濃厚</span></td></tr>
+                            <tr><td>鷹狩りの準備は万端じゃ！（吉宗）</td><td><span class="ge-badge-inline ge-badge-default">鷹狩りモードE濃厚</span></td></tr>
+                            <tr><td>振る舞いもう一丁！（吉宗）</td><td><span class="ge-badge-inline ge-badge-default">1G連濃厚</span></td></tr>
+                            <tr><td>鷹狩りの真髄、見せてやる！！（吉宗）</td><td><span class="ge-badge-inline ge-badge-default">裏鷹狩り濃厚</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2025年7月28日更新）とちょんぼりすた（2026年7月21日更新）で一致しています（ちょんぼりすたは「まだまだ〜」を「通常B以上に期待」、「嵐の予感〜」を「天国以上に期待」、「すごく〜」を「天国Bの期待大」と表記）。モード示唆のため、当ツールの判別計算には組み込んでいません。</p>
+                <div class="ge-highlight-box">
+                    <p class="ge-highlight-title">ポイント</p>
+                    <ul class="ge-highlight-list">
+                        <li>設定示唆は<strong>花札だけ</strong>。BIG/REGの終了ごとにリール左を確認する</li>
+                        <li>設定差の大きい要素は<strong>通常時のリーチ目</strong>（設定1と6で約10.7倍の差）と<strong>共通俵</strong>（約1.8倍）</li>
+                        <li>初当たり確率は規定ゲーム数での当選が中心でブレやすく、なな徹は設定推測要素として「不向き」としている</li>
+                    </ul>
+                </div>
+                <div class="ge-external-link">
+                    <a href="https://nana-press.com/kaiseki/machine/920/29003/" target="_blank" rel="noopener">&#128203; 設定判別の詳細（なな徹）</a>
+                </div>
             </section>
 
-            <!-- 共通俵出現率 -->
-            <section class="card ge-section" id="tawara">
-                <h2 class="card-title"><span class="card-icon">&#127806;</span> 共通俵出現率</h2>
-                <p class="ge-desc">共通俵の出現率に設定差があります。高設定ほど出現しやすくなります。</p>
-
+            <section class="card ge-section" id="others">
+                <h2 class="card-title"><span class="card-icon">&#128202;</span> そのほかの設定差</h2>
+                <p class="ge-desc"><strong>共通俵</strong>（順押しで右下がりに揃う俵）の出現率に設定差があります。設定1と設定6で約1.8倍の差です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>共通俵出現率</th></tr>
+                            <tr><th>設定</th><th>共通俵</th></tr>
                         </thead>
                         <tbody>
                             <tr><td class="ge-setting s1">設定1</td><td>1/819.2</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/744.7</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/682.7</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/585.1</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/512.0</td></tr>
                             <tr><td class="ge-setting s6">設定6</td><td>1/455.1</td></tr>
                         </tbody>
                     </table>
                 </div>
-            </section>
-
-            <!-- モード移行率 -->
-            <section class="card ge-section" id="mode">
-                <h2 class="card-title"><span class="card-icon">&#128260;</span> モード移行率</h2>
-                <p class="ge-desc">高設定ほど通常B・天国モードに移行しやすくなります。モード移行率の差は設定判別の重要な要素です。</p>
-
-                <div class="ge-highlight-box">
-                    <div class="ge-highlight-title">判別のポイント</div>
-                    <ul class="ge-highlight-list">
-                        <li><strong>通常B移行：</strong>高設定ほど通常Bモードに移行しやすい</li>
-                        <li><strong>天国移行：</strong>高設定ほど天国モードに移行しやすい</li>
-                    </ul>
-                </div>
-            </section>
-
-            <!-- 初当たり確率 -->
-            <section class="card ge-section" id="first-hit">
-                <h2 class="card-title"><span class="card-icon">&#127920;</span> 初当たり確率</h2>
-                <p class="ge-desc">初当たり確率に設定差があります。高設定ほど初当たりを引きやすくなります。</p>
-
+                <p class="ge-note">※ なな徹（2025年7月28日更新）、1geki（2026年7月7日更新）、ちょんぼりすた（2026年7月21日更新）で一致しています。チェリー（1/81.9）・松（1/91.0）・チャンス目（1/327.7）などのレア小役は全設定共通です（なな徹）。</p>
+                <p class="ge-desc"><strong>通常時のリーチ目</strong>の出現率には大きな設定差があります（「高確率」「鷹狩り」「連続演出」中など、フラグを引けば出る状態を除く）。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>初当たり確率</th></tr>
+                            <tr><th>設定</th><th>通常時のリーチ目</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>1/378.9</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/292.4</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/33288.1</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/24966.1</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/12483.0</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/6241.5</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/4161.0</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/3120.8</td></tr>
                         </tbody>
                     </table>
                 </div>
-            </section>
-
-            <!-- 基本スペック -->
-            <section class="card ge-section" id="spec">
-                <h2 class="card-title"><span class="card-icon">&#128203;</span> 基本スペック</h2>
+                <p class="ge-note">※ なな徹（2026年9月18日更新）、1geki（2026年7月7日更新）、ちょんぼりすた（2026年7月21日更新）で一致しています。前兆中（高確率・鷹狩り・連続演出など）は全設定共通で約1/655でリーチ目が出るため、数えるときは除外してください（ちょんぼりすたは高確率経由の連続演出終了後1G目も除外としている）。</p>
+                <p class="ge-desc"><strong>純ハズレ</strong>契機の前兆発生率にも設定差があります。本前兆とフェイク前兆は1：1です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>初当たり確率</th><th>出玉率</th></tr>
+                            <tr><th>設定</th><th>本前兆</th><th>フェイク前兆</th><th>前兆合算</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/32768.0</td><td>1/32768.0</td><td>1/16384.0</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/21845.3</td><td>1/21845.3</td><td>1/10922.7</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/16384.0</td><td>1/16384.0</td><td>1/8192.0</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/10922.7</td><td>1/10922.7</td><td>1/5461.3</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/9362.3</td><td>1/9362.3</td><td>1/4681.1</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/8192.0</td><td>1/8192.0</td><td>1/4096.0</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年9月18日更新）と1geki（2026年7月7日更新）で一致しています（ちょんぼりすたは前兆合算の列のみ掲載で、値は一致）。純ハズレ自体は見た目で判別しにくいため、ゾーン以外で始まった前兆が目安です。</p>
+            </section>
+
+            <section class="card ge-section" id="mode">
+                <h2 class="card-title"><span class="card-icon">&#128260;</span> モード移行率</h2>
+                <p class="ge-desc">通常モードはボーナス当選時に移行抽選されます。通常A・通常B・天国A滞在時の移行率は<strong>設定差がわずか</strong>で、比較的差が大きいのは<strong>天国準備</strong>（当選で次回天国B濃厚）への移行です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>通常A</th><th>通常B</th><th>天国A</th><th>天国B</th><th>天国準備</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>45.6%</td><td>14.8%</td><td>38.6%</td><td>0.4%</td><td>0.5%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>45.1%</td><td>15.0%</td><td>38.9%</td><td>0.4%</td><td>0.7%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>44.5%</td><td>15.1%</td><td>39.1%</td><td>0.4%</td><td>0.9%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>43.8%</td><td>15.4%</td><td>39.3%</td><td>0.4%</td><td>1.1%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>43.1%</td><td>15.7%</td><td>39.6%</td><td>0.4%</td><td>1.3%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>42.0%</td><td>16.3%</td><td>39.8%</td><td>0.4%</td><td>1.4%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 通常A・通常B・天国A滞在時のボーナス当選時。なな徹（2026年12月3日更新）とちょんぼりすた（2026年7月21日更新）で一致しています。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>設定変更時の天国準備</th><th>天国B滞在時の天国準備</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>0.5%</td><td>0.2%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>0.7%</td><td>0.2%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>0.9%</td><td>0.3%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1.1%</td><td>0.3%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1.2%</td><td>0.4%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1.4%</td><td>0.4%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年12月3日更新）とちょんぼりすた（2026年7月21日更新）で一致しています。設定変更時は全設定約25%で天国Aスタート、天国B滞在時は全設定71.1%で天国Bループ、天国準備滞在時は100%天国Bへ移行します。天国準備は400G台でゲーム数前兆が発生しなければ滞在濃厚です（なな徹）。</p>
+            </section>
+
+            <section class="card ge-section" id="hatsuatari">
+                <h2 class="card-title"><span class="card-icon">&#9889;</span> 初当たり確率・機械割</h2>
+                <p class="ge-desc">ツールへの入力は<strong>ボーナス（BIG/REG）初当たり</strong>の回数です。設定1と設定6で約1.3倍の差がありますが、規定ゲーム数での当選が中心のためブレやすい点に注意してください。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>初当たり</th><th>機械割</th></tr>
                         </thead>
                         <tbody>
                             <tr><td class="ge-setting s1">設定1</td><td>1/378.9</td><td>97.8%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/369.6</td><td>99.1%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/358.8</td><td>100.6%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/335.1</td><td>104.1%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/318.5</td><td>107.1%</td></tr>
                             <tr><td class="ge-setting s6">設定6</td><td>1/292.4</td><td>112.0%</td></tr>
                         </tbody>
                     </table>
                 </div>
-
+                <p class="ge-note">※ なな徹（2025年7月28日更新）と1geki（2026年7月7日更新、初当たりのみ掲載）で一致しています。ちょんぼりすた（2026年7月21日更新）は設定4の初当たりを1/335.8としていますが、2サイトに合わせて1/335.1としました。機械割はなな徹・ちょんぼりすたで一致しています。BIG/REGの比率は6：4です（なな徹）。</p>
                 <div class="ge-external-link">
-                    <a href="https://1geki.jp/slot/l_yoshimune/0/" target="_blank" rel="noopener">&#128247; 詳細はこちら（1GEKI.jp）</a>
+                    <a href="https://1geki.jp/slot/l_yoshimune/0/" target="_blank" rel="noopener">&#128247; 設定判別の詳細（1geki）</a>
                 </div>
             </section>
 
-            
+            <section class="card ge-section" id="tenjou">
+                <h2 class="card-title"><span class="card-icon">&#9200;</span> 天井</h2>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>通常モード</th><th>天井</th><th>恩恵</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>通常A</td><td>999G+α</td><td rowspan="5">ボーナス（BIG/REG）当選</td></tr>
+                            <tr><td>通常B</td><td>465G+α</td></tr>
+                            <tr><td>天国準備</td><td>999G+α</td></tr>
+                            <tr><td>天国A</td><td>193G+α</td></tr>
+                            <tr><td>天国B</td><td>193G+α</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹のモードページ（2026年12月3日更新）の表です。なな徹の天井ページ（2025年7月11日更新）はモードを「通常A・通常B・通常C・天国準備・天国」に分け、通常C 999G+α・天国準備 193G+αとしており、モードページと食い違っています（モードページには通常Cがなく、天国準備は400G台で前兆なしなら滞在濃厚とされているため、新しいモードページに合わせました）。最大天井999G+α・恩恵がボーナス当選である点は、ちょんぼりすた（2026年7月21日更新）と一致しています。ゲーム数は液晶のゲーム数カウンタで管理され、チェリー・松で加算されることがあるため、実際の消化ゲーム数とずれる場合があります。天井狙いの目安は等価で500G〜、5.6枚交換で600G〜（設定1、なな徹）。設定変更時はゲーム数がリセットされます（なな徹・ちょんぼりすた）。</p>
+            </section>
+
             <nav class="card ge-section ge-lp-nav" aria-label="機種別スペック・天井">
                 <h2 class="card-title"><span class="card-icon">&#128203;</span> スペック・天井期待値</h2>
                 <p class="ge-desc">この機種の<strong>設定別スペック一覧</strong>と<strong>天井期待値</strong>（ゲーム数別）は、機種別ページで確認できます。</p>
