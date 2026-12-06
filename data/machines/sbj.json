@@ -63,18 +63,18 @@
         "items": [
           {
             "id": "six",
-            "label": "6ゾロ",
+            "label": "6ゾロ＋残り30回以内と矛盾",
             "rank": "eq6"
           },
           {
             "id": "rainbow",
             "label": "虹トロフィー",
-            "rank": "highStrong"
+            "rank": "eq6"
           },
           {
             "id": "kerotto",
             "label": "ケロット柄トロフィー",
-            "rank": "highStrong"
+            "rank": "ge5"
           }
         ]
       }
