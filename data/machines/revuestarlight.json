@@ -53,22 +53,42 @@
     "groups": [
       {
         "id": "bbEnd",
-        "label": "BB終了画面",
+        "label": "ボーナス終了画面",
         "exclusive": true,
         "items": [
           {
             "id": "normal",
-            "label": "通常パターン",
+            "label": "ひかり＆華恋①（デフォルト）",
             "rank": "default"
           },
           {
-            "id": "special",
-            "label": "特殊エフェクト",
-            "rank": "highMid"
+            "id": "hikari2",
+            "label": "ひかり＆華恋②",
+            "rank": "highWeak"
+          },
+          {
+            "id": "hikari3",
+            "label": "ひかり＆華恋③",
+            "rank": "highStrong"
+          },
+          {
+            "id": "blue",
+            "label": "青エフェクト",
+            "rank": "ge2"
+          },
+          {
+            "id": "red",
+            "label": "赤エフェクト",
+            "rank": "ge4"
+          },
+          {
+            "id": "gold",
+            "label": "金エフェクト",
+            "rank": "ge5"
           },
           {
             "id": "rainbow",
-            "label": "虹色エフェクト",
+            "label": "虹エフェクト",
             "rank": "eq6"
           }
         ]
