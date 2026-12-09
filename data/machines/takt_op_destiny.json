@@ -1,6 +1,7 @@
 {
   "id": "takt_op_destiny",
   "name": "Lタクトオーパス デスティニー",
+  "titleName": "タクトオーパス デスティニー",
   "type": "AT",
   "bigLabel": "AT初当たり",
   "regLabel": null,
