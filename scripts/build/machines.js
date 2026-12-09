@@ -186,6 +186,10 @@ function loadMachines(root) {
             (!Array.isArray(m.aliases) || m.aliases.some(a => typeof a !== "string" || !a.trim()))) {
             throw new Error(`${id}.json aliases: 空でない文字列の配列にしてください`);
         }
+        // titleName は機種ページの title に使う、検索でよく使われる呼び名（略称）。無ければ name を使う。
+        if (m.titleName !== undefined && (typeof m.titleName !== "string" || !m.titleName.trim())) {
+            throw new Error(`${id}.json titleName: 空でない文字列にしてください`);
+        }
 
         validateCeilingEv(id, m);
         validatePending(id, m);

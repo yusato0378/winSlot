@@ -170,17 +170,20 @@ function getMachinePageMeta(machine) {
     const evSupported = hasCeiling && isCeilingEvSupported(machine);
     const typeLabel = isAT ? "AT/ART機（スマスロ）" : "Aタイプ";
     const regFrag = machine.regLabel ? `・${machine.regLabel}確率` : "";
-    const titleKeyword = !isAT ? `${machine.name} 設定判別・設定差とスペック`
-        : !hasCeiling ? `${machine.name} 設定判別・${hasGuess ? "設定示唆と設定差" : "設定差"}`
-        : !evSupported ? `${machine.name} 天井と設定判別・設定差`
-        : machine.resetCeiling ? `${machine.name} 天井期待値・朝一リセット期待値表と設定判別`
-        : `${machine.name} 天井期待値表と設定判別・設定差`;
+    // 正式名が長い・略称で検索される機種は titleName（例: SAO2・戦国乙女5）を title に使う。h1・description は正式名のまま。
+    // 解析サイトは記事なので、計算ツールがあることを示す「設定判別ツール」を title に入れる。
+    const name = machine.titleName || machine.name;
+    const titleKeyword = !isAT ? `${name} 設定判別ツール・設定差とスペック`
+        : !hasCeiling ? `${name} 設定判別ツール・${hasGuess ? "設定示唆と設定差" : "設定差"}`
+        : !evSupported ? `${name} 天井と設定判別ツール・設定差`
+        : machine.resetCeiling ? `${name} 天井期待値・朝一リセット期待値表と設定判別ツール`
+        : `${name} 天井期待値表と設定判別ツール・設定差`;
     let descKeywords;
     if (machine.pending) {
         const [, mo, d] = (machine.addedDate || "").split("-");
         const when = mo ? `（${Number(mo)}/${Number(d)}導入）` : "";
         return {
-            titleKeyword: `${machine.name} 天井・設定差・スペック（解析待ち）`,
+            titleKeyword: `${machine.titleName || machine.name} 天井・設定差・スペック（解析待ち）`,
             descKeywords: `${machine.name}${when}の天井・設定差・機械割など、判明しているスペックを掲載。設定別の確率が揃い次第、設定推測・天井期待値の計算ツールに対応します。`,
             typeLabel,
         };
@@ -229,12 +232,13 @@ function atEvDescription(machine) {
     const reset = machine.resetCeiling;
     const be = breakEvenTable(machine);
     const equal = be && be[0];
-    const plusFrom = equal && equal.normal !== null
-        ? `当サイトの計算では等価なら${equal.normal}Gから期待値プラス${reset && equal.reset !== null ? `（朝一リセット後は${equal.reset}Gから）` : ""}`
-        : `狙い目は${machine.ceilingTarget}G〜`;
-    return `${machine.name}の天井期待値表（ゲーム数別）${reset ? "と朝一リセット期待値" : ""}を掲載。` +
-        `天井${machine.ceiling}G${reset ? `（朝一リセット後${reset}G）` : ""}、${plusFrom}。` +
-        `設定差・設定判別（${machine.bigLabel}確率・出玉率）も確認でき、計算ツールで今の台を判定できます。`;
+    // 検索した人が欲しい答え（何Gから打てるか）を書き出しに置く。検索結果では先頭の約80字しか見えないため。
+    const lead = equal && equal.normal !== null
+        ? `等価なら${equal.normal}Gから期待値プラス${reset && equal.reset !== null ? `、朝一リセット後は${equal.reset}Gから` : ""}（当サイトの計算）。`
+        : `狙い目は${machine.ceilingTarget}G〜。`;
+    return `${lead}${machine.name}の天井${machine.ceiling}G${reset ? `（朝一リセット後${reset}G）` : ""}の期待値表（ゲーム数別）` +
+        `${reset ? "と朝一リセット期待値表" : ""}を掲載。` +
+        `設定差・設定判別（${machine.bigLabel}確率・出玉率）も確認でき、設定判別ツールで今の台を判定できます。`;
 }
 
 function getMachinePagePaths(machine) {

@@ -40,18 +40,43 @@ const CASES = [
     [WWW, "/machines/hokuto/", {}, { uri: "/machines/hokuto/index.html" }],
     [WWW, "/guide/setting-basics.html", {}, { uri: "/guide/setting-basics.html" }],
     [WWW, "/sitemap.xml", {}, { uri: "/sitemap.xml" }],
+    // 旧 設定推測要素ページ → 機種ページの #guess-element（末尾スラッシュ有無・index.html）
+    [WWW, "/setGuessElement/tacoSlot/", {}, { redirect: "/machines/taco_slot/#guess-element" }],
+    [WWW, "/setGuessElement/tacoSlot", {}, { redirect: "/machines/taco_slot/#guess-element" }],
+    [WWW, "/setGuessElement/tacoSlot/index.html", { a: { value: "1" } }, { redirect: "/machines/taco_slot/?a=1#guess-element" }],
+    // 一覧ページと、対応の無いフォルダはそのまま
+    [WWW, "/setGuessElement/", {}, { uri: "/setGuessElement/index.html" }],
+    [WWW, "/setGuessElement/unknownDir/", {}, { uri: "/setGuessElement/unknownDir/index.html" }],
 ];
 
-function loadHandler() {
+/** 関数の GUESS_PAGES が、機種データの guessElementPath（原稿のフォルダ → 機種ID）と一致するか */
+function checkGuessPages(context) {
+    const { loadMachines } = require("./build/machines");
+    const { GUESS_ELEMENT_PAGES } = loadMachines(ROOT);
+    const expected = {};
+    for (const [id, rel] of Object.entries(GUESS_ELEMENT_PAGES)) expected[rel.split("/")[1]] = id;
+    const actual = vm.runInContext("GUESS_PAGES", context);
+    const diffs = [];
+    for (const [dir, id] of Object.entries(expected)) {
+        if (actual[dir] !== id) diffs.push(`${dir}: 関数 ${actual[dir] || "なし"} / データ ${id}`);
+    }
+    for (const dir of Object.keys(actual)) {
+        if (!(dir in expected)) diffs.push(`${dir}: 関数にだけある`);
+    }
+    return diffs;
+}
+
+function loadContext() {
     const context = {};
     vm.createContext(context);
     vm.runInContext(fs.readFileSync(FUNCTION_PATH, "utf8"), context, { filename: FUNCTION_PATH });
-    return context.handler;
+    return context;
 }
 
 function main() {
-    const handler = loadHandler();
-    const failures = [];
+    const context = loadContext();
+    const handler = context.handler;
+    const failures = checkGuessPages(context).map(d => `GUESS_PAGES が機種データと違います（${d}）`);
     for (const [host, uri, querystring, expected] of CASES) {
         const request = { uri, querystring, headers: { host: { value: host } } };
         const res = handler({ request });

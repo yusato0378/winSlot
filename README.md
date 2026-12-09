@@ -169,7 +169,7 @@ git config --unset core.hooksPath
 
 - 本番は **S3 + CloudFront** です（2026-10-25 に Vercel から移行）。DNS は Route 53 で、`pachislot-setting.com`・`www` とも CloudFront を向いています。  
 - **main への push** で `.github/workflows/deploy-aws.yml` が `node scripts/build.js` を実行し、`dist/` を S3 に同期して CloudFront のキャッシュを消します。AWS へは OIDC でログインし、ロール ARN とディストリビューション ID はリポジトリの Actions Variables（`AWS_ROLE_ARN`・`CLOUDFRONT_DISTRIBUTION_ID`）に置いています。PR のプレビューはありません（確認は手元の `npm run preview`）。生成物は git に含めません。  
-- 旧URLのリダイレクトは CloudFront Functions の `infra/cloudfront/viewer-request.js` です。wwwなし → www、`/articles/:slug` → `/guide/:slug.html`、旧機種LPパス（`/machines/:id/ceiling`・`setting`・`beginner`）→ `/machines/:id/` を **308** で寄せ、末尾スラッシュをそろえ、ディレクトリ URL に `index.html` を補います。  
+- 旧URLのリダイレクトは CloudFront Functions の `infra/cloudfront/viewer-request.js` です。wwwなし → www、`/articles/:slug` → `/guide/:slug.html`、旧機種LPパス（`/machines/:id/ceiling`・`setting`・`beginner`）→ `/machines/:id/` 、旧 設定推測要素ページ（`/setGuessElement/{dir}/`）→ `/machines/{id}/#guess-element` を **308** で寄せ、末尾スラッシュをそろえ、ディレクトリ URL に `index.html` を補います。  
 - **この関数はデプロイでは更新されません。** 直したら `node scripts/verify-cloudfront-redirects.js` を通し、AWS コンソールの CloudFront → 関数 で貼り替えて「発行」します。  
 - 未存在URLには `dist/404.html`（`noindex`）が **HTTP 404** で返ります（CloudFront のカスタムエラーで 403/404 → `/404.html`）。  
 - **デプロイ直後（本番）**: Search Console の **URL 検査**で旧パス（例: `/machines/hokuto/ceiling/`）が正規の `machines/{id}/` へリダイレクトされることを確認し、必要なら **インデックス登録をリクエスト**。**サイトマップ**から `sitemap.xml` の再送信も推奨。数週間後に **ページ** レポートでインデックスの推移を確認する（即時には完了しない運用タスク）。  
@@ -209,7 +209,7 @@ git config --unset core.hooksPath
 |----------|------|
 | `node scripts/gsc-analyze.js data/gsc.csv` | Search Console のCSV/TSV（検索パフォーマンス）を解析し、CTR低/順位11〜20の改善候補を `reports/gsc-actions.md` に出力 |
 | `node scripts/update-access-ranking-from-gsc.js data/gsc.csv` | GSC エクスポートからクリック数上位5件を `data/access-ranking.json` に更新（トップのアクセスランキング表示用） |
-| `node scripts/verify-cloudfront-redirects.js` | CloudFront Functions（`infra/cloudfront/viewer-request.js`）のリダイレクトを検証 |
+| `node scripts/verify-cloudfront-redirects.js` | CloudFront Functions（`infra/cloudfront/viewer-request.js`）のリダイレクトと、旧 設定推測要素ページの対応表 `GUESS_PAGES` が機種データと一致するかを検証 |
 
 ---
 
@@ -266,7 +266,7 @@ git config --unset core.hooksPath
 
 ### 追加手順
 
-1. `data/machines/{id}.json` を作成する（既存ファイルをコピーして値を変更するのが楽）。設定スペック・天井・`avgBonusReward`・`normalCostPerGame`・`addedDate` のほか、設定推測要素ページがあれば `guessElementPath`、注意点があれば `cautions`（ページには出さない。データ確認用のメモ）を入れる。機種名に漢字・英字が含まれる場合は、機種選択の検索用に `aliases`（読みや略称。例: `["ほくと", "ほくとのけん"]`）も入れる。カタカナ・ひらがな・全角半角の違いは検索側で吸収するので、機種名の表記と同じ語は不要。天井期待値は `settings` の最低設定の `big` を「天井のカウントが戻る当たり」として計算する。CZ 確率を `big` にしている機種や天井が CZ 行きの機種など、この前提が合わない場合は `ceilingEv`（`hitRate`・`avgReward`・`ceilingReward`・`costPerGame`・出典を書く `note`）で計算用の値を別に持たせる。朝一リセット後だけ1回の平均獲得や天井恩恵が違う機種は `ceilingEv.resetAvgReward`・`resetCeilingReward` も入れる。周期天井・ランダム天井など、ゲーム数で決まる当たりの形で表せない機種は `ceilingEvUnsupported` に理由を書くと、ツールと機種ページで期待値を出さなくなる。設定1を0Gから打つ期待値がプラスになる機種（出玉率と矛盾）はビルドが警告する。  
+1. `data/machines/{id}.json` を作成する（既存ファイルをコピーして値を変更するのが楽）。設定スペック・天井・`avgBonusReward`・`normalCostPerGame`・`addedDate` のほか、設定推測要素ページがあれば `guessElementPath`、注意点があれば `cautions`（ページには出さない。データ確認用のメモ）を入れる。機種名に漢字・英字が含まれる場合は、機種選択の検索用に `aliases`（読みや略称。例: `["ほくと", "ほくとのけん"]`）も入れる。カタカナ・ひらがな・全角半角の違いは検索側で吸収するので、機種名の表記と同じ語は不要。正式名が長い機種や略称で検索される機種は、機種ページの title に使う呼び名 `titleName`（例: `"SAO2（ソードアート・オンラインⅡ）"`・`"戦国乙女5"`）も入れる（h1・description は正式名のまま）。天井期待値は `settings` の最低設定の `big` を「天井のカウントが戻る当たり」として計算する。CZ 確率を `big` にしている機種や天井が CZ 行きの機種など、この前提が合わない場合は `ceilingEv`（`hitRate`・`avgReward`・`ceilingReward`・`costPerGame`・出典を書く `note`）で計算用の値を別に持たせる。朝一リセット後だけ1回の平均獲得や天井恩恵が違う機種は `ceilingEv.resetAvgReward`・`resetCeilingReward` も入れる。周期天井・ランダム天井など、ゲーム数で決まる当たりの形で表せない機種は `ceilingEvUnsupported` に理由を書くと、ツールと機種ページで期待値を出さなくなる。設定1を0Gから打つ期待値がプラスになる機種（出玉率と矛盾）はビルドが警告する。  
 2. `data/machines/index.json` の配列に **`id` を1行追加**する（この配列の順序が一覧・サイトマップの表示順になる）。  
 3. `node scripts/build.js` を実行 → `dist/machines/{id}/index.html`・`dist/machines-data.js`・`dist/sitemap.xml` が更新される。  
 4. トップの **`index.html`** の「対応機種一覧」（静的 `<ul>`）にも `<li><a href="machines/{id}/">…</a></li>` を追加する。  

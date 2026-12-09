@@ -1,6 +1,7 @@
 {
   "id": "monhan_rise",
   "name": "スマスロ モンスターハンターライズ",
+  "titleName": "モンハンライズ（モンスターハンターライズ）",
   "aliases": ["モンハン"],
   "type": "AT",
   "bigLabel": "AT初当たり",

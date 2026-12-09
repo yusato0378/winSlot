@@ -1,6 +1,7 @@
 {
   "id": "assault_lily",
   "name": "Lアサルトリリィ",
+  "titleName": "アサルトリリィ",
   "aliases": ["あさりり"],
   "type": "AT",
   "bigLabel": "初当たり",
