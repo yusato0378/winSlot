@@ -607,6 +607,7 @@ node scripts/gsc-analyze.js data/gsc.csv
 | `girls_und_panzer_l` | Lガールズ＆パンツァー |
 | `mononogatari` | Lパチスロ もののがたり（解析待ち） |
 | `uma_musume` | ぱちスロ ウマ娘 プリティーダービー（解析待ち） |
+| `hokuto_gekitou` | スマスロ 北斗の拳 激闘 |
 
 ### Aタイプ
 
