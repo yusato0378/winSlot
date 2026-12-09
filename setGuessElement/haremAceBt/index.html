@@ -6,10 +6,10 @@
     <link rel="icon" type="image/png" sizes="32x32" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../favicon.png">
     <meta name="google-site-verification" content="notZvvy3fn5NBCAcfut0i4SBJp3iOduLrxj6DJH0j0E" />
-    <meta name="description" content="翔べ！ハーレムエースの設定推測要素（ボーナス終了画面／BAR停止形／技術介入成功時のボイス／REG確率／BT中の赤7揃い）を一覧。当サイトでは設定別スペック表も掲載。Setting Analyzer Pro。">
+    <meta name="description" content="翔べ！ハーレムエースの設定推測要素（ボーナス終了画面／BAR停止形と出現率／技術介入成功時のボイス／BIG・REG確率／BT中の赤7揃い／リーチ目確率）を設定1〜6の表で一覧。Setting Analyzer Pro。">
     <link rel="canonical" href="https://www.pachislot-setting.com/setGuessElement/haremAceBt/">
     <meta property="og:title" content="翔べ！ハーレムエース 設定推測要素 | Setting Analyzer Pro">
-    <meta property="og:description" content="翔べ！ハーレムエースの設定推測要素（ボーナス終了画面／BAR停止形／技術介入成功時のボイス／REG確率／BT中の赤7揃い）を一覧。当サイトでは設定別スペック表も掲載。Setting Analyzer Pro。">
+    <meta property="og:description" content="翔べ！ハーレムエースの設定推測要素（ボーナス終了画面／BAR停止形と出現率／技術介入成功時のボイス／BIG・REG確率／BT中の赤7揃い／リーチ目確率）を設定1〜6の表で一覧。Setting Analyzer Pro。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.pachislot-setting.com/setGuessElement/haremAceBt/">
     <meta property="og:locale" content="ja_JP">
@@ -19,7 +19,7 @@
     <meta property="og:image:alt" content="パチスロ設定推測・天井期待値ツール Setting Analyzer Pro">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="翔べ！ハーレムエース 設定推測要素 | Setting Analyzer Pro">
-    <meta name="twitter:description" content="翔べ！ハーレムエースの設定推測要素（ボーナス終了画面／BAR停止形／技術介入成功時のボイス／REG確率／BT中の赤7揃い）を一覧。当サイトでは設定別スペック表も掲載。Setting Analyzer Pro。">
+    <meta name="twitter:description" content="翔べ！ハーレムエースの設定推測要素（ボーナス終了画面／BAR停止形と出現率／技術介入成功時のボイス／BIG・REG確率／BT中の赤7揃い／リーチ目確率）を設定1〜6の表で一覧。Setting Analyzer Pro。">
     <meta name="twitter:image" content="https://www.pachislot-setting.com/og-default.png">
     <title>翔べ！ハーレムエース 設定推測要素 | Setting Analyzer Pro</title>
     <link rel="stylesheet" href="../../style.css">
@@ -30,6 +30,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9806077794369384"
          crossorigin="anonymous"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://www.pachislot-setting.com/"},{"@type":"ListItem","position":2,"name":"翔べ！ハーレムエース","item":"https://www.pachislot-setting.com/machines/harem_ace_bt/"},{"@type":"ListItem","position":3,"name":"翔べ！ハーレムエース 設定推測要素","item":"https://www.pachislot-setting.com/setGuessElement/haremAceBt/"}]}</script>
+<!-- recheck: 2026-12-10 -->
 </head>
 <body>
     <div class="app-container ge-container">
@@ -49,12 +50,13 @@
                     <li><a href="#signs">設定示唆・演出</a></li>
                     <li><a href="#hatsuatari">ボーナス合算確率</a></li>
                     <li><a href="#settei-sa">そのほかの設定差</a></li>
+                    <li><a href="#tenjou">天井</a></li>
                 </ul>
             </nav>
 
             <section class="card ge-section" id="signs">
                 <h2 class="card-title"><span class="card-icon">&#127912;</span> 設定示唆・演出</h2>
-                <p class="ge-desc">搭載設定は<strong>1・2・5・6の4段階</strong>です。ボーナス終了画面、ボーナス中のBAR停止形、技術介入成功時のボイスで設定を示唆します。</p>
+                <p class="ge-desc">搭載設定は<strong>1・2・5・6の4段階</strong>です。設定示唆は<strong>ボーナス終了画面</strong>、ボーナス中の予告音発生時の<strong>BAR停止形</strong>、ボーナス中の<strong>技術介入成功時のボイス</strong>の3つです。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
@@ -63,26 +65,55 @@
                         <tbody>
                             <tr><td>通常</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
                             <tr><td>通常＋流れ星</td><td><span class="ge-badge-inline ge-badge-default">設定変更示唆</span></td></tr>
-                            <tr><td>サクラ＋犬</td><td><span class="ge-badge-inline ge-badge-default">設定変更示唆</span></td></tr>
-                            <tr><td>サクラ（私服）</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆（弱）</span></td></tr>
+                            <tr><td>サクラ＋犬</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆（弱）</span></td></tr>
+                            <tr><td>サクラ（私服）</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（強）</span></td></tr>
                             <tr><td>ドールズハウス</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
                             <tr><td>サクラ敬礼</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
                             <tr><td>ウェディングドレス</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（設定判別のページ 2026年5月18日更新、ボーナス終了画面のページ 2025年6月17日更新）とちょんぼりすた（2026年11月27日更新）で一致しています。なな徹によると、設定変更後1回目のハーレムボーナス終了画面は約50％で「通常＋流れ星」が出ます。ちょんぼりすたによると、飛行ステージ中のボーナスは示唆のある終了画面が出やすくなります。各画面の出現率は未公表です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
                             <tr><th>ボーナス中のBAR停止形（予告音発生時に順押し）</th><th>示唆内容</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>チェリー停止</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆</span></td></tr>
+                            <tr><td>チェリー停止</td><td><span class="ge-badge-inline ge-badge-default">高設定示唆（出現率に設定差）</span></td></tr>
                             <tr><td>BAR揃い</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
-                            <tr><td>ZまたはV停止</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
+                            <tr><td>Z揃い・V揃い</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-desc">予告音が鳴ったら、左リールに2連サクラ図柄、中・右リールにBARを狙います。停止形ごとの出現率は次のとおりです（「―」は出現しない）。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>BIG中 チェリー停止</th><th>BIG中 BAR揃い</th><th>BIG中 Z・V揃い</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/10.0</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/9.5</td><td>1/819.2</td><td>―</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/8.5</td><td>1/689.9</td><td>1/1310.7</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/8.0</td><td>1/655.4</td><td>1/1092.3</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>ハーレム・REG中 チェリー停止</th><th>ハーレム・REG中 BAR揃い</th><th>ハーレム・REG中 Z・V揃い</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/10.0</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/9.5</td><td>1/546.1</td><td>―</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/8.5</td><td>1/436.9</td><td>1/936.2</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/8.0</td><td>1/409.6</td><td>1/819.2</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 示唆内容と出現率は、なな徹（BAR停止形のページ 2025年7月7日更新）とちょんぼりすた（2026年11月27日更新）で一致しています。分母は予告音発生（BAR狙い）1回あたりと思われますが、両サイトとも明記していません。チェリー停止は「高設定示唆」とされていますが、設定1でも約1/10で出る停止形で、設定差は小さめです（ちょんぼりすたは示唆内容を書かず、出現率のみ掲載）。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
@@ -90,28 +121,32 @@
                         </thead>
                         <tbody>
                             <tr><td>通常ボイス</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
-                            <tr><td>特殊ボイス①</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆</span></td></tr>
+                            <tr><td>特殊ボイス①</td><td><span class="ge-badge-inline ge-badge-default">高設定示唆</span></td></tr>
                             <tr><td>特殊ボイス②</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚＋高設定示唆</span></td></tr>
                         </tbody>
                     </table>
                 </div>
-                <p class="ge-note">※ 飛行ステージ中のボーナスは、示唆のある終了画面が出やすいとされています。</p>
+                <p class="ge-note">※ ボーナス中に逆押しで左リール枠内に3連7図柄をビタ押しし、最高枚数を獲得したときのボイスです。セリフはカスタムキャラで変わります（例：デフォルトは通常「やったな！」、特殊①「きょーれつー！」、特殊②「ボクがエースだ！」）。最短（予告音なしの1回目）で成功させると特殊ボイスが出やすくなります。なな徹（2025年7月7日更新）とちょんぼりすた（2026年11月27日更新）で示唆内容は一致しています（ちょんぼりすたは「特殊ボイス2・3」、示唆を「高設定期待度UP」と表記）。発生率は未公表です。</p>
                 <div class="ge-highlight-box">
                     <p class="ge-highlight-title">ポイント</p>
                     <ul class="ge-highlight-list">
-                        <li><strong>REG</strong>（設定1 1/560.1、設定6 1/327.7）の設定差が大きい。ハーレムボーナスは全設定共通</li>
-                        <li><strong>BT中の赤7揃い</strong>は設定1 1/10922.7、設定6 1/257.0。揃えば設定2以上が濃厚</li>
-                        <li>リーチ目（1枚役）にも設定差（1/682.7→1/428.3）がある</li>
+                        <li><strong>REG</strong>（設定1 1/560.1〜設定6 1/327.7）と<strong>BIG</strong>（1/789.6〜1/492.8）の設定差が大きい。ハーレムボーナスは全設定1/819.2</li>
+                        <li><strong>BT中の赤7揃い（ハーレムボーナス）</strong>は設定1 1/10922.7、設定2・5 1/993.0、設定6 1/257.0。複数回引けば設定6に期待</li>
+                        <li>リーチ目（1枚役）、強チェリー・斜めスイカからのボーナスにも設定差がある</li>
+                        <li>終了画面のウェディングドレスは設定6、サクラ敬礼とBAR停止のZ・V揃いは設定5以上、ドールズハウス・BAR揃い・特殊ボイス②は設定2以上</li>
                     </ul>
                 </div>
                 <div class="ge-external-link">
                     <a href="https://nana-press.com/kaiseki/machine/961/30029/" target="_blank" rel="noopener">&#128203; 設定判別まとめ（なな徹）</a>
                 </div>
+                <div class="ge-external-link">
+                    <a href="https://chonborista.com/slot/net-slot/234350/" target="_blank" rel="noopener">&#128203; 解析まとめ（ちょんぼりすた）</a>
+                </div>
             </section>
 
             <section class="card ge-section" id="hatsuatari">
                 <h2 class="card-title"><span class="card-icon">&#9889;</span> ボーナス合算確率</h2>
-                <p class="ge-desc">ツールへの入力は<strong>ボーナス合算</strong>（BT中のボーナスを除く）の回数です。</p>
+                <p class="ge-desc">ツールへの入力は<strong>ボーナス合算</strong>（ハーレムボーナス・BIG・REGの合計。BT中のボーナスを除く）の回数です。BIG・REG・ハーレムボーナスの内訳は「そのほかの設定差」に載せています。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
@@ -125,24 +160,60 @@
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（2026年5月18日更新）とちょんぼりすた（2026年11月27日更新）で一致しています。完全攻略時の出玉率は設定1 100.2%、設定2 102.1%、設定5 107.1%、設定6 112.4%です（両サイトで一致）。</p>
             </section>
 
             <section class="card ge-section" id="settei-sa">
                 <h2 class="card-title"><span class="card-icon">&#128202;</span> そのほかの設定差</h2>
+                <p class="ge-desc">ボーナスは<strong>BIGとREGに設定差</strong>があり、BTの突入契機である<strong>ハーレムボーナスは全設定共通</strong>です。BT中はハーレムボーナス（赤7揃い）の確率に大きな設定差があります。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>BIG</th><th>REG</th><th>BT中の赤7揃い</th><th>リーチ目（1枚役）</th></tr>
+                            <tr><th>設定</th><th>ハーレムボーナス</th><th>BIG</th><th>REG</th><th>ハーレム＋BIG合算</th><th>BT中の赤7揃い</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>1/789.6</td><td>1/560.1</td><td>1/10922.7</td><td>1/682.7</td></tr>
-                            <tr><td class="ge-setting s2">設定2</td><td>1/744.7</td><td>1/508.0</td><td>1/993.0</td><td>1/630.2</td></tr>
-                            <tr><td class="ge-setting s5">設定5</td><td>1/590.4</td><td>1/409.6</td><td>1/993.0</td><td>1/516.0</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/492.8</td><td>1/327.7</td><td>1/257.0</td><td>1/428.3</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/819.2</td><td>1/789.6</td><td>1/560.1</td><td>1/402.1</td><td>1/10922.7</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/819.2</td><td>1/744.7</td><td>1/508.0</td><td>1/390.1</td><td>1/993.0</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/819.2</td><td>1/590.4</td><td>1/409.6</td><td>1/343.1</td><td>1/993.0</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/819.2</td><td>1/492.8</td><td>1/327.7</td><td>1/307.7</td><td>1/257.0</td></tr>
                         </tbody>
                     </table>
                 </div>
-                <p class="ge-note">※ なな徹（2026年5月18日更新）の掲載値です。ハーレムボーナスは全設定1/819.2です。</p>
+                <p class="ge-note">※ なな徹（2026年5月18日更新）とちょんぼりすた（2026年11月27日更新）で一致しています。BT中の赤7揃いは、ちょんぼりすたの表では設定5の欄が空欄（設定2と同じ値をまとめた表記と思われます）です。BT中は約1/2でいずれかのボーナスが成立するため、BT中の赤7揃いはサンプルが集まりにくい点に注意してください。</p>
+                <p class="ge-desc">リーチ目（1枚役）と、強チェリー・斜めスイカからのボーナスにも設定差があります。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>リーチ目（1枚役）</th><th>強チェリー＋ボーナス</th><th>斜めスイカ＋ボーナス</th><th>強チェリーの重複期待度</th><th>斜めスイカの重複期待度</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/682.7</td><td>1/799.2</td><td>1/829.6</td><td>20.0%</td><td>6.6%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/630.2</td><td>1/753.3</td><td>1/789.6</td><td>21.0%</td><td>6.7%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/516.0</td><td>1/636.3</td><td>1/668.7</td><td>23.9%</td><td>7.6%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/428.3</td><td>1/541.6</td><td>1/565.0</td><td>26.9%</td><td>8.4%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 確率（1/○○）は、なな徹（2026年5月18日更新、「ボーナス同時当選確率」と表記）とちょんぼりすた（2026年11月27日更新、「ボーナス実質出現率」と表記）で一致しています。重複期待度（％）はちょんぼりすたのみの掲載です。リーチ目（1枚役）は成立した時点でボーナス濃厚です。小役そのものの確率（設定1 弱チェリー1/52.0・スイカ1/51.9・強チェリー1/159.8など）は設定1の値のみ公表で、設定差は未公表です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>停止フリーズ</th><th>BETフリーズ</th><th>ロングフリーズ</th><th>50枚あたりのゲーム数</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/11942</td><td>1/10813</td><td>1/65536</td><td>43.0G</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/11520</td><td>1/10502</td><td>1/65536</td><td>43.9G</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/10317</td><td>1/9124</td><td>1/65536</td><td>45.1G</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/9327</td><td>1/8406</td><td>1/65536</td><td>46.5G</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年5月18日更新）とちょんぼりすた（2026年11月27日更新）で一致しています。停止フリーズ・BETフリーズはBIG以上、ロングフリーズはハーレムボーナスが濃厚です。分母が大きいため、設定判別では参考程度です。</p>
+            </section>
+
+            <section class="card ge-section" id="tenjou">
+                <h2 class="card-title"><span class="card-icon">&#9203;</span> 天井</h2>
+                <p class="ge-desc">本機は<strong>天井非搭載</strong>です（なな徹（2025年6月2日更新）・ちょんぼりすた（2026年11月27日更新）で一致）。朝一のリセット恩恵も特に無いとされ、ボーナス非成立ならいつやめても問題ありません。</p>
             </section>
 
             <nav class="card ge-section ge-lp-nav" aria-label="機種別スペック・天井">
