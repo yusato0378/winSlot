@@ -1,0 +1,31 @@
+{
+  "id": "sengoku_koihime2",
+  "name": "スマスロ 戦国†恋姫2",
+  "titleName": "戦国恋姫2",
+  "aliases": ["せんごくこいひめ", "せんこい", "戦恋", "戦国恋姫"],
+  "type": "AT",
+  "bigLabel": "BIG",
+  "regLabel": "REG",
+  "koyakuName": null,
+  "settings": {
+    "1": { "big": 266, "reg": 409, "koyaku": null, "payout": 99.3 },
+    "2": { "big": 261, "reg": 402, "koyaku": null, "payout": 99.8 },
+    "3": { "big": 250, "reg": 392, "koyaku": null, "payout": 101.5 },
+    "4": { "big": 236, "reg": 370, "koyaku": null, "payout": 104.1 },
+    "5": { "big": 221, "reg": 359, "koyaku": null, "payout": 106.7 },
+    "6": { "big": 211, "reg": 354, "koyaku": null, "payout": 108.8 }
+  },
+  "ceiling": null,
+  "ceilingTarget": null,
+  "ceilingReward": null,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
+  "avgBonusReward": null,
+  "normalCostPerGame": null,
+  "addedDate": "2027-02-08",
+  "cautions": [
+    "2027年2月8日導入予定の新台です（P-WORLD・なな徹・DMMぱちタウン・ちょんぼりすた・1geki・パチマガの新台カレンダーで一致）。BIG・REG確率と機械割は、P-WORLDの機種データベース（2026年12月1日更新。BIG・REGと完全攻略時の機械割）・DMMぱちタウン（2026年12月9日更新）・ちょんぼりすた（2026年12月1日更新、速報段階の暫定版）で設定1〜6すべて一致した値で、変わることがあります。機械割は通常時の値（完全攻略時は設定1で100.5%〜設定6で110.1%）です。",
+    "疑似ボーナス（BIG・REG）で出玉を増やすAT機です。BIGの平均獲得は約350枚とされています（ちょんぼりすた）。入力はBIGとREGの回数です。",
+    "天井は900G＋αとされていますが（ちょんぼりすたのみ）、恩恵と天井到達時の平均獲得は未公表です（2026年12月11日確認）。天井期待値は表示していません。"
+  ]
+}

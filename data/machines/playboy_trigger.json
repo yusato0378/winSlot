@@ -1,0 +1,31 @@
+{
+  "id": "playboy_trigger",
+  "name": "スマスロプレイボーイ Trigger Edition",
+  "titleName": "プレイボーイ Trigger Edition",
+  "aliases": ["ぷれいぼーい", "プレイボーイ", "とりがーえでぃしょん"],
+  "type": "A",
+  "bigLabel": "BB",
+  "regLabel": "RB",
+  "koyakuName": null,
+  "settings": {
+    "1": { "big": 254.0, "reg": 461.5, "koyaku": null, "payout": 98.9 },
+    "2": { "big": 250.1, "reg": 448.9, "koyaku": null, "payout": 99.9 },
+    "3": { "big": 246.4, "reg": 436.9, "koyaku": null, "payout": 100.8 },
+    "4": { "big": 240.9, "reg": 420.1, "koyaku": null, "payout": 102.3 },
+    "5": { "big": 235.7, "reg": 407.1, "koyaku": null, "payout": 103.8 },
+    "6": { "big": 229.1, "reg": 387.8, "koyaku": null, "payout": 105.7 }
+  },
+  "ceiling": null,
+  "ceilingTarget": null,
+  "ceilingReward": null,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
+  "avgBonusReward": null,
+  "normalCostPerGame": null,
+  "addedDate": "2027-02-08",
+  "cautions": [
+    "2027年2月8日導入予定の新台です（P-WORLD・なな徹・DMMぱちタウン・ちょんぼりすた・1geki・パチマガの新台カレンダーで一致）。BB・RB確率と機械割は、パチマガ（2026年11月26日更新、シミュレーション値）・DMMぱちタウン（2026年12月9日更新）で設定1〜6すべて一致し、P-WORLD（2026年12月9日更新）の完全攻略時の機械割とも合う値で、変わることがあります。機械割は通常時の値（完全攻略時は設定1で101%〜設定6で108%）です。",
+    "山佐ネクストのボーナストリガー機（スマスロ）です。通常時のBB（最大170枚）当選でBT「プレイタイム」に入り、BT中はボーナス合算約1/16.7、ループ率約60%です（パチマガ）。入力は通常時のBBとRBの回数です（BT中のボーナスは数えません。BT込みのボーナス合算は設定1で1/91.4〜設定6で1/82.0）。",
+    "天井は非搭載とされています（ちょんぼりすた。2026年12月11日確認）。"
+  ]
+}

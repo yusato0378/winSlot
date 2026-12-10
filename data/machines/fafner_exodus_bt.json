@@ -1,0 +1,31 @@
+{
+  "id": "fafner_exodus_bt",
+  "name": "Lパチスロ 蒼穹のファフナー EXODUS BT ver.",
+  "titleName": "ファフナー EXODUS BT",
+  "aliases": ["そうきゅうのふぁふなー", "ふぁふなー", "ファフナー", "えくそだす"],
+  "type": "A",
+  "bigLabel": "BB",
+  "regLabel": "RB",
+  "koyakuName": null,
+  "settings": {
+    "1": { "big": 337, "reg": 414, "koyaku": null, "payout": 98.4 },
+    "2": { "big": 331, "reg": 397, "koyaku": null, "payout": 99.3 },
+    "3": { "big": 321, "reg": 383, "koyaku": null, "payout": 101.1 },
+    "4": { "big": 304, "reg": 326, "koyaku": null, "payout": 105.1 },
+    "5": { "big": 295, "reg": 307, "koyaku": null, "payout": 107.0 },
+    "6": { "big": 281, "reg": 290, "koyaku": null, "payout": 110.2 }
+  },
+  "ceiling": null,
+  "ceilingTarget": null,
+  "ceilingReward": null,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
+  "avgBonusReward": null,
+  "normalCostPerGame": null,
+  "addedDate": "2027-02-08",
+  "cautions": [
+    "2027年2月8日導入予定の新台です（なな徹・DMMぱちタウン・1geki・パチマガは2月8日、ちょんぼりすたは2027年2月）。BB・RB確率と機械割は、パチマガ（2026年12月1日更新）・DMMぱちタウン（2026年12月10日更新）・ちょんぼりすた（2026年12月1日更新、暫定版）で設定1〜6すべて一致した値で、変わることがあります。機械割は通常時の値です（完全攻略時の値はちょんぼりすたのみ掲載）。",
+    "SANKYOのボーナストリガー機（スマスロ）です。BBからBTループ（ループ率約50%、全設定共通）に入り、BBの期待枚数は約413枚です（パチマガ）。入力はBBとRBの回数です。",
+    "天井は非搭載とされています（ちょんぼりすた。2026年12月11日確認）。"
+  ]
+}

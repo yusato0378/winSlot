@@ -1,0 +1,31 @@
+{
+  "id": "sister_quest_a400",
+  "name": "スマスロ シスタークエストA400",
+  "titleName": "シスタークエストA400",
+  "aliases": ["しすたーくえすと", "しすくえ", "シスクエ"],
+  "type": "A",
+  "bigLabel": "BIG",
+  "regLabel": "REG",
+  "koyakuName": null,
+  "settings": {
+    "1": { "big": 334.4, "reg": 492.8, "koyaku": null, "payout": 97.8 },
+    "2": { "big": 329.3, "reg": 485.5, "koyaku": null, "payout": 99.5 },
+    "3": { "big": 319.7, "reg": 434.0, "koyaku": null, "payout": 102.1 },
+    "4": { "big": 309.1, "reg": 372.4, "koyaku": null, "payout": 105.1 },
+    "5": { "big": 300.6, "reg": 334.4, "koyaku": null, "payout": 107.7 },
+    "6": { "big": 292.6, "reg": 300.6, "koyaku": null, "payout": 110.1 }
+  },
+  "ceiling": null,
+  "ceilingTarget": null,
+  "ceilingReward": null,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
+  "avgBonusReward": null,
+  "normalCostPerGame": null,
+  "addedDate": "2027-02-08",
+  "cautions": [
+    "2027年2月8日導入予定の新台です（なな徹・DMMぱちタウン・ちょんぼりすた・1geki・パチマガの新台カレンダーで一致）。BIG・REG確率と機械割は、DMMぱちタウン（2026年12月10日更新）・ちょんぼりすた（2026年12月1日更新、暫定版）で設定1〜6すべて一致した値で、変わることがあります。",
+    "カルミナのボーナストリガー機（スマスロ）です。BIGはBT込みで約403枚、REGは最大98枚、50枚あたり約33.7Gとされています（ちょんぼりすた）。入力はBIGとREGの回数です。",
+    "天井は非搭載とされています（ちょんぼりすた。2026年12月11日確認）。"
+  ]
+}
