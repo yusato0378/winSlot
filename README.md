@@ -608,6 +608,7 @@ node scripts/gsc-analyze.js data/gsc.csv
 | `mononogatari` | Lパチスロ もののがたり（解析待ち） |
 | `uma_musume` | ぱちスロ ウマ娘 プリティーダービー（解析待ち） |
 | `hokuto_gekitou` | スマスロ 北斗の拳 激闘 |
+| `sengoku_koihime2` | スマスロ 戦国†恋姫2 |
 
 ### Aタイプ
 
@@ -636,6 +637,9 @@ node scripts/gsc-analyze.js data/gsc.csv
 | `getter_mouse_bros` | スマスロ ゲッターマウス ブラザーズ（解析待ち） |
 | `lb_akagi` | LBアカギ |
 | `dekahana` | スマート沖スロ デカハナ |
+| `playboy_trigger` | スマスロプレイボーイ Trigger Edition |
+| `sister_quest_a400` | スマスロ シスタークエストA400 |
+| `fafner_exodus_bt` | Lパチスロ 蒼穹のファフナー EXODUS BT ver. |
 
 LP のパスは `machines/{ID}/index.html` です。
 
