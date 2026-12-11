@@ -30,6 +30,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9806077794369384"
          crossorigin="anonymous"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://www.pachislot-setting.com/"},{"@type":"ListItem","position":2,"name":"スマスロ ヨルムンガンド","item":"https://www.pachislot-setting.com/machines/jormungand/"},{"@type":"ListItem","position":3,"name":"スマスロ ヨルムンガンド 設定推測要素","item":"https://www.pachislot-setting.com/setGuessElement/jormungand/"}]}</script>
+<!-- recheck: 2026-12-12 -->
 </head>
 <body>
     <div class="app-container ge-container">
@@ -46,65 +47,320 @@
             <nav class="card ge-nav">
                 <h2 class="card-title"><span class="card-icon">&#128204;</span> 目次</h2>
                 <ul class="ge-toc">
-                    <li><a href="#hints">演出・ATの見方</a></li>
-                    <li><a href="#cz">CZ</a></li>
-                    <li><a href="#at">AT初当たり</a></li>
-                    <li><a href="#spec">基本スペック</a></li>
+                    <li><a href="#signs">設定示唆・演出</a></li>
+                    <li><a href="#others">そのほかの設定差</a></li>
+                    <li><a href="#hatsuatari">CZ・AT初当たり確率と機械割</a></li>
                 </ul>
             </nav>
 
-            <section class="card ge-section" id="hints">
-                <h2 class="card-title"><span class="card-icon">&#127912;</span> 演出・ATの見方</h2>
-                <p class="ge-desc">ココハネ稼働からCZ、ヨルムンガンドラッシュ／パーフェクトオーダーへ展開。天井仕様は導入直後の解析更新を確認してください。</p>
+            <section class="card ge-section" id="signs">
+                <h2 class="card-title"><span class="card-icon">&#127912;</span> 設定示唆・演出</h2>
+                <p class="ge-desc">設定示唆は<strong>ボーナス終了画面</strong>、AT終了画面などに出る<strong>ケロットトロフィー</strong>、AT中の<strong>獲得枚数表示</strong>、<strong>REG中のキャラ紹介</strong>、通常時の<strong>サブ液晶のカード</strong>、<strong>エンディング中のレア役成立時の筐体ランプ</strong>の6つです。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>ボーナス終了画面</th><th>示唆内容</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>デフォルト</td><td><span class="ge-badge-inline ge-badge-default">示唆なし</span></td></tr>
+                            <tr><td>夕方</td><td><span class="ge-badge-inline ge-badge-default">奇数設定示唆</span></td></tr>
+                            <tr><td>睡眠バルメ</td><td><span class="ge-badge-inline ge-badge-even">偶数設定示唆</span></td></tr>
+                            <tr><td>博士3人</td><td><span class="ge-badge-inline ge-badge-default">高設定示唆</span></td></tr>
+                            <tr><td>ハンドガンと薬莢</td><td><span class="ge-badge-inline ge-badge-default">設定2否定＋設定5以上示唆</span></td></tr>
+                            <tr><td>旧ココ部隊</td><td><span class="ge-badge-inline ge-badge-even">偶数設定濃厚（設定2・4・6）</span></td></tr>
+                            <tr><td>キャスパー</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>黄金の畑のカカシ</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ BIG・REGの終了画面で出ます。ヨルムンガンドボーナスの終了画面はデフォルト固定です。示唆内容は、なな徹（終了画面のページ 2026年4月20日更新）、ちょんぼりすた（2026年12月1日更新）、DMMぱちタウン（2026年12月3日更新）、スロベース（2026年11月24日更新）で一致しています。旧ココ部隊はなな徹・ちょんぼりすたが「設定2・4・6」、ぱちタウンが「偶数設定濃厚」と表記しています（同じ意味）。ハンドガンと薬莢は設定1・3でも出るため、設定5以上が確定するわけではありません。</p>
+                <p class="ge-desc">ボーナス終了画面の振り分けです（BIG・REG終了時）。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>デフォルト</th><th>夕方</th><th>睡眠バルメ</th><th>博士3人</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>57.42%</td><td>18.75%</td><td>15.63%</td><td>7.81%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>53.91%</td><td>15.63%</td><td>18.75%</td><td>8.59%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>55.86%</td><td>18.75%</td><td>15.63%</td><td>9.38%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>50.78%</td><td>15.63%</td><td>18.75%</td><td>10.16%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>49.61%</td><td>18.75%</td><td>15.63%</td><td>10.94%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>45.31%</td><td>15.63%</td><td>18.75%</td><td>11.72%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>ハンドガンと薬莢</th><th>旧ココ部隊</th><th>キャスパー</th><th>黄金の畑のカカシ</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>0.39%</td><td>―</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>―</td><td>3.13%</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>0.39%</td><td>―</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>0.39%</td><td>3.13%</td><td>1.17%</td><td>―</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>3.91%</td><td>―</td><td>1.17%</td><td>―</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>3.91%</td><td>3.13%</td><td>1.17%</td><td>0.39%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年4月20日更新、「約」付きの表記）とDMMぱちタウン（2026年12月3日更新）で一致しています。ちょんぼりすた（2026年12月1日更新）とスロベース（2026年11月24日更新）は小数第1位に丸めた表記で、丸めを除いて一致しています。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>ケロットトロフィー</th><th>示唆内容</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>銅</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>銀</td><td><span class="ge-badge-inline ge-badge-confirm3">設定3以上濃厚</span></td></tr>
+                            <tr><td>金</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>ケロット柄</td><td><span class="ge-badge-inline ge-badge-confirm5">設定5以上濃厚</span></td></tr>
+                            <tr><td>虹</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ AT「ヨルムンガンドラッシュ」終了画面と、上位CZ「恥の世紀」失敗画面で出る可能性があります。示唆内容はなな徹（2026年4月20日更新）、ちょんぼりすた（2026年12月1日更新、銅＜銀＜金＜ケロット＜虹の序列のみ掲載）、DMMぱちタウン（2026年12月3日更新）、スロベース（2026年11月24日更新）で一致していますが、なな徹は「従来機種からの予想」と注記しています。出現率は未公表です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>獲得枚数表示（AT中）</th><th>示唆内容</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>222枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>456枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>666枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                            <tr><td>803枚OVER</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>222枚OVER</th><th>456枚OVER</th><th>666枚OVER</th><th>803枚OVER</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>―</td><td>―</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>0.39%</td><td>―</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>0.39%</td><td>―</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>0.39%</td><td>0.78%</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>0.39%</td><td>0.78%</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>0.39%</td><td>0.78%</td><td>0.78%</td><td>3.10%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 示唆内容は、なな徹（獲得枚数表示のページ 2026年4月27日更新）、ちょんぼりすた（2026年12月1日更新）、DMMぱちタウン（2026年12月3日更新）、スロベース（2026年11月24日更新）で一致しています。出現率はなな徹の値（「約」付き）で、ぱちタウンも同じ値です（803枚OVERは3.1%と表記）。ちょんぼりすたは小数第1位に丸めた表記です。スロベースは「AT中・ボーナス中」に出ると書いていますが、なな徹は「AT中」としています。</p>
+                <p class="ge-desc"><strong>REG中</strong>は残り枚数（61枚 or 46枚・31枚 or 16枚・1枚）に到達するごとにキャラ紹介が出て、背景色（グループ）で設定を示唆します。グループD・E・Fは3人目でのみ選ばれます。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>REG中のキャラ紹介</th><th>示唆内容</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>グループA（青背景）<br>ココ／ヨナ／レーム／ルツ／バルメ</td><td><span class="ge-badge-inline ge-badge-default">奇数設定示唆</span></td></tr>
+                            <tr><td>グループB（青背景）<br>トージョ／ワイリ／ウゴ／マオ／アール</td><td><span class="ge-badge-inline ge-badge-even">偶数設定示唆</span></td></tr>
+                            <tr><td>グループC（青背景）<br>チェキータ／チェン・グオメン／カレン</td><td><span class="ge-badge-inline ge-badge-default">高設定示唆</span></td></tr>
+                            <tr><td>グループD（緑背景）<br>南／ブックマン／ヘックス</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>グループE（赤背景）<br>キャスパー／エコー／博士3人</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>グループF（金背景）<br>ココ（幼少期）</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-desc">グループ選択率（1人目・2人目）です。1人目・2人目ではグループD〜Fは選ばれません。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>グループA</th><th>グループB</th><th>グループC</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>50.00%</td><td>44.53%</td><td>5.47%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>43.75%</td><td>50.00%</td><td>6.25%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>54.69%</td><td>37.50%</td><td>7.81%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>42.19%</td><td>50.00%</td><td>7.81%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>56.25%</td><td>35.16%</td><td>8.59%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>41.41%</td><td>50.00%</td><td>8.59%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-desc">グループ選択率（3人目）です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>50.00%</td><td>44.53%</td><td>5.47%</td><td>―</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>39.06%</td><td>50.00%</td><td>6.25%</td><td>4.69%</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>50.00%</td><td>37.50%</td><td>7.81%</td><td>4.69%</td><td>―</td><td>―</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>35.94%</td><td>50.00%</td><td>7.81%</td><td>4.69%</td><td>1.56%</td><td>―</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>50.00%</td><td>35.16%</td><td>8.59%</td><td>4.69%</td><td>1.56%</td><td>―</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>34.66%</td><td>50.00%</td><td>8.59%</td><td>4.69%</td><td>1.56%</td><td>0.39%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ 示唆内容と選択率は、なな徹（REG中のキャラ紹介のページ 2026年12月11日更新、「約」付きの表記）とDMMぱちタウン（2026年12月3日更新）で一致しています。ちょんぼりすた（2026年12月1日更新）とスロベース（2026年11月24日更新、3人目のみ掲載）は小数第1位に丸めた表記です。ただしスロベースは、示唆内容の表でグループCを「設4/6否定（出現なし）」、グループDを「設2/4/6濃厚」と書いていて、同じページの選択率の表（グループCは全設定、グループDは設定2〜6で出現）ともほかの3サイトとも食い違っています。本ページはなな徹・ちょんぼりすた・ぱちタウンの記載に合わせています。</p>
+                <p class="ge-desc">通常時、<strong>ゲーム数の末尾が50Gに到達したとき</strong>などにサブ液晶に「TOUCH」が出て、タッチするとカードが出ます。設定示唆は末尾50G到達時のカードだけで、CZ失敗後のカードは次回CZモードの示唆です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>サブ液晶のカード</th><th>示唆内容</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>白：マオ</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
+                            <tr><td>白：ウゴ</td><td><span class="ge-badge-inline ge-badge-default">奇数設定示唆</span></td></tr>
+                            <tr><td>白：トージョ</td><td><span class="ge-badge-inline ge-badge-even">偶数設定示唆</span></td></tr>
+                            <tr><td>青：ワイリ</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆（弱）</span></td></tr>
+                            <tr><td>青：ヨナ</td><td><span class="ge-badge-inline ge-badge-default">次回CZモードC以上示唆（弱）</span></td></tr>
+                            <tr><td>緑：レーム</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（強）</span></td></tr>
+                            <tr><td>緑：ルツ</td><td><span class="ge-badge-inline ge-badge-default">次回CZモードC以上示唆（強）</span></td></tr>
+                            <tr><td>赤：ヨナ＆ココ</td><td><span class="ge-badge-inline ge-badge-even">偶数設定濃厚（設定2・4・6）</span></td></tr>
+                            <tr><td>赤：アール＆ココ</td><td><span class="ge-badge-inline ge-badge-default">次回CZモードD以上濃厚</span></td></tr>
+                            <tr><td>紫：バルメ＆ココ</td><td><span class="ge-badge-inline ge-badge-default">次回CZ「滅びの丘」濃厚</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（サブ液晶のカードのページ 2026年12月8日更新）、DMMぱちタウン（2026年12月3日更新）、ちょんぼりすた（2026年12月1日更新）、スロベース（2026年11月24日更新）で一致しています。ヨナ＆ココはなな徹・ちょんぼりすたが「設定2・4・6」、ぱちタウンが「偶数設定濃厚」と表記しています。ヨナ・ルツはなな徹・ぱちタウンが「次回CZモードC以上示唆」、ちょんぼりすた・スロベースが「次回CZモード示唆」と表記しています。出現率は未公表です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table">
+                        <thead>
+                            <tr><th>エンディング中のレア役成立時の筐体ランプ</th><th>示唆内容</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>白</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
+                            <tr><td>青</td><td><span class="ge-badge-inline ge-badge-default">奇数設定示唆</span></td></tr>
+                            <tr><td>黄</td><td><span class="ge-badge-inline ge-badge-even">偶数設定示唆</span></td></tr>
+                            <tr><td>緑</td><td><span class="ge-badge-inline ge-badge-default">高設定示唆</span></td></tr>
+                            <tr><td>赤</td><td><span class="ge-badge-inline ge-badge-confirm2">設定2以上濃厚</span></td></tr>
+                            <tr><td>紫</td><td><span class="ge-badge-inline ge-badge-confirm4">設定4以上濃厚</span></td></tr>
+                            <tr><td>虹</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（エンディングのページ 2026年4月17日更新）、ちょんぼりすた（2026年12月1日更新）、DMMぱちタウン（2026年12月3日更新）、スロベース（2026年11月24日更新）で一致しています。出現率は未公表です。なな徹によると、エンディング終了画面には設定示唆は確認されていません。AT・上位ATの終了画面そのものについても、なな徹は「設定示唆は特にないと思われる」としています。</p>
+                <div class="ge-highlight-box">
+                    <p class="ge-highlight-title">ポイント</p>
+                    <ul class="ge-highlight-list">
+                        <li>ボーナス終了画面の<strong>キャスパー</strong>（設定4以上）・<strong>黄金の畑のカカシ</strong>（設定6）、REG中のキャラ紹介の<strong>赤背景</strong>（設定4以上）・<strong>金背景</strong>（設定6）は見逃さない</li>
+                        <li><strong>旧ココ部隊</strong>（ボーナス終了画面）と<strong>ヨナ＆ココ</strong>（カード）は偶数設定濃厚。キャスパーなどと組み合わせて設定4・6を絞れる</li>
+                        <li>REG中のキャラ紹介は1回のREGで3人分。3人目だけがグループD〜Fを選ぶので、最後まで確認する</li>
+                    </ul>
+                </div>
                 <div class="ge-external-link">
-                    <a href="https://pachiseven.jp/machines/7348" target="_blank" rel="noopener">&#128203; Pachiseven｜スマスロ ヨルムンガンド 解析</a>
+                    <a href="https://nana-press.com/kaiseki/machine/1101/35968/" target="_blank" rel="noopener">&#128203; 設定判別（設定差・示唆演出）まとめ（なな徹）</a>
                 </div>
             </section>
 
-            <section class="card ge-section" id="cz">
-                <h2 class="card-title"><span class="card-icon">&#9889;</span> CZ</h2>
+            <section class="card ge-section" id="others">
+                <h2 class="card-title"><span class="card-icon">&#128202;</span> そのほかの設定差</h2>
+                <p class="ge-desc">上位CZ<strong>「恥の世紀」開始時の成功当選率</strong>には大きな設定差があります。成功すれば上位AT「パーフェクトオーダー」です。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>CZ</th><th class="ge-col-diff">設定1との差</th></tr>
+                            <tr><th>設定</th><th>開始時の成功当選率</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>1/194.2</td><td class="ge-diff-base">―</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/167.2</td><td class="ge-diff-up2">×1.16</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>16.0%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>16.4%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>16.8%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>25.0%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>46.9%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>57.4%</td></tr>
                         </tbody>
                     </table>
+                </div>
+                <p class="ge-note">※ なな徹（設定判別まとめ 2026年5月19日更新、「約」付きの表記）、ちょんぼりすた（2026年12月1日更新）、DMMぱちタウン（2026年12月3日更新）で一致しています。消化中もレア役（成功濃厚）とその他の役（6.3%、ちょんぼりすた）で成功を抽選するので、レア役なしで成功したときは開始時の抽選に当選していた可能性があります（ぱちタウン）。</p>
+                <p class="ge-desc"><strong>天井短縮抽選</strong>（天井が450G＋αになる抽選）の当選率です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>天井短縮当選率</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>33.59%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>40.23%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>45.31%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>49.22%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>49.61%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>50.00%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年5月19日更新、「約」付きの表記）とDMMぱちタウン（2026年12月3日更新）で一致しています。ちょんぼりすた（2026年12月1日更新）とスロベース（2026年11月24日更新）は「仮天井選択率」として小数第1位に丸めた値を掲載しています。設定変更後と恥の世紀失敗後は必ず450G＋αに短縮されるので、この2つを除いて数えてください。設定1でも約1/3で短縮されるので、1回だけでは判断できません。</p>
+                <p class="ge-desc">CZ「シューティングゾーン」には必ず成功する<strong>確定CZ</strong>があり、その当選率に設定差があります。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>確定CZ当選率</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>5.08%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>5.08%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>5.08%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>6.25%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>6.25%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>6.25%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年5月19日更新、「約」付きの表記）、DMMぱちタウン（2026年12月3日更新）、スロベース（2026年11月24日更新、5.1%・6.3%と表記）、ちょんぼりすた（2026年12月1日更新、同）で一致しています。確定CZはCZ失敗のタイミングで告知されるので、告知前に自力で成功した場合は確定CZだったか分かりません。</p>
+                <p class="ge-desc">通常時の<strong>レア役によるCZ当選率</strong>です。内部状態は通常・高確・超高確の3つで、超高確中のレア役はCZ濃厚です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>通常：チャンス目</th><th>通常：強チェリー</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>10.16%</td><td>25.00%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>11.33%</td><td>26.95%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>14.06%</td><td>32.03%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>16.02%</td><td>34.38%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>16.41%</td><td>34.77%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>16.80%</td><td>35.16%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>高確：弱チェリー・スイカ</th><th>高確：チャンス目</th><th>高確：強チェリー</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>5.08%</td><td>33.59%</td><td>66.80%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>5.86%</td><td>36.72%</td><td>68.36%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>8.20%</td><td>46.09%</td><td>75.00%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>10.16%</td><td>50.00%</td><td>80.08%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>10.16%</td><td>50.00%</td><td>80.08%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>10.16%</td><td>50.00%</td><td>80.08%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年5月19日更新、「約」付きの表記）とDMMぱちタウン（2026年12月3日更新、高確中の弱チェリー・スイカは掲載なし）で一致しています。ちょんぼりすた（2026年12月1日更新）とスロベース（2026年11月24日更新）は小数第1位に丸めた表記です。内部状態は見えないので、CZ当選の頻度とあわせて見てください。小役の出現率（弱チェリー・スイカ1/84.9、チャンス目1/218.5、強チェリー1/409.6など）は全設定共通です（なな徹 2026年5月7日更新、スロベース）。</p>
+            </section>
+
+            <section class="card ge-section" id="hatsuatari">
+                <h2 class="card-title"><span class="card-icon">&#9889;</span> CZ・AT初当たり確率と機械割</h2>
+                <p class="ge-desc">ツールへの入力は<strong>AT初当たり</strong>と<strong>CZ</strong>の回数です。AT初当たりは設定4〜6でほとんど差がありません。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>CZ</th><th>AT初当たり</th><th>機械割</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/194.2</td><td>1/333.8</td><td>97.8%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/188.6</td><td>1/323.3</td><td>98.8%</td></tr>
+                            <tr><td class="ge-setting s3">設定3</td><td>1/175.7</td><td>1/305.4</td><td>100.9%</td></tr>
+                            <tr><td class="ge-setting s4">設定4</td><td>1/169.4</td><td>1/291.6</td><td>104.7%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/167.8</td><td>1/291.1</td><td>109.6%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/167.2</td><td>1/290.1</td><td>113.9%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（CZ・AT確率/機械割のページ 2026年5月7日更新）、ちょんぼりすた（2026年12月1日更新）、スロベース（2026年11月24日更新）で一致しています。DMMぱちタウン（2026年12月3日更新）もCZ確率と機械割の幅（97.8%〜113.9%）は同じ値です（AT初当たりは画像掲載のため未確認）。通常時のCZは「シューティングゾーン」「パーフェクトチャレンジ」「滅びの丘」の3種類です。</p>
+                <div class="ge-external-link">
+                    <a href="https://nana-press.com/kaiseki/machine/1101/35325/" target="_blank" rel="noopener">&#128203; CZ・AT確率/機械割/小役確率（なな徹）</a>
                 </div>
             </section>
 
-            <section class="card ge-section" id="at">
-                <h2 class="card-title"><span class="card-icon">&#127920;</span> AT初当たり</h2>
-                <div class="table-wrapper">
-                    <table class="spec-table ge-table ge-table-setting">
-                        <thead>
-                            <tr><th>設定</th><th>AT初当たり</th><th class="ge-col-diff">設定1との差</th></tr>
-                        </thead>
-                        <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>1/333.8</td><td class="ge-diff-base">―</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/290.1</td><td class="ge-diff-up2">×1.15</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-            </section>
-
-            <section class="card ge-section" id="spec">
-                <h2 class="card-title"><span class="card-icon">&#128203;</span> 基本スペック</h2>
-                <div class="table-wrapper">
-                    <table class="spec-table ge-table ge-table-setting">
-                        <thead>
-                            <tr><th>設定</th><th>AT</th><th>CZ</th><th>出玉率</th></tr>
-                        </thead>
-                        <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>1/333.8</td><td>1/194.2</td><td>97.8%</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/290.1</td><td>1/167.2</td><td>113.9%</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-            </section>
 
             <nav class="card ge-section ge-lp-nav" aria-label="機種別スペック・天井">
                 <h2 class="card-title"><span class="card-icon">&#128203;</span> スペック・設定推測</h2>
