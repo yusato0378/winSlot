@@ -609,6 +609,8 @@ node scripts/gsc-analyze.js data/gsc.csv
 | `uma_musume` | ぱちスロ ウマ娘 プリティーダービー（解析待ち） |
 | `hokuto_gekitou` | スマスロ 北斗の拳 激闘 |
 | `sengoku_koihime2` | スマスロ 戦国†恋姫2 |
+| `synduality_noir` | L SYNDUALITY Noir（解析待ち） |
+| `magical_halloween9` | スマスロ マジカルハロウィン9 |
 
 ### Aタイプ
 
@@ -640,6 +642,8 @@ node scripts/gsc-analyze.js data/gsc.csv
 | `playboy_trigger` | スマスロプレイボーイ Trigger Edition |
 | `sister_quest_a400` | スマスロ シスタークエストA400 |
 | `fafner_exodus_bt` | Lパチスロ 蒼穹のファフナー EXODUS BT ver. |
+| `lb_umi_slot` | LB海スロ |
+| `lb_kagura_bt` | LBパチスロ閃乱カグラ Burst Tension（解析待ち） |
 
 LP のパスは `machines/{ID}/index.html` です。
 

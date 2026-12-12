@@ -1,0 +1,39 @@
+{
+  "id": "lb_kagura_bt",
+  "name": "LBパチスロ閃乱カグラ Burst Tension",
+  "titleName": "閃乱カグラ Burst Tension",
+  "aliases": ["せんらんかぐら", "かぐら", "カグラ", "ばーすとてんしょん"],
+  "type": "A",
+  "bigLabel": "BB",
+  "regLabel": "RB",
+  "koyakuName": null,
+  "settings": {
+    "1": { "big": 318.1, "reg": 468.1, "koyaku": null, "payout": 98.7 },
+    "2": { "big": 312.1, "reg": 431.2, "koyaku": null, "payout": 99.6 },
+    "3": { "big": 303.4, "reg": 394.8, "koyaku": null, "payout": 101.0 },
+    "4": { "big": 290.0, "reg": 356.2, "koyaku": null, "payout": 103.4 },
+    "5": { "big": 275.4, "reg": 318.1, "koyaku": null, "payout": 106.8 },
+    "6": { "big": 258.0, "reg": 280.1, "koyaku": null, "payout": 111.4 }
+  },
+  "ceiling": null,
+  "ceilingTarget": null,
+  "ceilingReward": null,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
+  "avgBonusReward": null,
+  "normalCostPerGame": null,
+  "addedDate": "2027-02-08",
+  "pending": {
+    "known": [
+      "2027年2月8日導入予定です（なな徹・P-WORLD・DMMぱちタウン・ちょんぼりすた・1geki・スロベースで一致。2026年12月13日確認）。オーイズミのボーナストリガー機（スマスロ）で、BTのループ率は67%、BT中のボーナス確率は1/30とされています（スロベース）。",
+      "P-WORLDの機種説明では、スーパー爆乳ボーナスは最大155枚＋BT、RBは60枚です。天井は非搭載とされています（ちょんぼりすた・スロベース）。",
+      "スロベース（2026年12月2日更新）には設定1〜6のBB確率（設定1で1/318.1〜設定6で1/258.0）・RB確率（設定1で1/468.1〜設定6で1/280.1）・出玉率（設定1で98.7%〜設定6で111.4%）が載っています。"
+    ],
+    "unknown": [
+      "設定別の値の裏付け：設定別の値を載せているのはスロベースだけで、ちょんぼりすた・P-WORLD・DMMぱちタウン・なな徹・1gekiは「調査中」か空欄です（2026年12月13日確認）。2つ目の独立したサイトで一致するまで計算ツールには入れていません。"
+    ]
+  },
+  "cautions": [
+    "2027年2月8日導入予定の新台です。数値は導入前に解析サイトに掲載された値で、変わることがあります。"
+  ]
+}

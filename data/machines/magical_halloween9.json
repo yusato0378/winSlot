@@ -1,0 +1,31 @@
+{
+  "id": "magical_halloween9",
+  "name": "スマスロ マジカルハロウィン9",
+  "titleName": "マジハロ9（マジカルハロウィン9）",
+  "aliases": ["まじはろ", "マジハロ", "まじかるはろうぃん"],
+  "type": "AT",
+  "bigLabel": "初当たり（プロローグボーナス）",
+  "regLabel": null,
+  "koyakuName": null,
+  "settings": {
+    "1": { "big": 289.4, "reg": null, "koyaku": null, "payout": 97.4 },
+    "2": { "big": 286.3, "reg": null, "koyaku": null, "payout": 98.8 },
+    "3": { "big": 278.4, "reg": null, "koyaku": null, "payout": 100.9 },
+    "4": { "big": 264.6, "reg": null, "koyaku": null, "payout": 105.1 },
+    "5": { "big": 255.0, "reg": null, "koyaku": null, "payout": 109.1 },
+    "6": { "big": 243.9, "reg": null, "koyaku": null, "payout": 113.2 }
+  },
+  "ceiling": null,
+  "ceilingTarget": null,
+  "ceilingReward": null,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
+  "avgBonusReward": null,
+  "normalCostPerGame": null,
+  "addedDate": "2027-03-01",
+  "cautions": [
+    "2027年3月導入予定の新台です。導入日はサイトで食い違っています（P-WORLDは3月1日、1gekiは3月8日、DMMぱちタウン・ちょんぼりすたは「2027年3月予定」、なな徹は未定。2026年12月13日確認）。初当たり確率と出玉率は、P-WORLDの機種データベース（2026年12月12日更新）とちょんぼりすたで設定1〜6すべて一致した値で、DMMぱちタウンの機械割の幅（97.4〜113.2%）とも一致します。導入前の値なので変わることがあります。",
+    "コナミアミューズメントのAT機（スマスロ）です。初当たりはプロローグボーナス（一部エピソードボーナス）の当選で、入力はその回数です。CZ確率は全設定共通で1/236です（P-WORLD・ちょんぼりすた）。純増は約2.0枚／G（ボーナス中は約8.6枚／G）です（P-WORLD）。",
+    "天井は調査中です（ちょんぼりすた。2026年12月13日確認）。"
+  ]
+}
