@@ -1,0 +1,30 @@
+{
+  "id": "lb_umi_slot",
+  "name": "LB海スロ",
+  "aliases": ["うみすろ", "うみものがたり", "海物語"],
+  "type": "A",
+  "bigLabel": "BB",
+  "regLabel": "RB",
+  "koyakuName": null,
+  "settings": {
+    "1": { "big": 404.5, "reg": 508.0, "koyaku": null, "payout": 98.9 },
+    "2": { "big": 390.1, "reg": 474.9, "koyaku": null, "payout": 100.4 },
+    "3": { "big": 372.4, "reg": 448.9, "koyaku": null, "payout": 102.4 },
+    "4": { "big": 341.3, "reg": 422.8, "koyaku": null, "payout": 105.9 },
+    "5": { "big": 319.7, "reg": 402.1, "koyaku": null, "payout": 108.9 },
+    "6": { "big": 299.3, "reg": 376.6, "koyaku": null, "payout": 111.9 }
+  },
+  "ceiling": null,
+  "ceilingTarget": null,
+  "ceilingReward": null,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
+  "avgBonusReward": null,
+  "normalCostPerGame": null,
+  "addedDate": "2027-02-08",
+  "cautions": [
+    "2027年2月8日導入予定の新台です（P-WORLD・なな徹・DMMぱちタウン・ちょんぼりすた・1geki・パチマガの新台カレンダーで一致）。BB・RB確率は、P-WORLDの機種データベース（2026年11月9日更新）・ちょんぼりすた（速報段階の暫定版）・スロベースで設定1〜6すべて一致した値です。出玉率はちょんぼりすたとスロベースの掲載値（両サイトで一致）で、P-WORLDには載っていません。導入前の値なので変わることがあります。",
+    "三洋（サンスリー）のボーナストリガー機（スマスロ）です。BB（約150枚）の後は必ずBT（ループ率約50%、全設定共通）に入り、BT込みの初当たりは約300枚、BBの平均獲得は約450枚、RBは約88枚です（P-WORLD・ちょんぼりすた）。入力はBBとRBの回数です。",
+    "天井は非搭載とされています（ちょんぼりすた・スロベース。2026年12月13日確認）。"
+  ]
+}

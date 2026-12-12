@@ -1,0 +1,40 @@
+{
+  "id": "synduality_noir",
+  "name": "L SYNDUALITY Noir",
+  "titleName": "シンデュアリティ ノワール（SYNDUALITY Noir）",
+  "aliases": ["しんでゅありてぃのわーる", "しんでゅありてぃ", "シンデュアリティ", "ノワール"],
+  "type": "AT",
+  "bigLabel": "AT初当たり",
+  "regLabel": null,
+  "koyakuName": null,
+  "settings": {
+    "1": { "big": 363, "reg": null, "koyaku": null, "payout": 97.5 },
+    "2": { "big": 350, "reg": null, "koyaku": null, "payout": 98.7 },
+    "3": { "big": 318, "reg": null, "koyaku": null, "payout": 101.6 },
+    "4": { "big": 308, "reg": null, "koyaku": null, "payout": 105.5 },
+    "5": { "big": 277, "reg": null, "koyaku": null, "payout": 110.2 },
+    "6": { "big": 260, "reg": null, "koyaku": null, "payout": 113.1 }
+  },
+  "ceiling": null,
+  "ceilingTarget": null,
+  "ceilingReward": null,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
+  "avgBonusReward": null,
+  "normalCostPerGame": null,
+  "addedDate": "2027-01-25",
+  "pending": {
+    "known": [
+      "2027年1月25日導入予定です（なな徹・パチマガ・ちょんぼりすた・スロベースで一致。2026年12月13日確認）。スパイキー（販売：エフ）のAT機で、ATの純増は約7.0枚／Gです。",
+      "ちょんぼりすた（速報段階の暫定版）には、設定1〜6のCZ確率（設定1で1/253〜設定6で1/188）・AT初当たり確率（設定1で1/363・設定2で1/350・設定3で1/318・設定4で1/308・設定5で1/277・設定6で1/260）・機械割（設定1で97.5%〜設定6で113.1%）が載っています。スロベース（2026年12月2日更新）も同じ値です。",
+      "天井はAT間1,500G・CZ間1,100pt（設定変更後は600pt）で、CZ4スルーの救済があります（ちょんぼりすた・スロベース）。天井の恩恵は調査中です。"
+    ],
+    "unknown": [
+      "設定別の値の裏付け：いまの値はちょんぼりすたとスロベースだけで、スロベースの記述はちょんぼりすたとほぼ同じため、独立した2サイトの一致とは数えていません。なな徹・DMMぱちタウン・パチマガ・P-WORLDは数値を「調査中」としています（2026年12月13日確認）。",
+      "天井到達時の恩恵と平均獲得枚数：未公表のため、天井期待値はまだ計算できません。"
+    ]
+  },
+  "cautions": [
+    "2027年1月25日導入予定の新台です。数値は導入前に解析サイトに掲載された値で、変わることがあります。"
+  ]
+}
