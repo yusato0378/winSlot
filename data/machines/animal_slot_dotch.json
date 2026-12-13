@@ -62,13 +62,38 @@
         "exclusive": true,
         "items": [
           {
-            "id": "animal",
-            "label": "実写のアニマル出現",
-            "rank": "highMid"
+            "id": "polarBear",
+            "label": "ホッキョクグマ（実写）",
+            "rank": "highWeak"
+          },
+          {
+            "id": "cat",
+            "label": "ネコ（実写）",
+            "rank": "highStrong"
+          },
+          {
+            "id": "penguin",
+            "label": "ペンギン（実写）",
+            "rank": "not1"
+          },
+          {
+            "id": "rabbit",
+            "label": "ウサギ（実写）",
+            "rank": "not2"
+          },
+          {
+            "id": "lion",
+            "label": "ライオン（実写）",
+            "rank": "ge4"
+          },
+          {
+            "id": "bulldog",
+            "label": "ブルドッグ（実写）",
+            "rank": "ge5"
           },
           {
             "id": "juggler",
-            "label": "ジャグラー出現",
+            "label": "ジャグラー",
             "rank": "eq6"
           }
         ]
