@@ -30,6 +30,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9806077794369384"
          crossorigin="anonymous"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://www.pachislot-setting.com/"},{"@type":"ListItem","position":2,"name":"LBスロットGALFY","item":"https://www.pachislot-setting.com/machines/lb_slot_galfy/"},{"@type":"ListItem","position":3,"name":"LBスロットGALFY 設定推測要素","item":"https://www.pachislot-setting.com/setGuessElement/lbSlotGalfy/"}]}</script>
+<!-- recheck: 2026-12-15 -->
 </head>
 <body>
     <div class="app-container ge-container">
@@ -49,17 +50,20 @@
                     <li><a href="#lamp">サイドランプ色</a></li>
                     <li><a href="#big">BIG</a></li>
                     <li><a href="#reg">REG</a></li>
+                    <li><a href="#bt-hazure">BT中のハズレ確率</a></li>
+                    <li><a href="#koyaku">通常時の小役確率</a></li>
+                    <li><a href="#bonus-expect">成立役別のボーナス期待度</a></li>
                     <li><a href="#spec">基本スペック</a></li>
                 </ul>
             </nav>
 
             <section class="card ge-section" id="intro">
-                <p class="ge-desc">2026年5月25日導入のスマスロBT機（解析データ2026年5月末時点反映）。設定は<strong>1・2・5・6</strong>の4段階（3・4非搭載）・天井非搭載。判別の主軸はREG確率（設定1↔6で約1.44倍差）。出玉率はBB中のビタ押しで「完全攻略」側が約+2.5pt上振れします。</p>
+                <p class="ge-desc">2026年5月25日導入のスマスロBT機。設定は<strong>1・2・5・6</strong>の4段階（3・4非搭載）・天井非搭載。判別の主軸はREG確率（設定1↔6で約1.44倍差）と、BT中（2枚掛け時）のハズレ確率です。出玉率はBB中のビタ押しで「完全攻略」側が約+2.5pt上振れします。</p>
             </section>
 
             <section class="card ge-section" id="lamp">
                 <h2 class="card-title"><span class="card-icon">&#128308;</span> サイドランプ色（ボーナス終了時）</h2>
-                <p class="ge-desc">リール左のサイドランプ色で高設定示唆。色×設定の出現率テーブルは未公表のため、単独では確定扱いにせずBIG/REG回数と併用してください。</p>
+                <p class="ge-desc">BIG・REG終了時にリール左のサイドランプが発光し、色で設定を示唆します。<strong>虹は設定6濃厚</strong>。色×設定の出現率は未公表のため、虹以外は単独で判断せずBIG/REG回数と併用してください。</p>
                 <div class="table-wrapper">
                     <table class="spec-table ge-table">
                         <thead>
@@ -67,14 +71,15 @@
                         </thead>
                         <tbody>
                             <tr><td>白</td><td><span class="ge-badge-inline ge-badge-default">デフォルト</span></td></tr>
-                            <tr><td>青</td><td><span class="ge-badge-inline ge-badge-confirm2">高設定示唆（弱）</span></td></tr>
-                            <tr><td>黄</td><td><span class="ge-badge-inline ge-badge-confirm2">高設定示唆（弱）</span></td></tr>
-                            <tr><td>緑</td><td><span class="ge-badge-inline ge-badge-confirm4">高設定示唆（中）</span></td></tr>
+                            <tr><td>青</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆（弱）</span></td></tr>
+                            <tr><td>黄</td><td><span class="ge-badge-inline ge-badge-high-weak">高設定示唆（弱）</span></td></tr>
+                            <tr><td>緑</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（中）</span></td></tr>
                             <tr><td>赤</td><td><span class="ge-badge-inline ge-badge-high-strong">高設定示唆（強）</span></td></tr>
-                            <tr><td>虹</td><td><span class="ge-badge-inline ge-badge-confirm6">高設定濃厚</span></td></tr>
+                            <tr><td>虹</td><td><span class="ge-badge-inline ge-badge-confirm6">設定6濃厚</span></td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ 示唆内容は、なな徹（2026年6月19日更新）・1geki（2026年6月19日更新）・ちょんぼりすた（2026年12月11日更新）・DMMぱちタウン（2026年12月8日更新）で一致しています（1geki・ちょんぼりすたは虹を「設定6濃厚!?」と表記）。旧版で「高設定濃厚」としていた虹は、各サイトの表記どおり「設定6濃厚」に修正しました。各色の出現率は未公表です。</p>
             </section>
 
             <section class="card ge-section" id="big">
@@ -86,10 +91,13 @@
                         </thead>
                         <tbody>
                             <tr><td class="ge-setting s1">設定1</td><td>1/295.2</td><td class="ge-diff-base">―</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/277.7</td><td class="ge-diff-up2">×1.06</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/292.6</td><td class="ge-diff-up">×1.01</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/284.9</td><td class="ge-diff-up">×1.04</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/277.7</td><td class="ge-diff-up">×1.06</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（2026年6月19日更新）と1geki（2026年6月19日更新）で一致しています。BIGの設定差は小さく、単独当選とBAR揃いとの同時当選にのみ設定差があります（リーチ目役・レア役との同時当選は全設定共通）。</p>
             </section>
 
             <section class="card ge-section" id="reg">
@@ -102,10 +110,109 @@
                         </thead>
                         <tbody>
                             <tr><td class="ge-setting s1">設定1</td><td>1/399.6</td><td class="ge-diff-base">―</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/360.1</td><td class="ge-diff-up">×1.11</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/312.1</td><td class="ge-diff-up2">×1.28</td></tr>
                             <tr><td class="ge-setting s6">設定6</td><td>1/277.7</td><td class="ge-diff-up2">×1.44</td></tr>
                         </tbody>
                     </table>
                 </div>
+                <p class="ge-note">※ なな徹（2026年6月19日更新）と1geki（2026年6月19日更新）で一致しています。REGはBAR揃い・スイカBとの同時当選がなく、それ以外の契機すべてに設定差があります。</p>
+            </section>
+
+            <section class="card ge-section" id="bt-hazure">
+                <h2 class="card-title"><span class="card-icon">&#9889;</span> BT中のハズレ確率</h2>
+                <p class="ge-desc">BT中（2枚掛け時）のハズレ出現率に特大の設定差があります。ハズレが出れば設定5以上の期待度が大きく上がります。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>ハズレ</th><th class="ge-col-diff">設定1との差</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/655.4</td><td class="ge-diff-base">―</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/655.4</td><td class="ge-diff-base">×1.00</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/66.7</td><td class="ge-diff-up3">×9.83</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/34.1</td><td class="ge-diff-up3">×19.2</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年6月19日更新）・1geki（2026年6月19日更新）・ちょんぼりすた（2026年12月11日更新）・DMMぱちタウン（2026年12月8日更新）で一致しています。BT中のリプレイ・ベルの確率は設定1以外が調査中です（設定1の値はなな徹が「ベルA 1/8.8・ベルB 1/7.3」、1gekiが「リプレイ 1/7.3・ベル 1/8.8」と役名の表記が食い違うため、当ページでは掲載していません）。BT中のハズレは当ツールの判別計算には入っていません。</p>
+            </section>
+
+            <section class="card ge-section" id="koyaku">
+                <h2 class="card-title"><span class="card-icon">&#127826;</span> 通常時の小役確率</h2>
+                <p class="ge-desc">リプレイ（1/7.3）とスイカB（1/274.2）は全設定共通。その他の小役は高設定ほど優遇されています。差が大きいのはBAR揃いです。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>ベルA</th><th>ベルB</th><th>ベル合算</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/19.4</td><td>1/75.9</td><td>1/15.5</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/19.1</td><td>1/74.4</td><td>1/15.2</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/18.4</td><td>1/72.0</td><td>1/14.7</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/18.1</td><td>1/67.6</td><td>1/14.3</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>スイカA</th><th>チェリー</th><th>GCチェリー</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/69.1</td><td>1/32.8</td><td>1/262.1</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/68.0</td><td>1/32.3</td><td>1/260.1</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/66.9</td><td>1/31.7</td><td>1/258.0</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/65.8</td><td>1/31.2</td><td>1/254.0</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>ホネ</th><th>BAR揃いA/B（各）</th><th>BAR揃い合算</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/624.2</td><td>1/8192.0</td><td>1/4096.0</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/612.5</td><td>1/8192.0</td><td>1/4096.0</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/601.2</td><td>1/6554.0</td><td>1/3277.0</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/580.0</td><td>1/5461.0</td><td>1/2731.0</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年6月19日更新）・1geki（2026年6月19日更新）・ちょんぼりすた（2026年12月11日更新）で一致しています。BAR揃いは左リールに狙うBAR（⑲＝上段チェリー付き／⑨＝下段チェリー付き）でA・Bのどちらか一方しか拾えないため、実戦で確認できるのは片方の1/8192.0〜1/5461.0です。GCチェリーは左リール中段にチェリーが停止し、ホネとBARが一直線に揃わないチェリーです。</p>
+            </section>
+
+            <section class="card ge-section" id="bonus-expect">
+                <h2 class="card-title"><span class="card-icon">&#127873;</span> 成立役別のボーナス期待度</h2>
+                <p class="ge-desc">成立役ごとのボーナス同時当選期待度も、概ね高設定ほど優遇されています。BAR揃い・リーチ目役A/B/Cは全設定でボーナス濃厚です。</p>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>リプレイ</th><th>ベル</th><th>スイカ</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>0.29%</td><td>0.47%</td><td>0.84%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>0.31%</td><td>0.46%</td><td>0.83%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>0.36%</td><td>0.49%</td><td>0.90%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>0.40%</td><td>0.50%</td><td>0.89%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-wrapper">
+                    <table class="spec-table ge-table ge-table-setting">
+                        <thead>
+                            <tr><th>設定</th><th>チェリー</th><th>GCチェリー</th><th>ホネ</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="ge-setting s1">設定1</td><td>1.10%</td><td>16.00%</td><td>38.10%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1.13%</td><td>16.67%</td><td>39.25%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1.21%</td><td>17.32%</td><td>40.37%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1.24%</td><td>18.60%</td><td>42.48%</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="ge-note">※ なな徹（2026年6月19日更新）と1geki（2026年6月19日更新）で一致しています。ベル（設定1→2）とスイカ（設定5→6）はわずかに逆転しています。どの値も1%前後かそれ以下の差なので、単独では判別材料になりません。</p>
             </section>
 
             <section class="card ge-section" id="spec">
@@ -113,17 +220,17 @@
                 <div class="table-wrapper">
                     <table class="spec-table ge-table ge-table-setting">
                         <thead>
-                            <tr><th>設定</th><th>BIG</th><th>REG</th><th>合算</th><th>出玉率</th></tr>
+                            <tr><th>設定</th><th>BIG</th><th>REG</th><th>合算</th><th>出玉率</th><th>完全攻略時</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td class="ge-setting s1">設定1</td><td>1/295.2</td><td>1/399.6</td><td>1/169.8</td><td>98.2%</td></tr>
-                            <tr><td class="ge-setting s2">設定2</td><td>1/292.6</td><td>1/360.1</td><td>1/161.4</td><td>99.9%</td></tr>
-                            <tr><td class="ge-setting s5">設定5</td><td>1/284.9</td><td>1/312.1</td><td>1/148.9</td><td>103.5%</td></tr>
-                            <tr><td class="ge-setting s6">設定6</td><td>1/277.7</td><td>1/277.7</td><td>1/138.8</td><td>106.2%</td></tr>
+                            <tr><td class="ge-setting s1">設定1</td><td>1/295.2</td><td>1/399.6</td><td>1/169.8</td><td>98.2%</td><td>100.3%</td></tr>
+                            <tr><td class="ge-setting s2">設定2</td><td>1/292.6</td><td>1/360.1</td><td>1/161.4</td><td>99.9%</td><td>102.2%</td></tr>
+                            <tr><td class="ge-setting s5">設定5</td><td>1/284.9</td><td>1/312.1</td><td>1/148.9</td><td>103.5%</td><td>105.9%</td></tr>
+                            <tr><td class="ge-setting s6">設定6</td><td>1/277.7</td><td>1/277.7</td><td>1/138.8</td><td>106.2%</td><td>108.7%</td></tr>
                         </tbody>
                     </table>
                 </div>
-                <p class="ge-note">※ 出玉率は通常時（ビタ押し未達）の公表値。完全攻略時は設定1で100.3%・設定6で108.7%など約+2.5pt上振れ。天井非搭載・BT（JAC INチャンス）消化中は離席しないでください。</p>
+                <p class="ge-note">※ ボーナス確率はなな徹（2026年6月19日更新）と1geki（2026年6月19日更新）、出玉率はなな徹（機種概要・2026年6月19日更新）とちょんぼりすた（2026年12月11日更新）で一致しています。完全攻略時はBB中のビタ押しをすべて成功させた場合の値です。天井非搭載。BT（JAC INチャンス）消化中は離席しないでください。</p>
             </section>
 
             <nav class="card ge-section ge-lp-nav" aria-label="機種別スペック">
