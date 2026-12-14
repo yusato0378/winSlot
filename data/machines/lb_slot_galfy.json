@@ -77,8 +77,8 @@
           },
           {
             "id": "rainbow",
-            "label": "虹（高設定濃厚）",
-            "rank": "ge5"
+            "label": "虹（設定6濃厚）",
+            "rank": "eq6"
           }
         ]
       }
