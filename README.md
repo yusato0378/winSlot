@@ -611,6 +611,7 @@ node scripts/gsc-analyze.js data/gsc.csv
 | `sengoku_koihime2` | スマスロ 戦国†恋姫2 |
 | `synduality_noir` | L SYNDUALITY Noir（解析待ち） |
 | `magical_halloween9` | スマスロ マジカルハロウィン9 |
+| `zom100` | Lゾン100～ゾンビになるまでにしたい100のこと～（解析待ち） |
 
 ### Aタイプ
 
