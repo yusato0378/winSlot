@@ -227,6 +227,17 @@
     text-decoration: none;
 }
 
+/* 期待値表の上に置く計算ツールへのボタン */
+.lp-calc-cta {
+    margin: 4px 0 16px;
+}
+
+.lp-calc-note {
+    margin-top: 8px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
 /* 戻るボタン */
 .lp-back-bottom {
     text-align: center;

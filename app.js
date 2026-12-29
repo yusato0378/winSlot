@@ -548,7 +548,7 @@ function init() {
     attachStepper($bigCount);
     attachStepper($regCount);
 
-    restoreFormState();
+    restoreFormState(readMachineLink());
     // 示唆欄は機種ごとに作り直されるので、個々の欄ではなくフォームで input をまとめて拾う
     $analyzeForm.addEventListener("input", saveFormState);
     $analyzeForm.addEventListener("input", clearFormError);
@@ -1118,21 +1118,69 @@ function clearFormState() {
     }
 }
 
-function restoreFormState() {
+/**
+ * 機種ページの「今のG数で期待値を計算する」から来たときの機種と朝一の指定（#machine={id}&reset=1）。
+ * 読んだら URL から消す。残すと、別の機種に変えたあとの再読み込みで元の機種に戻ってしまう。
+ */
+function readMachineLink() {
+    const params = new URLSearchParams(location.hash.slice(1));
+    if (!params.has("machine")) return null;
+    try { history.replaceState(history.state, "", location.pathname + location.search); } catch (e) { /* 消せなくても選択はできる */ }
+    const machine = MACHINE_BY_ID.get(params.get("machine"));
+    return machine ? { machine, isReset: params.get("reset") === "1" } : null;
+}
+
+/** 機種ページから来た機種を、数値は空のまま選んでおく */
+function openMachineLink({ machine, isReset }) {
+    $machineInput.value = machine.name;
+    $machineSelect.value = machine.id;
+    rememberRecent(machine.id);
+    onMachineChange();
+    $resetMode.checked = isReset && !$resetModeRow.hidden;
+}
+
+/**
+ * 前の入力を戻す。link（機種ページから来たときの機種）が前と同じ機種なら入力の続き、
+ * 違う機種なら前の台の数字は使えないので空から始める。
+ */
+function restoreFormState(link = null) {
+    const state = loadFormState();
+    if (link && !(state && state.machineId === link.machine.id)) {
+        openMachineLink(link);
+        // 前の台で数えた回数があるときは、この台に入力するまで上書きしない（開いただけで消えないように）
+        if (!state || !hasSavedCounts(state)) saveFormState();
+        return;
+    }
+    if (!state) return;
+    if (link && link.isReset) state.resetMode = true;
+    applyFormState(state);
+}
+
+/** 保存した入力に、機種名のほかの数値が入っているか */
+function hasSavedCounts(state) {
+    return [state.totalGames, state.bigCount, state.regCount, state.koyakuCount, state.currentGames,
+        ...Object.values(state.suggestions || {})].some(v => !!v);
+}
+
+/** 保存した入力を読む。無い・古いときは null */
+function loadFormState() {
     let state;
     try {
         // 以前は localStorage に保存していたので、残っている分を消しておく
         localStorage.removeItem(STORAGE_KEY_FORM);
         state = JSON.parse(sessionStorage.getItem(STORAGE_KEY_FORM));
     } catch (e) {
-        return;
+        return null;
     }
-    if (!state || typeof state !== "object") return;
+    if (!state || typeof state !== "object") return null;
     if (!(Date.now() - state.savedAt < FORM_STATE_TTL_MS)) {
         clearFormState();
-        return;
+        return null;
     }
+    return state;
+}
 
+function applyFormState(state) {
     const machine = state.machineId ? MACHINE_BY_ID.get(state.machineId) : null;
     if (machine) {
         $machineInput.value = machine.name;
