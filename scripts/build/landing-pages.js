@@ -252,6 +252,23 @@ function getMachinePagePaths(machine) {
     return { urlPath, url, basePrefix, topHref, faviconHref, styleHref, lpCssHref };
 }
 
+/**
+ * その機種を選んだ状態で計算ツールを開くリンク（app.js の readMachineLink が読む）。
+ * クエリだとトップページの URL が機種の数だけ増えてクロールされるので、# で渡す。
+ */
+function calcToolHref(paths, machine, isReset = false) {
+    return `${paths.topHref}#machine=${encodeURIComponent(machine.id)}${isReset ? "&amp;reset=1" : ""}`;
+}
+
+/** 期待値表のすぐ上に置く、計算ツールへのボタン（表の間のゲーム数や換金率の違いはツールで計算してもらう） */
+function buildCalcCta(paths, machine, isReset = false) {
+    return `
+                <div class="lp-cta lp-calc-cta">
+                    <a href="${calcToolHref(paths, machine, isReset)}" class="btn-primary lp-btn">${isReset ? "朝一の台を今のG数で計算する" : "今のG数で期待値を計算する"}</a>
+                    <p class="lp-calc-note">機種を選んだ状態で開きます。換金率も選べます。</p>
+                </div>`;
+}
+
 function generatePage(machine) {
     const isAT = machine.type === "AT";
     const hasCeiling = machine.ceiling !== null && machine.ceiling > 0;
@@ -326,7 +343,7 @@ function generatePage(machine) {
     const evSupported = isCeilingEvSupported(machine);
     // 天井恩恵の枚数は、出典のある値として持っていない機種（調整値で計算している機種・計算対象外の機種）では出さない
     const showCeilingReward = evSupported && !machine.ceilingEv;
-    const evTableHtml = `
+    const evTableHtml = `${buildCalcCta(paths, machine)}
                 <div class="table-wrapper">
                     <table class="spec-table lp-ev-table">
                         <thead>
@@ -358,7 +375,7 @@ ${showCeilingReward ? `                    <div class="lp-ceiling-item"><span cl
                 <div class="lp-ceiling-info">
                     <div class="lp-ceiling-item"><span class="lp-ceil-label">リセット天井</span><span class="lp-ceil-val">${machine.resetCeiling}G</span></div>
                     <div class="lp-ceiling-item"><span class="lp-ceil-label">狙い目</span><span class="lp-ceil-val">${machine.resetCeilingTarget}G〜</span></div>
-                </div>
+                </div>${buildCalcCta(paths, machine, true)}
                 <div class="table-wrapper">
                     <table class="spec-table lp-ev-table">
                         <thead>
@@ -407,7 +424,7 @@ ${guess.sections.map(x => x.html).join("\n")}
                 <h2 class="card-title"><span class="card-icon">&#9889;</span> 設定推測ツールで計算する</h2>
                 <p class="lp-desc">${escapeHtml(machine.name)}のデータを入力して、設定推測と期待値を自動計算できます。</p>
                 <div class="lp-cta">
-                    <a href="${paths.topHref}" class="btn-primary lp-btn">設定推測ツールを開く</a>
+                    <a href="${calcToolHref(paths, machine)}" class="btn-primary lp-btn">設定推測ツールを開く</a>
                 </div>
                 <p class="lp-desc lp-tool-extra"><a href="${guideHowToHref}">使い方ガイド（初心者向け）</a></p>
             </section>`;
