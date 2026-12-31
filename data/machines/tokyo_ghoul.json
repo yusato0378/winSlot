@@ -52,9 +52,19 @@
   "resetCeilingTarget": 50,
   "avgBonusReward": 350,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 305.2,
+    "avgReward": 373,
+    "resetAvgReward": 250,
+    "ceilingReward": 373,
+    "resetCeilingReward": 250,
+    "costPerGame": 1.613,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31.0G/50枚）のCZ間天井600G・設定変更後200Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。ゲーム数は液晶表示のCZ間ゲーム数です。AT間天井（実ゲーム数1200G）とモード・喰ポイントは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/tokyoGhoul/index.html",
   "cautions": [
+    "天井はCZ間600G＋α（設定変更後は200G＋α）で、当ツールの現在ゲーム数は液晶表示のCZ間ゲーム数で入力してください。ほかにAT間天井（実ゲーム数1200G＋α）がありますが、当ツールの期待値には入っていません（なな徹）。",
     "天井・リセット天井がある前提で表示しますが、店舗運用差（据え置きなど）は必ず確認してください。",
     "CZ/ATのカウントを混ぜると推測精度が落ちます。データの取り方を統一してください。"
   ],

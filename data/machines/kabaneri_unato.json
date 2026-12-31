@@ -52,6 +52,13 @@
   "resetCeilingTarget": 320,
   "avgBonusReward": 400,
   "normalCostPerGame": 2.3,
+  "ceilingEv": {
+    "hitRate": 484.3,
+    "avgReward": 603,
+    "ceilingReward": 603,
+    "costPerGame": 1.613,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31.0G/50枚）の通常時996G・設定変更後/ST駆け抜け後596Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。周期天井は考慮していません。通常時の表は、なな徹でも暫定値です。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/kabaneriUnato/index.html",
   "cautions": null
