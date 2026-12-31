@@ -51,6 +51,13 @@
   "resetCeilingTarget": null,
   "avgBonusReward": 600,
   "normalCostPerGame": 2.3,
+  "ceilingEv": {
+    "hitRate": 416.7,
+    "avgReward": 495,
+    "ceilingReward": 495,
+    "costPerGame": 1.515,
+    "note": "解析サイト（なな徹：設定1・コイン持ち33G/50枚）の通常時999Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。通常モード・鷹狩りモード・ゲーム数の加算抽選は考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/yoshimune/index.html",
   "cautions": null,

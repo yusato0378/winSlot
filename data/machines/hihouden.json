@@ -51,6 +51,15 @@
   "resetCeilingTarget": 300,
   "avgBonusReward": 300,
   "normalCostPerGame": 2.1,
+  "ceilingEv": {
+    "hitRate": 318.2,
+    "avgReward": 397,
+    "resetAvgReward": 343,
+    "ceilingReward": 396,
+    "resetCeilingReward": 341,
+    "costPerGame": 1.563,
+    "note": "解析サイト（なな徹：設定1・コイン持ち32G/50枚）のBIG後800G・設定変更後500Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。REG後の天井650G・オタカラ導（ポイント）・伝説モードは含めていません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/hihouden/index.html",
   "cautions": null,

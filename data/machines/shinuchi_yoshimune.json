@@ -47,10 +47,19 @@
   "ceiling": 1500,
   "ceilingTarget": 900,
   "ceilingReward": 850,
-  "resetCeiling": null,
-  "resetCeilingTarget": null,
+  "resetCeiling": 1000,
+  "resetCeilingTarget": 350,
   "avgBonusReward": 550,
   "normalCostPerGame": 1.6,
+  "ceilingEv": {
+    "hitRate": 517.3,
+    "avgReward": 726,
+    "resetAvgReward": 657,
+    "ceilingReward": 726,
+    "resetCeilingReward": 657,
+    "costPerGame": 1.613,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31G/50枚）の通常時1500G・設定変更後1000Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。真BIG後の天井700Gとモードは考慮していません。CZ間のハマりと周期天井は平均値で計算しています。"
+  },
   "addedDate": "2026-04-06",
   "guessElementPath": "setGuessElement/shinuchiYoshimune/index.html",
   "cautions": null

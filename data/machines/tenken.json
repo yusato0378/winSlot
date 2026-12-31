@@ -51,6 +51,14 @@
   "resetCeilingTarget": 350,
   "avgBonusReward": 400,
   "normalCostPerGame": 2.3,
+  "ceilingEv": {
+    "hitRate": 459.2,
+    "avgReward": 498,
+    "resetAvgReward": 413,
+    "ceilingReward": 566,
+    "costPerGame": 1.502,
+    "note": "解析サイト（なな徹：設定1・コイン持ち33.3G/50枚・暫定版）の通常時970G・設定変更後600Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。ボーナスのスルー回数は考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/tenken/index.html",
   "cautions": null,

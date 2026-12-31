@@ -47,13 +47,22 @@
   "ceiling": 1000,
   "ceilingTarget": 500,
   "ceilingReward": 700,
-  "resetCeiling": 700,
-  "resetCeilingTarget": 400,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
   "avgBonusReward": 400,
   "normalCostPerGame": 2.3,
+  "ceilingEv": {
+    "hitRate": 417.7,
+    "avgReward": 487,
+    "ceilingReward": 536,
+    "costPerGame": 1.515,
+    "note": "解析サイト（なな徹：設定1・コイン持ち33G/50枚）の通常時1000Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。周期天井（通常時は最大6周期、設定変更後は最大4周期）は考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/onimusha3/index.html",
-  "cautions": null,
+  "cautions": [
+    "設定変更後に短縮されるのは周期天井（最大4周期）で、ゲーム数天井は1000G＋αのままです（なな徹）。そのため朝一リセット時の期待値表は載せていません。周期天井は当ツールの期待値に含めていません。"
+  ],
   "suggestions": {
     "trialSource": "big",
     "groups": [
