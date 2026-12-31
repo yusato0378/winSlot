@@ -50,6 +50,15 @@
   "resetCeilingTarget": 380,
   "avgBonusReward": 450,
   "normalCostPerGame": 1.6,
+  "ceilingEv": {
+    "hitRate": 338.8,
+    "avgReward": 462,
+    "resetAvgReward": 405,
+    "ceilingReward": 426,
+    "resetCeilingReward": 388,
+    "costPerGame": 1.613,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31G/50枚・暫定版）の通常時967G・設定変更後589Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。フェーズとシンテツドウポイントは考慮していません。"
+  },
   "addedDate": "2026-04-06",
   "guessElementPath": "setGuessElement/akudamaDrive/index.html",
   "cautions": null

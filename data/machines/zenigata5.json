@@ -46,6 +46,14 @@
   "resetCeilingTarget": 500,
   "avgBonusReward": 500,
   "normalCostPerGame": 2.3,
+  "ceilingEv": {
+    "hitRate": 453.1,
+    "avgReward": 587,
+    "resetAvgReward": 531,
+    "ceilingReward": 627,
+    "costPerGame": 1.553,
+    "note": "解析サイト（なな徹：設定2・コイン持ち32.2G/50枚）の通常時1250G・設定変更後850Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。設定1が無い機種のため、なな徹は設定2で計算しています。モードは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/zenigata5/index.html",
   "cautions": null,

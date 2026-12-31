@@ -45,16 +45,27 @@
       "payout": 114.9
     }
   },
-  "ceiling": 950,
-  "ceilingTarget": 550,
+  "ceiling": 600,
+  "ceilingTarget": 350,
   "ceilingReward": 500,
-  "resetCeiling": 650,
-  "resetCeilingTarget": 350,
+  "resetCeiling": 400,
+  "resetCeilingTarget": 200,
   "avgBonusReward": 400,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 269.6,
+    "avgReward": 305,
+    "resetAvgReward": 265,
+    "ceilingReward": 305,
+    "resetCeilingReward": 265,
+    "costPerGame": 1.534,
+    "note": "解析サイト（なな徹：設定1・コイン持ち32.6G/50枚・暫定版）の通常時600G・設定変更後400Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。天井は通常時950pt・設定変更後600〜699ptで、1G＝1.5ptとして実ゲーム数に直して計算しています。魔法少女モードと穢れは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/magireco/index.html",
-  "cautions": null,
+  "cautions": [
+    "天井は液晶のポイントで決まり、通常時は最大950pt＋α（約600G）、設定変更後は600〜699pt＋α（約400G）でボーナスに当選します（なな徹・2026年11月30日更新、1G＝1.5ptで換算）。当ツールの現在ゲーム数は実ゲーム数で入力してください。ポイントから入れるときは1.5で割った数が目安です。"
+  ],
   "suggestions": {
     "trialSource": "big",
     "groups": [

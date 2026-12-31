@@ -52,6 +52,15 @@
   "resetCeilingTarget": 350,
   "avgBonusReward": 400,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 286.8,
+    "avgReward": 368,
+    "resetAvgReward": 348,
+    "ceilingReward": 368,
+    "resetCeilingReward": 347,
+    "costPerGame": 1.511,
+    "note": "解析サイト（なな徹：設定1・コイン持ち33.1G/50枚）のボーナス間の通常時850G・設定変更後650Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。モードは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/enen2/index.html",
   "cautions": null,

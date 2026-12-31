@@ -52,6 +52,15 @@
   "resetCeilingTarget": 300,
   "avgBonusReward": 500,
   "normalCostPerGame": 1.6,
+  "ceilingEv": {
+    "hitRate": 438.9,
+    "avgReward": 632,
+    "resetAvgReward": 552,
+    "ceilingReward": 606,
+    "resetCeilingReward": 633,
+    "costPerGame": 1.623,
+    "note": "解析サイト（なな徹：設定1・コイン持ち30.8G/50枚・暫定版）のAT間天井の通常時1200G・設定変更後777Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。液晶ゲーム数で決まるCZ間天井は考慮していません。設定変更後の期待値は、表と最大で約200円ずれます。"
+  },
   "addedDate": "2026-08-03",
   "guessElementPath": "setGuessElement/toaruIndex2/index.html",
   "cautions": [

@@ -52,6 +52,13 @@
   "resetCeilingTarget": null,
   "avgBonusReward": 300,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 291,
+    "avgReward": 405,
+    "ceilingReward": 404,
+    "costPerGame": 1.572,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31.8G/50枚）の通常時799Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。モードと巫女カウンターは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/otome4/index.html",
   "cautions": null

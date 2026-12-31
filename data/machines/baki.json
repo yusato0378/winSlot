@@ -51,6 +51,15 @@
   "resetCeilingTarget": 100,
   "avgBonusReward": 350,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 297.6,
+    "avgReward": 354,
+    "resetAvgReward": 192,
+    "ceilingReward": 354,
+    "resetCeilingReward": 192,
+    "costPerGame": 1.558,
+    "note": "解析サイト（なな徹：設定1・コイン持ち32.1G/50枚）の通常時700G・設定変更後200Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。モードは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/baki/index.html",
   "cautions": null,

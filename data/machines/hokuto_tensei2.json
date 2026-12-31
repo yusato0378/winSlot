@@ -44,16 +44,27 @@
       "payout": 114.9
     }
   },
-  "ceiling": 1536,
-  "ceilingTarget": 900,
+  "ceiling": 1000,
+  "ceilingTarget": 500,
   "ceilingReward": 1000,
-  "resetCeiling": 1280,
-  "resetCeilingTarget": 750,
+  "resetCeiling": 850,
+  "resetCeilingTarget": 400,
   "avgBonusReward": 600,
   "normalCostPerGame": 2.3,
+  "ceilingEv": {
+    "hitRate": 398.2,
+    "avgReward": 511,
+    "resetAvgReward": 490,
+    "ceilingReward": 556,
+    "resetCeilingReward": 490,
+    "costPerGame": 1.587,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31.5G/50枚）の通常時1000G・設定変更後850Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。天井は通常時1536あべし・設定変更後1280あべしで、1G＝1.5あべしとして実ゲーム数に直して計算しています。伝承モードは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/hokutoTensei2/index.html",
-  "cautions": null,
+  "cautions": [
+    "天井は液晶のあべし数で決まり、通常時は最大1536あべし（約1000G）、設定変更後は最大1280あべし（約850G）でATに当選します（なな徹、1G＝1.5あべしで換算）。当ツールの現在ゲーム数は実ゲーム数で入力してください。あべし数から入れるときは1.5で割った数が目安です。"
+  ],
   "suggestions": {
     "trialSource": "big",
     "groups": [

@@ -52,6 +52,15 @@
   "resetCeilingTarget": 250,
   "avgBonusReward": 450,
   "normalCostPerGame": 1.5,
+  "ceilingEv": {
+    "hitRate": 375.4,
+    "avgReward": 475,
+    "resetAvgReward": 420,
+    "ceilingReward": 475,
+    "resetCeilingReward": 420,
+    "costPerGame": 1.543,
+    "note": "解析サイト（なな徹：設定1・コイン持ち32.4G/50枚・暫定版）の通常時1000G・設定変更後650Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。モードと女神ポイントは考慮していません。"
+  },
   "addedDate": "2026-08-03",
   "guessElementPath": "setGuessElement/tondemoSkill/index.html",
   "cautions": [

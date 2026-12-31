@@ -51,6 +51,14 @@
   "resetCeilingTarget": 550,
   "avgBonusReward": 500,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 542.6,
+    "avgReward": 673,
+    "resetAvgReward": 613,
+    "ceilingReward": 757,
+    "costPerGame": 1.563,
+    "note": "解析サイト（なな徹：設定1・コイン持ち32G/50枚）の通常時1190G・設定変更後900Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。周期天井とボーナスのスルー天井は考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/tokyoRevengers/index.html",
   "cautions": null,

@@ -46,6 +46,13 @@
   "resetCeilingTarget": null,
   "avgBonusReward": 300,
   "normalCostPerGame": 2,
+  "ceilingEv": {
+    "hitRate": 250.2,
+    "avgReward": 427,
+    "ceilingReward": 445,
+    "costPerGame": 1.976,
+    "note": "解析サイト（なな徹：設定1・コイン持ち25.3G/50枚）の通常時800Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。モードとゾーンは平均値で計算しています。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/okidokiDuo/index.html",
   "cautions": [
