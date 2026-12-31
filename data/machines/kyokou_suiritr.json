@@ -51,6 +51,14 @@
   "resetCeilingTarget": 400,
   "avgBonusReward": 450,
   "normalCostPerGame": 1.6,
+  "ceilingEv": {
+    "hitRate": 375,
+    "avgReward": 496,
+    "resetAvgReward": 451,
+    "ceilingReward": 533,
+    "costPerGame": 1.613,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31G/50枚・暫定版）の通常時1000G・設定変更後700Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。ゾーンは考慮していません。"
+  },
   "addedDate": "2026-04-06",
   "guessElementPath": "setGuessElement/kyokouSuiritr/index.html",
   "cautions": null

@@ -40,15 +40,22 @@
   "ceiling": 900,
   "ceilingTarget": 500,
   "ceilingReward": 250,
-  "resetCeiling": 200,
-  "resetCeilingTarget": 100,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
   "avgBonusReward": 150,
   "normalCostPerGame": 2.0,
+  "ceilingEv": {
+    "hitRate": 302.6,
+    "avgReward": 418,
+    "ceilingReward": 418,
+    "costPerGame": 1.613,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31G/50枚・暫定版）の通常時900Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。モードとSBBストックは考慮していません。"
+  },
   "addedDate": "2026-07-06",
   "guessElementPath": "setGuessElement/rooteisu/index.html",
   "cautions": [
     "設定3を搭載しない5段階設定（設定1・2・4・5・6）です。設定3相当の数値はありません。",
-    "通常A/B滞在時の天井は900G。設定変更時は約25%で朝一モード（天井200G）、約13%でチャンスモード（天井400G）へ移行します。",
+    "通常A/B滞在時の天井は900G。設定変更時は約25%で朝一モード（天井200G）、約13%でチャンスモード（天井400G）へ移行します。残りの約62%は通常A/Bで天井が900Gのままのため、朝一リセット時の期待値表は載せていません。",
     "ボーナス初当たりの設定差は小さめです。天国・極楽・超極楽のループやSBBストックなどモード要素で出玉が伸びるため、初当たり確率だけでの設定推測は精度が出にくい点に注意してください。"
   ],
   "suggestions": {

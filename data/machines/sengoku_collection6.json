@@ -52,6 +52,13 @@
   "resetCeilingTarget": null,
   "avgBonusReward": 500,
   "normalCostPerGame": 2.0,
+  "ceilingEv": {
+    "hitRate": 395,
+    "avgReward": 466,
+    "ceilingReward": 466,
+    "costPerGame": 1.484,
+    "note": "解析サイト（なな徹：設定1・コイン持ち33.7G/50枚・暫定版）の通常時999Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。周期天井・モード・武将ガチャチケットは考慮していません。"
+  },
   "addedDate": "2026-07-06",
   "guessElementPath": "setGuessElement/sengokuCollection6/index.html",
   "cautions": [

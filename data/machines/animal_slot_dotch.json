@@ -50,6 +50,13 @@
   "resetCeilingTarget": 320,
   "avgBonusReward": 320,
   "normalCostPerGame": 1.5,
+  "ceilingEv": {
+    "hitRate": 175.3,
+    "avgReward": 210,
+    "ceilingReward": 393,
+    "costPerGame": 1.515,
+    "note": "ゲーム数別の期待値を載せている解析サイトが見つからないため、公表スペック（設定1のBIG 1/329.7・REG 1/349.5・コイン持ち33G/50枚・機械割97.6%）から当サイトが計算した推定値です。同じ計算を期待値表のある35機種で試すと、表との差は中央値で約260円、最大で約680円でした。REG後に天井が499Gへ短くなる仕組みも含めています。当たり確率の欄はBIGとREGを合わせた値で、赤満月などの内部状態は考慮していません。"
+  },
   "addedDate": "2026-04-20",
   "guessElementPath": "setGuessElement/animalSlotDotch/index.html",
   "cautions": null,
