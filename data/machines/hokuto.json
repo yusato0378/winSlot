@@ -45,6 +45,15 @@
   "resetCeilingTarget": 500,
   "avgBonusReward": 800,
   "normalCostPerGame": 2.5,
+  "ceilingEv": {
+    "hitRate": 398.6,
+    "avgReward": 502,
+    "resetAvgReward": 452,
+    "ceilingReward": 476,
+    "resetCeilingReward": 522,
+    "costPerGame": 1.441,
+    "note": "解析サイト（なな徹：設定1・コイン持ち34.7G/50枚）の通常時1268G・設定変更後800Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。300G・777G・800G到達時の天井短縮抽選と、天井でのAT優遇は考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/hokuto/index.html",
   "cautions": [

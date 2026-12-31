@@ -52,6 +52,15 @@
   "resetCeilingTarget": 150,
   "avgBonusReward": 350,
   "normalCostPerGame": 1.6,
+  "ceilingEv": {
+    "hitRate": 266.3,
+    "avgReward": 370,
+    "resetAvgReward": 348,
+    "ceilingReward": 369,
+    "resetCeilingReward": 348,
+    "costPerGame": 1.629,
+    "note": "解析サイト（なな徹：設定1・コイン持ち30.7G/50枚・暫定版）の通常時799G・設定変更後599Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。周期天井とモードは考慮していません。"
+  },
   "addedDate": "2026-08-03",
   "guessElementPath": "setGuessElement/jashinChan/index.html",
   "cautions": [
