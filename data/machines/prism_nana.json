@@ -50,6 +50,15 @@
   "resetCeilingTarget": 350,
   "avgBonusReward": 400,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 390.7,
+    "avgReward": 479,
+    "resetAvgReward": 404,
+    "ceilingReward": 478,
+    "resetCeilingReward": 404,
+    "costPerGame": 1.603,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31.2G/50枚）の通常時899G・設定変更後/ST駆け抜け後555Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。モードは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/prismNana/index.html",
   "cautions": null,
