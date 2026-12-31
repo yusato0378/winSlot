@@ -45,18 +45,25 @@
       "payout": 114.9
     }
   },
-  "ceiling": 1200,
-  "ceilingTarget": 800,
+  "ceiling": 890,
+  "ceilingTarget": 440,
   "ceilingReward": 500,
-  "resetCeiling": 500,
-  "resetCeilingTarget": 300,
+  "resetCeiling": null,
+  "resetCeilingTarget": null,
   "avgBonusReward": 450,
   "normalCostPerGame": 2.3,
+  "ceilingEv": {
+    "hitRate": 377.7,
+    "avgReward": 454,
+    "ceilingReward": 502,
+    "costPerGame": 1.572,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31.8G/50枚・暫定版）のCZ間天井（実ゲーム数890G）のゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。CZ間天井は液晶1200Gか実ゲーム数890Gのどちらか早いほうで、ここでは実ゲーム数で計算しています。AT間天井2500GとCZのスルー天井は含めていません。"
+  },
   "addedDate": "2026-07-06",
   "guessElementPath": "setGuessElement/karakuri2/index.html",
   "cautions": [
-    "CZ間天井（液晶最深1200G／実ゲーム数約890G）とAT間天井2500Gの2段階があります。当ツールの現在ゲーム数はCZ間の液晶ゲーム数を基準にしています。",
-    "設定変更時はCZ間の液晶天井が500Gに短縮されます（据え置きは天井を引き継ぎ）。",
+    "CZ間天井（液晶最深1200Gまたは実ゲーム数890G）とAT間天井2500Gの2段階があります。当ツールの現在ゲーム数はCZ間の実ゲーム数で入力してください。",
+    "設定変更時はCZ間の液晶天井が500Gに短縮されます（据え置きは天井を引き継ぎ）。実ゲーム数で何Gになるかが公表されていないため、朝一リセット時の期待値表は載せていません。",
     "AT初当たり以外にモード・上位AT突入率にも設定差があるとされます。表の初当たりは目安として使ってください。"
   ],
   "suggestions": {

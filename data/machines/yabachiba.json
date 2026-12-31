@@ -44,6 +44,13 @@
   "resetCeilingTarget": null,
   "avgBonusReward": 130,
   "normalCostPerGame": 2.0,
+  "ceilingEv": {
+    "hitRate": 444.9,
+    "avgReward": 541,
+    "ceilingReward": 541,
+    "costPerGame": 1.629,
+    "note": "解析サイト（なな徹：設定1・コイン持ち30.7G/50枚・暫定版）の通常時999Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。チェリー回数の天井は考慮していません。"
+  },
   "addedDate": "2026-07-06",
   "guessElementPath": "setGuessElement/yabachiba/index.html",
   "cautions": [

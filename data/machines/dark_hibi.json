@@ -44,6 +44,13 @@
   "resetCeilingTarget": null,
   "avgBonusReward": 220,
   "normalCostPerGame": 2,
+  "ceilingEv": {
+    "hitRate": 284.3,
+    "avgReward": 423,
+    "ceilingReward": 423,
+    "costPerGame": 1.667,
+    "note": "解析サイト（なな徹：設定1・コイン持ち30G/50枚・暫定版）の通常時999Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。モードは考慮していません。"
+  },
   "addedDate": "2026-06-22",
   "guessElementPath": "setGuessElement/darkHibi/index.html",
   "cautions": [

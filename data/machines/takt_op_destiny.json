@@ -51,6 +51,15 @@
   "resetCeilingTarget": 420,
   "avgBonusReward": 350,
   "normalCostPerGame": 1.4,
+  "ceilingEv": {
+    "hitRate": 387.9,
+    "avgReward": 439,
+    "ceilingReward": 437,
+    "resetAvgReward": 395,
+    "resetCeilingReward": 393,
+    "costPerGame": 1.433,
+    "note": "解析サイト（なな徹：設定1・コイン持ち34.9G/50枚・暫定版）のAT間天井の通常時999Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。CZ間天井は考慮していません。設定変更後699Gは表が無いため、期待値表のある機種の傾向に合わせて獲得を1割少なく見積もった推定値です。"
+  },
   "addedDate": "2026-05-11",
   "guessElementPath": "setGuessElement/taktOpDestiny/index.html",
   "cautions": null,

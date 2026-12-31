@@ -45,6 +45,14 @@
   "resetCeilingTarget": 250,
   "avgBonusReward": 500,
   "normalCostPerGame": 1.6,
+  "ceilingEv": {
+    "hitRate": 566.8,
+    "avgReward": 653,
+    "resetAvgReward": 591,
+    "ceilingReward": 742,
+    "costPerGame": 1.613,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31G/50枚・暫定版）の通常時1200G・設定変更後900Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。周期天井と娘ポイントは平均値で計算し、ゾーンは考慮していません。"
+  },
   "addedDate": "2026-08-03",
   "guessElementPath": "setGuessElement/superBinMusume/index.html",
   "cautions": [

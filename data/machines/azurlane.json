@@ -52,6 +52,13 @@
   "resetCeilingTarget": null,
   "avgBonusReward": 600,
   "normalCostPerGame": 2.3,
+  "ceilingEv": {
+    "hitRate": 624.2,
+    "avgReward": 1095,
+    "ceilingReward": 1095,
+    "costPerGame": 1.938,
+    "note": "解析サイト（なな徹：設定1・コイン持ち25.8G/50枚）のAT間天井2000Gのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。ボーナス間天井350Gとボーナスのスルー天井は考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/azurlane/index.html",
   "cautions": null,

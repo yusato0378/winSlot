@@ -52,6 +52,15 @@
   "resetCeilingTarget": 600,
   "avgBonusReward": 450,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 463.6,
+    "avgReward": 657,
+    "resetAvgReward": 605,
+    "ceilingReward": 657,
+    "resetCeilingReward": 605,
+    "costPerGame": 1.623,
+    "note": "解析サイト（なな徹：設定1・コイン持ち30.8G/50枚・暫定版）のAT間天井の通常時1500G・設定変更後1000Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。CZ間天井は考慮していません。"
+  },
   "addedDate": "2026-07-06",
   "guessElementPath": "setGuessElement/ultramanFinal/index.html",
   "cautions": [

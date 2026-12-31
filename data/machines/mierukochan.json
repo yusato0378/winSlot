@@ -21,6 +21,15 @@
   "resetCeilingTarget": 350,
   "avgBonusReward": 200,
   "normalCostPerGame": 1.6,
+  "ceilingEv": {
+    "hitRate": 135.6,
+    "avgReward": 198,
+    "resetAvgReward": 178,
+    "ceilingReward": 198,
+    "resetCeilingReward": 178,
+    "costPerGame": 1.623,
+    "note": "ゲーム数別の期待値を載せている解析サイトが見つからないため、公表スペック（設定1のボーナス合算1/135.4・コイン持ち30.8G/50枚・機械割97.8%）から当サイトが計算した推定値です。同じ計算を期待値表のある35機種で試すと、表との差は中央値で約260円、最大で約680円でした。設定変更後は、期待値表のある機種の傾向に合わせて獲得を1割少なく見積もっています。"
+  },
   "addedDate": "2026-09-07",
   "guessElementPath": "setGuessElement/mierukochan/index.html",
   "cautions": [
