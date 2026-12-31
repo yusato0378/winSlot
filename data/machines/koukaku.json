@@ -51,6 +51,13 @@
   "resetCeilingTarget": 400,
   "avgBonusReward": 400,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 358.3,
+    "avgReward": 497,
+    "ceilingReward": 496,
+    "costPerGame": 1.563,
+    "note": "解析サイト（なな徹：設定1・コイン持ち32.0G/50枚）のAT間天井の通常時999G・設定変更後699Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。CZ間天井と殲滅モードは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/koukaku/index.html",
   "cautions": null,
