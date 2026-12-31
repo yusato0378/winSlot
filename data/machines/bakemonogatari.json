@@ -51,6 +51,15 @@
   "resetCeilingTarget": 350,
   "avgBonusReward": 400,
   "normalCostPerGame": 2.2,
+  "ceilingEv": {
+    "hitRate": 271.9,
+    "avgReward": 390,
+    "resetAvgReward": 356,
+    "ceilingReward": 400,
+    "resetCeilingReward": 400,
+    "costPerGame": 1.608,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31.1G/50枚）のAT後1000G・設定変更後600Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。ゾーンと解呪連モードは考慮していません。"
+  },
   "addedDate": "2026-03-01",
   "guessElementPath": "setGuessElement/bakemonogatari/index.html",
   "cautions": [
