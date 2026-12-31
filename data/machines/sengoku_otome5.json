@@ -52,6 +52,15 @@
   "resetCeilingTarget": 400,
   "avgBonusReward": 400,
   "normalCostPerGame": 1.5,
+  "ceilingEv": {
+    "hitRate": 389.3,
+    "avgReward": 503,
+    "resetAvgReward": 442,
+    "ceilingReward": 503,
+    "resetCeilingReward": 442,
+    "costPerGame": 1.613,
+    "note": "解析サイト（なな徹：設定1・コイン持ち31.0G/50枚）の通常時999G・設定変更後650Gそれぞれのゲーム数別期待値に合うよう、当たり確率と平均獲得・天井での当たりを調整しています。ゲーム数は実ゲーム数で、周期天井は考慮していません。"
+  },
   "addedDate": "2026-06-08",
   "guessElementPath": "setGuessElement/sengokuOtome5/index.html",
   "cautions": null,
